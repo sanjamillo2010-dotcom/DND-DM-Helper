@@ -1,99 +1,172 @@
 # GM Campaign Creation Helper
 
 ## Description
-This tool is designed to help you create your **D&D 3.5e** campaign or mission. 
-The tool has a GUI and a Comand line mode. Note that if you want to youse the comand line mode you need to launch it from the Terminal or cmd.
-For linux and Windows 
+
+This tool helps you create **D&D 3.5e** campaigns, missions, NPCs, and encounters.
+
+The application provides:
+
+* A graphical user interface (GUI)
+* A command-line mode (available from Terminal or Command Prompt)
+
+To launch the application from the command line:
+
 ```bash
-./DND_MG_Helper_GUI-v'vertion'-'yourOS'
+./DND_MG_Helper_GUI-'version'-'yourOS'
 ```
 
-It can generate:
+Supported systems:
 
-- **NPCs**, including:
-  - Race
-  - Class
-  - First Name
-  - Last Name
-  - Sexe
-  - Age
-  - Size
-  - Size Category
-  - Level
-  - XP
-  - Aliment
-  - Divinity
-  - Ability
-  - CA
-   - Natural Armor
-   - Test Armor
-   - Test Shield
+* Linux
+* Windows
 
 ---
-## How to make it in a executable file
-You can skip this part if there is already a working executable file in the repository. They will be in /Executable/yourOS
-### Linux
 
-**1. Install the tools**
+# Features
+
+## NPC Generator
+
+The tool can generate NPCs with:
+
+* Race
+* Class
+* First name
+* Last name
+* Sex
+* Age
+* Size
+* Size category
+* Level
+* XP
+* Alignment
+* Divinity
+* Abilities
+* Armor Class (AC)
+* Natural armor
+* Armor equipment
+* Shield equipment
+
+---
+
+## Encounter Creator (Version 1.4)
+
+Version 1.4 introduces an encounter creation system.
+
+Features:
+
+* Create custom encounters
+* Add creatures and NPCs
+* Configure natural attacks
+* Save encounter configurations
+* Generate encounter information for campaigns
+
+New files:
+
+* `conf/encounter_conf.yaml`
+* `Encounter/encounter`
+* `Encounter/natural_attack`
+
+---
+
+# Creating an Executable
+
+You can skip this section if a compiled executable is already available.
+
+Executables are located in:
+
+```
+/Executable/yourOS
+```
+
+---
+
+# Linux
+
+## 1. Install dependencies
+
 ```bash
 sudo apt install git cmake qt6-base-dev qt6-tools-dev qt6-tools-dev-tools libyaml-cpp-dev libxcb-cursor0
 ```
 
-**2. Clone the project**
+## 2. Clone the project
+
 ```bash
 cd ~/Documents
-git https://github.com/sanjamillo2010-dotcom/DND-DM-Helper.git
-cd DND_MG_Helper_GUI
+git clone https://github.com/sanjamillo2010-dotcom/DND-DM-Helper.git
+cd DND-DM-Helper/DND-DM-Helper_GUI
 ```
 
-**3. Open in Qt Creator**
-- Open Qt Creator
-- File → Open File or Project
-- Navigate to your cloned folder and open `CMakeLists.txt`
-- Click **Configure**
+## 3. Open the project in Qt Creator
 
-**4. Build and run**
-- Click the hammer to build
-- Click the green play button to run
+1. Open Qt Creator
+2. Select:
 
-**5. Make a shareable executable**
+```
+File → Open File or Project
+```
+
+3. Open:
+
+```
+CMakeLists.txt
+```
+
+4. Click **Configure**
+
+## 4. Build and run
+
+* Click the hammer icon to build
+* Click the green play button to run
+
+## 5. Create a standalone executable
+
+Copy the executable and configuration folder:
+
 ```bash
-# Copy executable to desktop
 cp build/Desktop-Debug/DND_MG_Helper_GUI ~/Desktop/
 cp -r conf/ ~/Desktop/conf/
-chmod +x build/Desktop-Debug/DND_MG_Helper_GUI
+chmod +x ~/Desktop/DND_MG_Helper_GUI
+```
 
-# Run it
+Run:
+
+```bash
 ~/Desktop/DND_MG_Helper_GUI
 ```
-The /conf folder will be there too. Bundle theme in a single folder for easy configuration. Correct the spelling.
 
-**6. Optional — make a Flatpak for wider sharing**
-```bash
-flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
-flatpak install flathub org.kde.Platform//6.7 org.kde.Sdk//6.7
-flatpak-builder --repo=myrepo --force-clean build-flatpak com.sanja.DND_MG_Helper.yaml
-flatpak --user remote-add --no-gpg-verify myrepo myrepo
-flatpak --user install myrepo com.sanja.DND_MG_Helper
-flatpak run com.sanja.DND_MG_Helper
-```
+The `conf` folder must remain next to the executable.
 
-### Windows
+---
 
-**1. Install the tools**
-- Download and install **Qt** from https://www.qt.io/download-qt-installer (free, select Qt 6.7 + Qt Creator during install)
-- Download and install **Git** from https://git-scm.com
-- Download and install **CMake** from https://cmake.org
+# Windows
 
-**2. Clone the project**
+## 1. Install dependencies
+
+Install:
+
+* Qt 6.7 with Qt Creator
+  https://www.qt.io/download-qt-installer
+
+* Git
+  https://git-scm.com
+
+* CMake
+  https://cmake.org
+
+## 2. Clone the project
+
+Open Command Prompt:
+
 ```cmd
 cd C:\Users\YourName\Documents
 git clone https://github.com/sanjamillo2010-dotcom/DND-DM-Helper.git
-cd DND_MG_Helper_GUI
+cd DND-DM-Helper\DND-DM-Helper_GUI
 ```
 
-**3. Install yaml-cpp**
-The easiest way is via vcpkg:
+## 3. Install yaml-cpp
+
+Using vcpkg:
+
 ```cmd
 git clone https://github.com/microsoft/vcpkg.git
 cd vcpkg
@@ -103,46 +176,159 @@ vcpkg integrate install
 cd ..
 ```
 
-**4. Open the project in Qt Creator**
-- Open Qt Creator
-- File → Open File or Project
-- Navigate to your cloned folder and open `CMakeLists.txt`
-- Qt Creator will ask you to configure the project — click **Configure**
+## 4. Open the project in Qt Creator
 
-**5. Tell CMake where vcpkg is**
-In Qt Creator go to **Projects → Build → CMake Configuration** and add:
+1. Open Qt Creator
+2. Open:
+
+```
+CMakeLists.txt
+```
+
+3. Configure the project
+
+## 5. Configure vcpkg
+
+In Qt Creator:
+
+```
+Projects → Build → CMake Configuration
+```
+
+Add:
+
 ```
 CMAKE_TOOLCHAIN_FILE=C:/path/to/vcpkg/scripts/buildsystems/vcpkg.cmake
 ```
 
-**6. Build and run**
-- Click the hammer to build
-- Click the green play button to run
+## 6. Build and run
 
-**7. Make a shareable executable**
-Open the Qt command prompt (search "Qt 6.7 MinGW" in Start menu) and run:
+* Click the hammer icon
+* Click the green play button
+
+## 7. Create a distributable executable
+
+Open the Qt command prompt:
+
+```
+Qt 6.7 MinGW
+```
+
+Run:
+
 ```cmd
-cd C:\Users\YourName\Documents\DND_MG_Helper_GUI\build\Desktop-Debug\DND_MG_Helper_GUI
+cd path\to\DND-DM-Helper_GUI\build\Desktop-Debug
 windeployqt DND_MG_Helper_GUI.exe
 ```
-Then copy the entire `Release` folder including your `conf/` folder to share it.
 
-## Configuration
+Copy the generated folder together with:
 
-The configuration files are located in the `/conf` directory.
+```
+conf/
+```
 
-### `NPC_conf.yaml`
+The application can now be shared.
 
-You can customize the NPC generator by editing this file:
+---
 
-- You can **add or remove races**, and the tool will use (or stop using) the races you modify.  
-  *(Make sure to configure them correctly.)*
+# Configuration
 
-- You can **add or remove classes**, and the tool will use (or stop using) the classes you modify.  
-  *(Make sure to configure them correctly.)*
+Configuration files are stored in:
 
-- You can **add or remove entries in `usualNames`**, and the tool will use (or stop using) the names you modify.
+```
+/conf
+```
 
-- You can **add or remove entries in `usualLastNames`**, and the tool will use (or stop using) the last names you modify.
+---
 
--  You can **add or remove divinity**, and the tool will use (or stop using) the last divinity you modify. (BUG : Program will not run : Fix comming in v1.3.2)
+# NPC Configuration
+
+The main NPC configuration file is:
+
+```
+NPC_conf.yaml
+```
+
+You can customize:
+
+## Races
+
+Add or remove races.
+
+The generator will automatically use the available entries.
+
+Make sure each race entry is correctly configured.
+
+## Classes
+
+Add or remove classes.
+
+The generator will use the configured classes.
+
+## Names
+
+Modify:
+
+```
+usualNames
+```
+
+to add or remove first names.
+
+Modify:
+
+```
+usualLastNames
+```
+
+to add or remove family names.
+
+## Divinity
+
+Modify divinity entries.
+
+Older versions had an issue where invalid divinity configuration could prevent startup. This has been improved in newer releases.
+
+---
+
+# Version 1.4 Changes
+
+## New Features
+
+* Added Encounter Creator
+* Added Natural Attack system
+* Added Custom Encounter Creator UI
+* Added Main Menu UI
+* Added new application styling
+* Improved NPC generation
+* Improved inventory handling
+* Improved PDF export system
+
+## New Configuration Files
+
+Added:
+
+```
+conf/encounter_conf.yaml
+```
+
+## UI Improvements
+
+Added:
+
+```
+ui/mainmenu.ui
+ui/encounter_creator.ui
+ui/custom_encounter_creator.ui
+ui/style.qss
+```
+
+---
+
+# License
+
+See the repository license for usage information.
+
+Repository:
+
+https://github.com/sanjamillo2010-dotcom/DND-DM-Helper

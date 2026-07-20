@@ -7,11 +7,12 @@
 #include <yaml-cpp/yaml.h>
 #include <iostream>
 #include <fstream>
+#include <qsettings.h>
 
-YAML::Node config = YAML::LoadFile("conf/Armor_conf.yaml");
-YAML::Node WeaponConfig = YAML::LoadFile("conf/Weapon_conf.yaml");
-YAML::Node npcConfig = YAML::LoadFile("conf/NPC_conf.yaml");
-YAML::Node ItemConfig = YAML::LoadFile("conf/Item_conf.yaml");
+YAML::Node config = YAML::LoadFile("conf/armor_conf.yaml");
+YAML::Node WeaponConfig = YAML::LoadFile("conf/weapon_conf.yaml");
+YAML::Node npcConfig = YAML::LoadFile("conf/npc_conf.yaml");
+YAML::Node ItemConfig = YAML::LoadFile("conf/item_conf.yaml");
 
 YAML::Node Armors = config["Armor_conf"]["Armors"];
 YAML::Node Light_Armors_list = config["Armor_conf"]["Armors_list"]["light_armor"];
@@ -29,7 +30,7 @@ NPCbattlestats::NPCbattlestats(QWidget *parent)
     , ui(new Ui::NPCbattlestats)
 {
     ui->setupUi(this);
-    if (DND_GM_Helper_N::NPC_N::npc.classtype.HasLightArmor == true) {
+    if (DND_GM_Helper_N::NPC_N::npc.classtype.has_light_armor == true) {
         for (const auto& Armor : Light_Armors_list ) {
             std::string ArmorFileName = Armor.as<std::string>();
             bool isShild = Armors[ArmorFileName]["isShild"].as<bool>();
@@ -46,7 +47,7 @@ NPCbattlestats::NPCbattlestats(QWidget *parent)
         }
     }
 
-    if (DND_GM_Helper_N::NPC_N::npc.classtype.HasMidArmor == true) {
+    if (DND_GM_Helper_N::NPC_N::npc.classtype.has_mid_armor == true) {
         for (const auto& Armor : Mid_Armors_list ) {
             std::string ArmorFileName = Armor.as<std::string>();
             bool isShild = Armors[ArmorFileName]["isShild"].as<bool>();
@@ -63,7 +64,7 @@ NPCbattlestats::NPCbattlestats(QWidget *parent)
         }
     }
 
-    if (DND_GM_Helper_N::NPC_N::npc.classtype.HasHeavyArmor == true) {
+    if (DND_GM_Helper_N::NPC_N::npc.classtype.has_heavy_armor == true) {
         for (const auto& Armor : Heavy_Armors_list ) {
             std::string ArmorFileName = Armor.as<std::string>();
             bool isShild = Armors[ArmorFileName]["isShild"].as<bool>();
@@ -76,10 +77,10 @@ NPCbattlestats::NPCbattlestats(QWidget *parent)
         }
     }
 
-    if (DND_GM_Helper_N::NPC_N::npc.classtype.HasShild == true) {
+    if (DND_GM_Helper_N::NPC_N::npc.classtype.has_shild == true) {
         for (const auto& Armor : Shild_list) {
             std::string ArmorFileName = Armor.as<std::string>();
-            if (ArmorFileName == "targe" && !DND_GM_Helper_N::NPC_N::npc.classtype.Hastarge) {
+            if (ArmorFileName == "targe" && !DND_GM_Helper_N::NPC_N::npc.classtype.has_targe) {
                 continue;
             }
             std::string ArmorName = Armors[ArmorFileName]["Name"].as<std::string>();
@@ -101,7 +102,7 @@ NPCbattlestats::NPCbattlestats(QWidget *parent)
         ui->ddWeapons5->addItem(QString::fromStdString(Entry));
 
     }
-    if (DND_GM_Helper_N::NPC_N::npc.classtype.Hassimple_light == true) {
+    if (DND_GM_Helper_N::NPC_N::npc.classtype.has_simple_light == true) {
         YAML::Node simple_light_list = WeaponConfig["Weapon_conf"]["Weapon_list"]["simple_light"];
         for (const auto& WeaponKey : simple_light_list) {
             std::string simple_light_WeaponName = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey.as<std::string>()]["Name"].as<std::string>();
@@ -115,7 +116,7 @@ NPCbattlestats::NPCbattlestats(QWidget *parent)
             ui->ddWeapons5->addItem(QString::fromStdString(Entry));
         }
     }
-    if (DND_GM_Helper_N::NPC_N::npc.classtype.Hassimple_one_handed == true) {
+    if (DND_GM_Helper_N::NPC_N::npc.classtype.has_simple_one_handed == true) {
         YAML::Node simple_one_handed_list = WeaponConfig["Weapon_conf"]["Weapon_list"]["simple_one_handed"];
         for (const auto& WeaponKey : simple_one_handed_list) {
             std::string simple_one_handed_WeaponName = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey.as<std::string>()]["Name"].as<std::string>();
@@ -129,7 +130,7 @@ NPCbattlestats::NPCbattlestats(QWidget *parent)
             ui->ddWeapons5->addItem(QString::fromStdString(Entry));
         }
     }
-    if (DND_GM_Helper_N::NPC_N::npc.classtype.Hassimple_two_handed == true) {
+    if (DND_GM_Helper_N::NPC_N::npc.classtype.has_simple_two_handed == true) {
         YAML::Node simple_two_handed_list = WeaponConfig["Weapon_conf"]["Weapon_list"]["simple_two_handed"];
         for (const auto& WeaponKey : simple_two_handed_list) {
             std::string simple_two_handed_WeaponName = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey.as<std::string>()]["Name"].as<std::string>();
@@ -143,7 +144,7 @@ NPCbattlestats::NPCbattlestats(QWidget *parent)
             ui->ddWeapons5->addItem(QString::fromStdString(Entry));
         }
     }
-    if (DND_GM_Helper_N::NPC_N::npc.classtype.Hassimple_ranged == true) {
+    if (DND_GM_Helper_N::NPC_N::npc.classtype.has_simple_ranged == true) {
         YAML::Node simple_ranged_list = WeaponConfig["Weapon_conf"]["Weapon_list"]["simple_ranged"];
         for (const auto& WeaponKey : simple_ranged_list) {
             std::string simple_ranged_WeaponName = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey.as<std::string>()]["Name"].as<std::string>();
@@ -157,7 +158,7 @@ NPCbattlestats::NPCbattlestats(QWidget *parent)
             ui->ddWeapons5->addItem(QString::fromStdString(Entry));
         }
     }
-    if (DND_GM_Helper_N::NPC_N::npc.classtype.Hasmartial_light == true) {
+    if (DND_GM_Helper_N::NPC_N::npc.classtype.has_martial_light == true) {
         YAML::Node martial_light_list = WeaponConfig["Weapon_conf"]["Weapon_list"]["martial_light"];
         for (const auto& WeaponKey : martial_light_list) {
             std::string martial_light_WeaponName = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey.as<std::string>()]["Name"].as<std::string>();
@@ -171,7 +172,7 @@ NPCbattlestats::NPCbattlestats(QWidget *parent)
             ui->ddWeapons5->addItem(QString::fromStdString(Entry));
         }
     }
-    if (DND_GM_Helper_N::NPC_N::npc.classtype.Hasmartial_one_handed == true) {
+    if (DND_GM_Helper_N::NPC_N::npc.classtype.has_martial_one_handed == true) {
         YAML::Node martial_one_handed_list = WeaponConfig["Weapon_conf"]["Weapon_list"]["martial_one_handed"];
         for (const auto& WeaponKey : martial_one_handed_list) {
             std::string martial_one_handed_WeaponName = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey.as<std::string>()]["Name"].as<std::string>();
@@ -185,7 +186,7 @@ NPCbattlestats::NPCbattlestats(QWidget *parent)
             ui->ddWeapons5->addItem(QString::fromStdString(Entry));
         }
     }
-    if (DND_GM_Helper_N::NPC_N::npc.classtype.Hasmartial_two_handed == true) {
+    if (DND_GM_Helper_N::NPC_N::npc.classtype.has_martial_two_handed == true) {
         YAML::Node martial_two_handed_list = WeaponConfig["Weapon_conf"]["Weapon_list"]["martial_two_handed"];
         for (const auto& WeaponKey : martial_two_handed_list) {
             std::string martial_two_handed_WeaponName = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey.as<std::string>()]["Name"].as<std::string>();
@@ -199,7 +200,7 @@ NPCbattlestats::NPCbattlestats(QWidget *parent)
             ui->ddWeapons5->addItem(QString::fromStdString(Entry));
         }
     }
-    if (DND_GM_Helper_N::NPC_N::npc.classtype.Hasmartial_ranged == true) {
+    if (DND_GM_Helper_N::NPC_N::npc.classtype.has_martial_ranged == true) {
         YAML::Node martial_ranged_list = WeaponConfig["Weapon_conf"]["Weapon_list"]["martial_ranged"];
         for (const auto& WeaponKey : martial_ranged_list) {
             std::string martial_ranged_WeaponName = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey.as<std::string>()]["Name"].as<std::string>();
@@ -213,7 +214,7 @@ NPCbattlestats::NPCbattlestats(QWidget *parent)
             ui->ddWeapons5->addItem(QString::fromStdString(Entry));
         }
     }
-    if (DND_GM_Helper_N::NPC_N::npc.classtype.Hasexotic_light == true) {
+    if (DND_GM_Helper_N::NPC_N::npc.classtype.has_exotic_light == true) {
         YAML::Node exotic_light_list = WeaponConfig["Weapon_conf"]["Weapon_list"]["exotic_light"];
         for (const auto& WeaponKey : exotic_light_list) {
             std::string exotic_light_WeaponName = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey.as<std::string>()]["Name"].as<std::string>();
@@ -227,7 +228,7 @@ NPCbattlestats::NPCbattlestats(QWidget *parent)
             ui->ddWeapons5->addItem(QString::fromStdString(Entry));
         }
     }
-    if (DND_GM_Helper_N::NPC_N::npc.classtype.Hasexotic_one_handed == true) {
+    if (DND_GM_Helper_N::NPC_N::npc.classtype.has_exotic_one_handed == true) {
         YAML::Node exotic_one_handed_list = WeaponConfig["Weapon_conf"]["Weapon_list"]["exotic_one_handed"];
         for (const auto& WeaponKey : exotic_one_handed_list) {
             std::string exotic_one_handed_WeaponName = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey.as<std::string>()]["Name"].as<std::string>();
@@ -241,7 +242,7 @@ NPCbattlestats::NPCbattlestats(QWidget *parent)
             ui->ddWeapons5->addItem(QString::fromStdString(Entry));
         }
     }
-    if (DND_GM_Helper_N::NPC_N::npc.classtype.Hasexotic_two_handed == true) {
+    if (DND_GM_Helper_N::NPC_N::npc.classtype.has_exotic_two_handed == true) {
         YAML::Node exotic_two_handed_list = WeaponConfig["Weapon_conf"]["Weapon_list"]["exotic_two_handed"];
         for (const auto& WeaponKey : exotic_two_handed_list) {
             std::string exotic_two_handed_WeaponName = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey.as<std::string>()]["Name"].as<std::string>();
@@ -255,7 +256,7 @@ NPCbattlestats::NPCbattlestats(QWidget *parent)
             ui->ddWeapons5->addItem(QString::fromStdString(Entry));
         }
     }
-    if (DND_GM_Helper_N::NPC_N::npc.classtype.Hasexotic_ranged == true) {
+    if (DND_GM_Helper_N::NPC_N::npc.classtype.has_exotic_ranged == true) {
         YAML::Node exotic_ranged_list = WeaponConfig["Weapon_conf"]["Weapon_list"]["exotic_ranged"];
         for (const auto& WeaponKey : exotic_ranged_list) {
             std::string exotic_ranged_WeaponName = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey.as<std::string>()]["Name"].as<std::string>();
@@ -292,7 +293,7 @@ NPCbattlestats::NPCbattlestats(QWidget *parent)
             std::cout << "Cleric has no divinity assigned, skipping favored weapon." << std::endl;
         } else {
             std::string deityName = DND_GM_Helper_N::NPC_N::npc.divinity.name;
-            YAML::Node weaponNode = npcConfig["NPC_conf"]["DivinityDetails"][deityName]["FavoritWeapon"];
+            YAML::Node weaponNode = npcConfig["npc_conf"]["DivinityDetails"][deityName]["FavoritWeapon"];
             if (!weaponNode.IsDefined()) {
                 std::cout << "WARNING: Deity [" << deityName << "] not found in DivinityDetails" << std::endl;
             } else {
@@ -324,17 +325,22 @@ NPCbattlestats::NPCbattlestats(QWidget *parent)
 
     DND_GM_Helper_N::NPC_N::npc.Calculat_Bonus("ALL");
     DND_GM_Helper_N::NPC_N::npc.Calculat_CA();
-    ui->txtStrin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.FOR));
-    ui->txtDexin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.DEX));
-    ui->TxtConin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.CON));
-    ui->txtIntin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.INT));
-    ui->txtWisin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.SAG));
-    ui->txtChain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.CHA));
-    ui->txtcain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.CA));
-    ui->txtNAin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.Natural_Armor));
+    ui->txtStrin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.str));
+    ui->txtDexin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.dex));
+    ui->TxtConin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.con));
+    ui->txtIntin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.intl));
+    ui->txtWisin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.wis));
+    ui->txtChain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.car));
+    ui->txtcain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.ac));
+    ui->txtNAin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.natural_armor));
     ui->DDArmorin->setCurrentIndex(0);
     ui->DDShieldin->setCurrentIndex(0);
-    ui->txtcain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.CA));
+    ui->txtcain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.ac));
+    ui->ddWeapons1->setCurrentIndex(DND_GM_Helper_N::NPC_N::npc.weapon1.index);
+    ui->ddWeapons2->setCurrentIndex(DND_GM_Helper_N::NPC_N::npc.weapon2.index);
+    ui->ddWeapons3->setCurrentIndex(DND_GM_Helper_N::NPC_N::npc.weapon3.index);
+    ui->ddWeapons4->setCurrentIndex(DND_GM_Helper_N::NPC_N::npc.weapon4.index);
+    ui->ddWeapons5->setCurrentIndex(DND_GM_Helper_N::NPC_N::npc.weapon5.index);
 }
 
 NPCbattlestats::~NPCbattlestats()
@@ -345,7 +351,7 @@ NPCbattlestats::~NPCbattlestats()
 
 void NPCbattlestats::on_txtStrin_textChanged(const QString &arg1)
 {
-    DND_GM_Helper_N::NPC_N::npc.FOR =  ui->txtStrin->text().toInt();
+    DND_GM_Helper_N::NPC_N::npc.str =  ui->txtStrin->text().toInt();
     DND_GM_Helper_N::NPC_N::npc.Calculat_Bonus("FOR");
 }
 
@@ -359,158 +365,157 @@ void NPCbattlestats::on_butBackin_clicked()
 
 void NPCbattlestats::on_txtDexin_textChanged(const QString &arg1)
 {
-    DND_GM_Helper_N::NPC_N::npc.DEX =  ui->txtDexin->text().toInt();
+    DND_GM_Helper_N::NPC_N::npc.dex =  ui->txtDexin->text().toInt();
     DND_GM_Helper_N::NPC_N::npc.Calculat_Bonus("DEX");
 }
 
 void NPCbattlestats::on_TxtConin_textChanged(const QString &arg1)
 {
-    DND_GM_Helper_N::NPC_N::npc.CON =  ui->TxtConin->text().toInt();
+    DND_GM_Helper_N::NPC_N::npc.con =  ui->TxtConin->text().toInt();
     DND_GM_Helper_N::NPC_N::npc.Calculat_Bonus("CON");
 }
 
 void NPCbattlestats::on_txtIntin_textChanged(const QString &arg1)
 {
-    DND_GM_Helper_N::NPC_N::npc.INT =  ui->txtIntin->text().toInt();
+    DND_GM_Helper_N::NPC_N::npc.intl =  ui->txtIntin->text().toInt();
     DND_GM_Helper_N::NPC_N::npc.Calculat_Bonus("INT");
 }
 
 void NPCbattlestats::on_txtWisin_textChanged(const QString &arg1)
 {
-    DND_GM_Helper_N::NPC_N::npc.SAG =  ui->txtWisin->text().toInt();
+    DND_GM_Helper_N::NPC_N::npc.wis =  ui->txtWisin->text().toInt();
     DND_GM_Helper_N::NPC_N::npc.Calculat_Bonus("SAG");
 }
 
 void NPCbattlestats::on_txtChain_textChanged(const QString &arg1)
 {
-    DND_GM_Helper_N::NPC_N::npc.CHA =  ui->txtChain->text().toInt();
+    DND_GM_Helper_N::NPC_N::npc.car =  ui->txtChain->text().toInt();
     DND_GM_Helper_N::NPC_N::npc.Calculat_Bonus("CHA");
 }
 
 void NPCbattlestats::on_butbonusin_clicked()
 {
     DND_GM_Helper_N::NPC_N::npc.Calculat_Carak_Race_bonus();
-    ui->txtStrin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.FOR));
-    ui->txtDexin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.DEX));
-    ui->TxtConin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.CON));
-    ui->txtIntin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.INT));
-    ui->txtChain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.CHA));
+    ui->txtStrin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.str));
+    ui->txtDexin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.dex));
+    ui->TxtConin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.con));
+    ui->txtIntin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.intl));
+    ui->txtChain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.car));
 }
 
 void NPCbattlestats::on_butaddstrin_clicked()
 {
-    std::cout << "Added" << std::endl;
-    DND_GM_Helper_N::NPC_N::npc.FOR = DND_GM_Helper_N::NPC_N::npc.FOR + 1;
-    ui->txtStrin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.FOR));
+    DND_GM_Helper_N::NPC_N::npc.str += 1;
+    ui->txtStrin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.str));
 }
 
 void NPCbattlestats::on_butsubstrin_clicked()
 {
-    DND_GM_Helper_N::NPC_N::npc.FOR = DND_GM_Helper_N::NPC_N::npc.FOR - 1;
-    ui->txtStrin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.FOR));
+    DND_GM_Helper_N::NPC_N::npc.str -= 1;
+    ui->txtStrin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.str));
 }
 
 void NPCbattlestats::on_butadddexin_clicked()
 {
-    DND_GM_Helper_N::NPC_N::npc.DEX = DND_GM_Helper_N::NPC_N::npc.DEX + 1;
-    ui->txtDexin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.DEX));
+    DND_GM_Helper_N::NPC_N::npc.dex += 1;
+    ui->txtDexin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.dex));
 
 }
 
 void NPCbattlestats::on_butsubdexin_clicked()
 {
-    DND_GM_Helper_N::NPC_N::npc.DEX = DND_GM_Helper_N::NPC_N::npc.DEX - 1;
-    ui->txtDexin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.DEX));
+    DND_GM_Helper_N::NPC_N::npc.dex -= 1;
+    ui->txtDexin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.dex));
 }
 
 void NPCbattlestats::on_butaddconin_clicked()
 {
-    DND_GM_Helper_N::NPC_N::npc.CON = DND_GM_Helper_N::NPC_N::npc.CON + 1;
-    ui->TxtConin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.CON));
+    DND_GM_Helper_N::NPC_N::npc.con += 1;
+    ui->TxtConin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.con));
 }
 
 void NPCbattlestats::on_butsubconin_clicked()
 {
-    DND_GM_Helper_N::NPC_N::npc.CON = DND_GM_Helper_N::NPC_N::npc.CON - 1;
-    ui->TxtConin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.CON));
+    DND_GM_Helper_N::NPC_N::npc.con -= 1;
+    ui->TxtConin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.con));
 }
 
 void NPCbattlestats::on_butaddintin_clicked()
 {
-    DND_GM_Helper_N::NPC_N::npc.INT = DND_GM_Helper_N::NPC_N::npc.INT + 1;
-    ui->txtIntin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.INT));
+    DND_GM_Helper_N::NPC_N::npc.intl += 1;
+    ui->txtIntin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.intl));
 }
 
 void NPCbattlestats::on_butsubintin_clicked()
 {
-    DND_GM_Helper_N::NPC_N::npc.INT = DND_GM_Helper_N::NPC_N::npc.INT - 1;
-    ui->txtIntin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.INT));
+    DND_GM_Helper_N::NPC_N::npc.intl -= 1;
+    ui->txtIntin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.intl));
 }
 
 void NPCbattlestats::on_butaddwisin_clicked()
 {
-    DND_GM_Helper_N::NPC_N::npc.SAG = DND_GM_Helper_N::NPC_N::npc.SAG + 1;
-    ui->txtWisin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.SAG));
+    DND_GM_Helper_N::NPC_N::npc.wis += 1;
+    ui->txtWisin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.wis));
 }
 
 void NPCbattlestats::on_butsubwisin_clicked()
 {
-    DND_GM_Helper_N::NPC_N::npc.SAG = DND_GM_Helper_N::NPC_N::npc.SAG - 1;
-    ui->txtWisin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.SAG));
+    DND_GM_Helper_N::NPC_N::npc.wis -= 1;
+    ui->txtWisin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.wis));
 }
 
 void NPCbattlestats::on_butaddchain_clicked()
 {
-    DND_GM_Helper_N::NPC_N::npc.CHA = DND_GM_Helper_N::NPC_N::npc.CHA + 1;
-    ui->txtChain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.CHA));
+    DND_GM_Helper_N::NPC_N::npc.car += 1;
+    ui->txtChain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.car));
 }
 
 void NPCbattlestats::on_butsubchain_clicked()
 {
-    DND_GM_Helper_N::NPC_N::npc.CHA = DND_GM_Helper_N::NPC_N::npc.CHA - 1;
-    ui->txtChain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.CHA));
+    DND_GM_Helper_N::NPC_N::npc.car -= 1;
+    ui->txtChain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.car));
 }
 
 void NPCbattlestats::on_butRandabilityin_clicked()
 {
-    bool isabilityvalid = false ;
-    while (isabilityvalid == false){
-        DND_GM_Helper_N::NPC_N::npc.FOR = DND_GM_Helper_N::NPC_N::npc.Calculate_Carecteristics();
-        DND_GM_Helper_N::NPC_N::npc.DEX = DND_GM_Helper_N::NPC_N::npc.Calculate_Carecteristics();
-        DND_GM_Helper_N::NPC_N::npc.CON = DND_GM_Helper_N::NPC_N::npc.Calculate_Carecteristics();
-        DND_GM_Helper_N::NPC_N::npc.INT = DND_GM_Helper_N::NPC_N::npc.Calculate_Carecteristics();
-        DND_GM_Helper_N::NPC_N::npc.SAG = DND_GM_Helper_N::NPC_N::npc.Calculate_Carecteristics();
-        DND_GM_Helper_N::NPC_N::npc.CHA = DND_GM_Helper_N::NPC_N::npc.Calculate_Carecteristics();
-        if (DND_GM_Helper_N::NPC_N::npc.FOR + DND_GM_Helper_N::NPC_N::npc.DEX + DND_GM_Helper_N::NPC_N::npc.CON + DND_GM_Helper_N::NPC_N::npc.INT + DND_GM_Helper_N::NPC_N::npc.SAG + DND_GM_Helper_N::NPC_N::npc.CHA > 27) {
-            isabilityvalid = true;
+    bool is_ability_valid = false ;
+    while (is_ability_valid == false){
+        DND_GM_Helper_N::NPC_N::npc.str = DND_GM_Helper_N::NPC_N::npc.Calculate_Carecteristics();
+        DND_GM_Helper_N::NPC_N::npc.dex = DND_GM_Helper_N::NPC_N::npc.Calculate_Carecteristics();
+        DND_GM_Helper_N::NPC_N::npc.con = DND_GM_Helper_N::NPC_N::npc.Calculate_Carecteristics();
+        DND_GM_Helper_N::NPC_N::npc.intl = DND_GM_Helper_N::NPC_N::npc.Calculate_Carecteristics();
+        DND_GM_Helper_N::NPC_N::npc.wis = DND_GM_Helper_N::NPC_N::npc.Calculate_Carecteristics();
+        DND_GM_Helper_N::NPC_N::npc.car = DND_GM_Helper_N::NPC_N::npc.Calculate_Carecteristics();
+        if (DND_GM_Helper_N::NPC_N::npc.str + DND_GM_Helper_N::NPC_N::npc.dex + DND_GM_Helper_N::NPC_N::npc.con + DND_GM_Helper_N::NPC_N::npc.intl + DND_GM_Helper_N::NPC_N::npc.wis + DND_GM_Helper_N::NPC_N::npc.car > 27) {
+            is_ability_valid = true;
         }
     }
-    ui->txtStrin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.FOR));
-    ui->txtDexin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.DEX));
-    ui->TxtConin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.CON));
-    ui->txtIntin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.INT));
-    ui->txtWisin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.SAG));
-    ui->txtChain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.CHA));
+    ui->txtStrin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.str));
+    ui->txtDexin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.dex));
+    ui->TxtConin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.con));
+    ui->txtIntin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.intl));
+    ui->txtWisin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.wis));
+    ui->txtChain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.car));
     DND_GM_Helper_N::NPC_N::npc.Calculat_Bonus("ALL");
 }
 
 void NPCbattlestats::on_txtcain_textChanged(const QString &arg1)
 {
-    DND_GM_Helper_N::NPC_N::npc.CA = ui->txtcain->text().toInt();
+    DND_GM_Helper_N::NPC_N::npc.ac = ui->txtcain->text().toInt();
 }
 
 
 void NPCbattlestats::on_butsubACin_clicked()
 {
-    DND_GM_Helper_N::NPC_N::npc.CA = DND_GM_Helper_N::NPC_N::npc.CA - 1;
-    ui->txtcain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.CA));
+    DND_GM_Helper_N::NPC_N::npc.ac -= 1;
+    ui->txtcain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.ac));
 }
 
 
 void NPCbattlestats::on_butaddACin_clicked()
 {
-    DND_GM_Helper_N::NPC_N::npc.CA = DND_GM_Helper_N::NPC_N::npc.CA + 1;
-    ui->txtcain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.CA));
+    DND_GM_Helper_N::NPC_N::npc.ac += 1;
+    ui->txtcain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.ac));
 }
 
 void NPCbattlestats::on_butrandcain_clicked()
@@ -518,28 +523,28 @@ void NPCbattlestats::on_butrandcain_clicked()
     std::random_device rdCA;
     std::mt19937 genCA(rdCA());
     std::uniform_int_distribution<> disCA(3 , 20);
-    DND_GM_Helper_N::NPC_N::npc.CA = disCA(genCA);
-    ui->txtcain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.CA));
+    DND_GM_Helper_N::NPC_N::npc.ac = disCA(genCA);
+    ui->txtcain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.ac));
 }
 
 
 void NPCbattlestats::on_butCalCAin_clicked()
 {
-    DND_GM_Helper_N::NPC_N::npc.CA = DND_GM_Helper_N::NPC_N::npc.Calculat_CA();
-    ui->txtcain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.CA));
+    DND_GM_Helper_N::NPC_N::npc.ac = DND_GM_Helper_N::NPC_N::npc.Calculat_CA();
+    ui->txtcain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.ac));
 }
 
 
 void NPCbattlestats::on_butResetallstatsin_clicked()
 {
     DND_GM_Helper_N::NPC_N::npc.Reset_All_Stats();
-    ui->txtStrin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.FOR));
-    ui->txtDexin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.DEX));
-    ui->TxtConin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.CON));
-    ui->txtIntin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.INT));
-    ui->txtWisin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.SAG));
-    ui->txtChain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.CHA));
-    ui->txtcain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.CA));
+    ui->txtStrin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.str));
+    ui->txtDexin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.dex));
+    ui->TxtConin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.con));
+    ui->txtIntin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.intl));
+    ui->txtWisin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.wis));
+    ui->txtChain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.car));
+    ui->txtcain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.ac));
     ui->DDArmorin->setCurrentIndex(0);
     ui->DDShieldin->setCurrentIndex(0);
     ui->ddWeapons1->setCurrentIndex(0);
@@ -552,30 +557,24 @@ void NPCbattlestats::on_butResetallstatsin_clicked()
 
 void NPCbattlestats::on_txtNAin_textChanged(const QString &arg1)
 {
-    DND_GM_Helper_N::NPC_N::npc.Natural_Armor = ui->txtNAin->text().toInt();
+    DND_GM_Helper_N::NPC_N::npc.natural_armor = ui->txtNAin->text().toInt();
 }
 
 void NPCbattlestats::on_butsubNAin_clicked()
 {
-    DND_GM_Helper_N::NPC_N::npc.Natural_Armor = DND_GM_Helper_N::NPC_N::npc.Natural_Armor - 1;
-    ui->txtNAin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.Natural_Armor));
+    DND_GM_Helper_N::NPC_N::npc.natural_armor = DND_GM_Helper_N::NPC_N::npc.natural_armor - 1;
+    ui->txtNAin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.natural_armor));
 }
 
 void NPCbattlestats::on_butaddNAin_clicked()
 {
-    DND_GM_Helper_N::NPC_N::npc.Natural_Armor = DND_GM_Helper_N::NPC_N::npc.Natural_Armor + 1;
-    ui->txtNAin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.Natural_Armor));
-}
-
-void NPCbattlestats::on_butrandNAin_clicked()
-{
-    DND_GM_Helper_N::NPC_N::npc.Get_Random_Natural_Armor();
-    ui->txtNAin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.Natural_Armor));
+    DND_GM_Helper_N::NPC_N::npc.natural_armor = DND_GM_Helper_N::NPC_N::npc.natural_armor + 1;
+    ui->txtNAin->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.natural_armor));
 }
 
 void NPCbattlestats::on_DDArmorin_activated(int index)
 {
-    DND_GM_Helper_N::NPC_N::npc.Armor.index = index;
+    DND_GM_Helper_N::NPC_N::npc.armor.index = index;
     if (index > 0) {
         QString selected = ui->DDArmorin->currentText();
         QString ArmorName = selected.split(" (").first();
@@ -583,30 +582,30 @@ void NPCbattlestats::on_DDArmorin_activated(int index)
         ArmorName = ArmorName.replace(" " , "_");
 
         std::string ArmorKey = ArmorName.toStdString();
-        DND_GM_Helper_N::NPC_N::npc.Armor.Name = config["Armor_conf"]["Armors"][ArmorKey]["Name"].as<std::string>();
-        DND_GM_Helper_N::NPC_N::npc.Armor.Prix = config["Armor_conf"]["Armors"][ArmorKey]["Prix"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Armor.Prot = config["Armor_conf"]["Armors"][ArmorKey]["Prot"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Armor.MaxDEX_Bonus = config["Armor_conf"]["Armors"][ArmorKey]["MaxDEX_Bonus"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Armor.Poids = config["Armor_conf"]["Armors"][ArmorKey]["Poids"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Armor.Type = config["Armor_conf"]["Armors"][ArmorKey]["Type"].as<std::string>();
-        DND_GM_Helper_N::NPC_N::npc.Armor.isShild = config["Armor_conf"]["Armors"][ArmorKey]["isShild"].as<bool>();
+        DND_GM_Helper_N::NPC_N::npc.armor.name = config["Armor_conf"]["Armors"][ArmorKey]["Name"].as<std::string>();
+        DND_GM_Helper_N::NPC_N::npc.armor.price = config["Armor_conf"]["Armors"][ArmorKey]["Prix"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.armor.prot = config["Armor_conf"]["Armors"][ArmorKey]["Prot"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.armor.max_dex_bonus = config["Armor_conf"]["Armors"][ArmorKey]["MaxDEX_Bonus"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.armor.weigh = config["Armor_conf"]["Armors"][ArmorKey]["Poids"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.armor.type = config["Armor_conf"]["Armors"][ArmorKey]["Type"].as<std::string>();
+        DND_GM_Helper_N::NPC_N::npc.armor.is_shild = config["Armor_conf"]["Armors"][ArmorKey]["isShild"].as<bool>();
     }
     else {
-        DND_GM_Helper_N::NPC_N::npc.Armor.Name = "";
-        DND_GM_Helper_N::NPC_N::npc.Armor.Prix = 0;
-        DND_GM_Helper_N::NPC_N::npc.Armor.Prot = 0;
-        DND_GM_Helper_N::NPC_N::npc.Armor.Poids = 0;
-        DND_GM_Helper_N::NPC_N::npc.Armor.Type = "";
-        DND_GM_Helper_N::NPC_N::npc.Armor.isShild = false;
-        DND_GM_Helper_N::NPC_N::npc.Armor.asIron  = false;
+        DND_GM_Helper_N::NPC_N::npc.armor.name = "";
+        DND_GM_Helper_N::NPC_N::npc.armor.price = 0;
+        DND_GM_Helper_N::NPC_N::npc.armor.prot = 0;
+        DND_GM_Helper_N::NPC_N::npc.armor.weigh = 0;
+        DND_GM_Helper_N::NPC_N::npc.armor.type = "";
+        DND_GM_Helper_N::NPC_N::npc.armor.is_shild = false;
+        DND_GM_Helper_N::NPC_N::npc.armor.as_iron  = false;
     }
     DND_GM_Helper_N::NPC_N::npc.Calculat_CA();
-    ui->txtcain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.CA));
+    ui->txtcain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.ac));
 }
 
 void NPCbattlestats::on_DDShieldin_activated(int index)
 {
-    DND_GM_Helper_N::NPC_N::npc.Shield.index = index;
+    DND_GM_Helper_N::NPC_N::npc.shield.index = index;
     if (index > 0) {
         QString selected = ui->DDShieldin->currentText();
         QString ArmorName = selected.split(" (").first();
@@ -614,30 +613,30 @@ void NPCbattlestats::on_DDShieldin_activated(int index)
         ArmorName = ArmorName.replace(" " , "_");
 
         std::string ArmorKey = ArmorName.toStdString();
-        DND_GM_Helper_N::NPC_N::npc.Shield.Name = config["Armor_conf"]["Armors"][ArmorKey]["Name"].as<std::string>();
-        DND_GM_Helper_N::NPC_N::npc.Shield.Prix = config["Armor_conf"]["Armors"][ArmorKey]["Prix"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Shield.Prot = config["Armor_conf"]["Armors"][ArmorKey]["Prot"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Shield.Poids = config["Armor_conf"]["Armors"][ArmorKey]["Poids"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Shield.Type = config["Armor_conf"]["Armors"][ArmorKey]["Type"].as<std::string>();
-        DND_GM_Helper_N::NPC_N::npc.Shield.isShild = config["Armor_conf"]["Armors"][ArmorKey]["isShild"].as<bool>();
-        DND_GM_Helper_N::NPC_N::npc.Shield.asIron = config["Armor_conf"]["Armors"][ArmorKey]["asIron"].as<bool>();
+        DND_GM_Helper_N::NPC_N::npc.shield.name = config["Armor_conf"]["Armors"][ArmorKey]["Name"].as<std::string>();
+        DND_GM_Helper_N::NPC_N::npc.shield.price = config["Armor_conf"]["Armors"][ArmorKey]["Prix"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.shield.prot = config["Armor_conf"]["Armors"][ArmorKey]["Prot"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.shield.weigh = config["Armor_conf"]["Armors"][ArmorKey]["Poids"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.shield.type = config["Armor_conf"]["Armors"][ArmorKey]["Type"].as<std::string>();
+        DND_GM_Helper_N::NPC_N::npc.shield.is_shild = config["Armor_conf"]["Armors"][ArmorKey]["isShild"].as<bool>();
+        DND_GM_Helper_N::NPC_N::npc.shield.as_iron = config["Armor_conf"]["Armors"][ArmorKey]["asIron"].as<bool>();
     }
     else {
-        DND_GM_Helper_N::NPC_N::npc.Shield.Name = "";
-        DND_GM_Helper_N::NPC_N::npc.Shield.Prix = 0;
-        DND_GM_Helper_N::NPC_N::npc.Shield.Prot = 0;
-        DND_GM_Helper_N::NPC_N::npc.Shield.Poids = 0;
-        DND_GM_Helper_N::NPC_N::npc.Shield.Type = "";
-        DND_GM_Helper_N::NPC_N::npc.Shield.isShild = false;
-        DND_GM_Helper_N::NPC_N::npc.Shield.asIron  = false;
+        DND_GM_Helper_N::NPC_N::npc.shield.name = "";
+        DND_GM_Helper_N::NPC_N::npc.shield.price = 0;
+        DND_GM_Helper_N::NPC_N::npc.shield.prot = 0;
+        DND_GM_Helper_N::NPC_N::npc.shield.weigh = 0;
+        DND_GM_Helper_N::NPC_N::npc.shield.type = "";
+        DND_GM_Helper_N::NPC_N::npc.shield.is_shild = false;
+        DND_GM_Helper_N::NPC_N::npc.shield.as_iron  = false;
     }
     DND_GM_Helper_N::NPC_N::npc.Calculat_CA();
-    ui->txtcain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.CA));
+    ui->txtcain->setText(QString::number(DND_GM_Helper_N::NPC_N::npc.ac));
 }
 
 void NPCbattlestats::on_ddWeapons1_activated(int index)
 {
-    DND_GM_Helper_N::NPC_N::npc.Weapon1.Index = index;
+    DND_GM_Helper_N::NPC_N::npc.weapon1.index = index;
     if (index > 0) {
         QString selected = ui->ddWeapons1->currentText();
         QString WeaponName = selected.split(" : ").first();
@@ -646,27 +645,27 @@ void NPCbattlestats::on_ddWeapons1_activated(int index)
         WeaponName = WeaponName.remove(",");
 
         std::string WeaponKey = WeaponName.toStdString();
-        DND_GM_Helper_N::NPC_N::npc.Weapon1.Name = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Name"].as<std::string>();
-        DND_GM_Helper_N::NPC_N::npc.Weapon1.Attack.Num_of_Dice = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Num_of_Dice"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Weapon1.Attack.Dice_Value = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Dice_Value"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Weapon1.Prix = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Prix"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Weapon1.Poids = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Poids"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Weapon1.Type = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Type"].as<std::string>();
+        DND_GM_Helper_N::NPC_N::npc.weapon1.name = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Name"].as<std::string>();
+        DND_GM_Helper_N::NPC_N::npc.weapon1.attack.num_of_dice = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Num_of_Dice"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.weapon1.attack.dice_value = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Dice_Value"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.weapon1.price = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Prix"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.weapon1.weigh = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Poids"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.weapon1.type = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Type"].as<std::string>();
     }
     else {
-        DND_GM_Helper_N::NPC_N::npc.Weapon1.Name = "";
-        DND_GM_Helper_N::NPC_N::npc.Weapon1.Attack.Num_of_Dice = 0;
-        DND_GM_Helper_N::NPC_N::npc.Weapon1.Attack.Dice_Value = 0;
-        DND_GM_Helper_N::NPC_N::npc.Weapon1.Prix = 0;
-        DND_GM_Helper_N::NPC_N::npc.Weapon1.Poids = 0;
-        DND_GM_Helper_N::NPC_N::npc.Weapon1.Type = "";
+        DND_GM_Helper_N::NPC_N::npc.weapon1.name = "";
+        DND_GM_Helper_N::NPC_N::npc.weapon1.attack.num_of_dice = 0;
+        DND_GM_Helper_N::NPC_N::npc.weapon1.attack.dice_value = 0;
+        DND_GM_Helper_N::NPC_N::npc.weapon1.price = 0;
+        DND_GM_Helper_N::NPC_N::npc.weapon1.weigh = 0;
+        DND_GM_Helper_N::NPC_N::npc.weapon1.type = "";
     }
 }
 
 
 void NPCbattlestats::on_ddWeapons2_activated(int index)
 {
-    DND_GM_Helper_N::NPC_N::npc.Weapon2.Index = index;
+    DND_GM_Helper_N::NPC_N::npc.weapon2.index = index;
     if (index > 0) {
         QString selected = ui->ddWeapons2->currentText();
         QString WeaponName = selected.split(" : ").first();
@@ -675,27 +674,27 @@ void NPCbattlestats::on_ddWeapons2_activated(int index)
         WeaponName = WeaponName.remove(",");
 
         std::string WeaponKey = WeaponName.toStdString();
-        DND_GM_Helper_N::NPC_N::npc.Weapon2.Name = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Name"].as<std::string>();
-        DND_GM_Helper_N::NPC_N::npc.Weapon2.Attack.Num_of_Dice = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Num_of_Dice"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Weapon2.Attack.Dice_Value = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Dice_Value"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Weapon2.Prix = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Prix"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Weapon2.Poids = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Poids"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Weapon2.Type = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Type"].as<std::string>();
+        DND_GM_Helper_N::NPC_N::npc.weapon2.name = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Name"].as<std::string>();
+        DND_GM_Helper_N::NPC_N::npc.weapon2.attack.num_of_dice = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Num_of_Dice"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.weapon2.attack.dice_value = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Dice_Value"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.weapon2.price = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Prix"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.weapon2.weigh = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Poids"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.weapon2.type = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Type"].as<std::string>();
     }
     else {
-        DND_GM_Helper_N::NPC_N::npc.Weapon2.Name = "";
-        DND_GM_Helper_N::NPC_N::npc.Weapon2.Attack.Num_of_Dice = 0;
-        DND_GM_Helper_N::NPC_N::npc.Weapon2.Attack.Dice_Value = 0;
-        DND_GM_Helper_N::NPC_N::npc.Weapon2.Prix = 0;
-        DND_GM_Helper_N::NPC_N::npc.Weapon2.Poids = 0;
-        DND_GM_Helper_N::NPC_N::npc.Weapon2.Type = "";
+        DND_GM_Helper_N::NPC_N::npc.weapon2.name = "";
+        DND_GM_Helper_N::NPC_N::npc.weapon2.attack.num_of_dice = 0;
+        DND_GM_Helper_N::NPC_N::npc.weapon2.attack.dice_value = 0;
+        DND_GM_Helper_N::NPC_N::npc.weapon2.price = 0;
+        DND_GM_Helper_N::NPC_N::npc.weapon2.weigh = 0;
+        DND_GM_Helper_N::NPC_N::npc.weapon2.type = "";
     }
 }
 
 
 void NPCbattlestats::on_ddWeapons3_activated(int index)
 {
-    DND_GM_Helper_N::NPC_N::npc.Weapon3.Index = index;
+    DND_GM_Helper_N::NPC_N::npc.weapon3.index = index;
     if (index > 0) {
         QString selected = ui->ddWeapons3->currentText();
         QString WeaponName = selected.split(" : ").first();
@@ -704,27 +703,27 @@ void NPCbattlestats::on_ddWeapons3_activated(int index)
         WeaponName = WeaponName.remove(",");
 
         std::string WeaponKey = WeaponName.toStdString();
-        DND_GM_Helper_N::NPC_N::npc.Weapon3.Name = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Name"].as<std::string>();
-        DND_GM_Helper_N::NPC_N::npc.Weapon3.Attack.Num_of_Dice = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Num_of_Dice"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Weapon3.Attack.Dice_Value = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Dice_Value"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Weapon3.Prix = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Prix"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Weapon3.Poids = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Poids"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Weapon3.Type = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Type"].as<std::string>();
+        DND_GM_Helper_N::NPC_N::npc.weapon3.name = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Name"].as<std::string>();
+        DND_GM_Helper_N::NPC_N::npc.weapon3.attack.num_of_dice = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Num_of_Dice"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.weapon3.attack.dice_value = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Dice_Value"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.weapon3.price = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Prix"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.weapon3.weigh = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Poids"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.weapon3.type = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Type"].as<std::string>();
     }
     else {
-        DND_GM_Helper_N::NPC_N::npc.Weapon3.Name = "";
-        DND_GM_Helper_N::NPC_N::npc.Weapon3.Attack.Num_of_Dice = 0;
-        DND_GM_Helper_N::NPC_N::npc.Weapon3.Attack.Dice_Value = 0;
-        DND_GM_Helper_N::NPC_N::npc.Weapon3.Prix = 0;
-        DND_GM_Helper_N::NPC_N::npc.Weapon3.Poids = 0;
-        DND_GM_Helper_N::NPC_N::npc.Weapon3.Type = "";
+        DND_GM_Helper_N::NPC_N::npc.weapon3.name = "";
+        DND_GM_Helper_N::NPC_N::npc.weapon3.attack.num_of_dice = 0;
+        DND_GM_Helper_N::NPC_N::npc.weapon3.attack.dice_value = 0;
+        DND_GM_Helper_N::NPC_N::npc.weapon3.price = 0;
+        DND_GM_Helper_N::NPC_N::npc.weapon3.weigh = 0;
+        DND_GM_Helper_N::NPC_N::npc.weapon3.type = "";
     }
 }
 
 
 void NPCbattlestats::on_ddWeapons4_activated(int index)
 {
-    DND_GM_Helper_N::NPC_N::npc.Weapon4.Index = index;
+    DND_GM_Helper_N::NPC_N::npc.weapon4.index = index;
     if (index > 0) {
         QString selected = ui->ddWeapons4->currentText();
         QString WeaponName = selected.split(" : ").first();
@@ -733,27 +732,27 @@ void NPCbattlestats::on_ddWeapons4_activated(int index)
         WeaponName = WeaponName.remove(",");
 
         std::string WeaponKey = WeaponName.toStdString();
-        DND_GM_Helper_N::NPC_N::npc.Weapon4.Name = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Name"].as<std::string>();
-        DND_GM_Helper_N::NPC_N::npc.Weapon4.Attack.Num_of_Dice = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Num_of_Dice"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Weapon4.Attack.Dice_Value = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Dice_Value"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Weapon4.Prix = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Prix"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Weapon4.Poids = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Poids"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Weapon4.Type = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Type"].as<std::string>();
+        DND_GM_Helper_N::NPC_N::npc.weapon4.name = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Name"].as<std::string>();
+        DND_GM_Helper_N::NPC_N::npc.weapon4.attack.num_of_dice = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Num_of_Dice"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.weapon4.attack.dice_value = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Dice_Value"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.weapon4.price = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Prix"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.weapon4.weigh = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Poids"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.weapon4.type = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Type"].as<std::string>();
     }
     else {
-        DND_GM_Helper_N::NPC_N::npc.Weapon4.Name = "";
-        DND_GM_Helper_N::NPC_N::npc.Weapon4.Attack.Num_of_Dice = 0;
-        DND_GM_Helper_N::NPC_N::npc.Weapon4.Attack.Dice_Value = 0;
-        DND_GM_Helper_N::NPC_N::npc.Weapon4.Prix = 0;
-        DND_GM_Helper_N::NPC_N::npc.Weapon4.Poids = 0;
-        DND_GM_Helper_N::NPC_N::npc.Weapon4.Type = "";
+        DND_GM_Helper_N::NPC_N::npc.weapon4.name = "";
+        DND_GM_Helper_N::NPC_N::npc.weapon4.attack.num_of_dice = 0;
+        DND_GM_Helper_N::NPC_N::npc.weapon4.attack.dice_value = 0;
+        DND_GM_Helper_N::NPC_N::npc.weapon4.price = 0;
+        DND_GM_Helper_N::NPC_N::npc.weapon4.weigh = 0;
+        DND_GM_Helper_N::NPC_N::npc.weapon4.type = "";
     }
 }
 
 
 void NPCbattlestats::on_ddWeapons5_activated(int index)
 {
-    DND_GM_Helper_N::NPC_N::npc.Weapon5.Index = index;
+    DND_GM_Helper_N::NPC_N::npc.weapon5.index = index;
     if (index > 0) {
         QString selected = ui->ddWeapons5->currentText();
         QString WeaponName = selected.split(" : ").first();
@@ -762,39 +761,39 @@ void NPCbattlestats::on_ddWeapons5_activated(int index)
         WeaponName = WeaponName.remove(",");
 
         std::string WeaponKey = WeaponName.toStdString();
-        DND_GM_Helper_N::NPC_N::npc.Weapon5.Name = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Name"].as<std::string>();
-        DND_GM_Helper_N::NPC_N::npc.Weapon5.Attack.Num_of_Dice = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Num_of_Dice"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Weapon5.Attack.Dice_Value = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Dice_Value"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Weapon5.Prix = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Prix"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Weapon5.Poids = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Poids"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.Weapon5.Type = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Type"].as<std::string>();
+        DND_GM_Helper_N::NPC_N::npc.weapon5.name = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Name"].as<std::string>();
+        DND_GM_Helper_N::NPC_N::npc.weapon5.attack.num_of_dice = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Num_of_Dice"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.weapon5.attack.dice_value = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Dice_Value"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.weapon5.price = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Prix"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.weapon5.weigh = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Poids"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.weapon5.type = WeaponConfig["Weapon_conf"]["Weapons"][WeaponKey]["Type"].as<std::string>();
     }
     else {
-        DND_GM_Helper_N::NPC_N::npc.Weapon5.Name = "";
-        DND_GM_Helper_N::NPC_N::npc.Weapon5.Attack.Num_of_Dice = 0;
-        DND_GM_Helper_N::NPC_N::npc.Weapon5.Attack.Dice_Value = 0;
-        DND_GM_Helper_N::NPC_N::npc.Weapon5.Prix = 0;
-        DND_GM_Helper_N::NPC_N::npc.Weapon5.Poids = 0;
-        DND_GM_Helper_N::NPC_N::npc.Weapon5.Type = "";
+        DND_GM_Helper_N::NPC_N::npc.weapon5.name = "";
+        DND_GM_Helper_N::NPC_N::npc.weapon5.attack.num_of_dice = 0;
+        DND_GM_Helper_N::NPC_N::npc.weapon5.attack.dice_value = 0;
+        DND_GM_Helper_N::NPC_N::npc.weapon5.price = 0;
+        DND_GM_Helper_N::NPC_N::npc.weapon5.weigh = 0;
+        DND_GM_Helper_N::NPC_N::npc.weapon5.type = "";
     }
 }
 
 void NPCbattlestats::on_butNewitemslote_clicked() {
-    DND_GM_Helper_N::NPC_N::npc.itemVector.push_back(DND_GM_Helper_N::NPC_N::npc.NewItem(DND_GM_Helper_N::NPC_N::npc.TempItemName , DND_GM_Helper_N::NPC_N::npc.TempItemDescription , DND_GM_Helper_N::NPC_N::npc.TempItemPrix , DND_GM_Helper_N::NPC_N::npc.TempItemPoids));
-    DND_GM_Helper_N::NPC_N::npc.TempItemName = "";
-    DND_GM_Helper_N::NPC_N::npc.TempItemDescription = "";
-    DND_GM_Helper_N::NPC_N::npc.TempItemPrix = 0;
-    DND_GM_Helper_N::NPC_N::npc.TempItemPoids = 0;
+    DND_GM_Helper_N::NPC_N::npc.item_vector.push_back(DND_GM_Helper_N::NPC_N::npc.NewItem(DND_GM_Helper_N::NPC_N::npc.temp_item_name , DND_GM_Helper_N::NPC_N::npc.temp_item_description , DND_GM_Helper_N::NPC_N::npc.temp_item_prix , DND_GM_Helper_N::NPC_N::npc.temp_item_poids));
+    DND_GM_Helper_N::NPC_N::npc.temp_item_name = "";
+    DND_GM_Helper_N::NPC_N::npc.temp_item_description = "";
+    DND_GM_Helper_N::NPC_N::npc.temp_item_prix = 0;
+    DND_GM_Helper_N::NPC_N::npc.temp_item_poids = 0;
     ui->ItemDetale->setText("Item added");
 
 }
 
 void NPCbattlestats::on_ddItems_activated(int index) {
     if (index == 0) {
-        DND_GM_Helper_N::NPC_N::npc.TempItemName        = "";
-        DND_GM_Helper_N::NPC_N::npc.TempItemDescription = "";
-        DND_GM_Helper_N::NPC_N::npc.TempItemPrix        = 0;
-        DND_GM_Helper_N::NPC_N::npc.TempItemPoids       = 0;
+        DND_GM_Helper_N::NPC_N::npc.temp_item_name        = "";
+        DND_GM_Helper_N::NPC_N::npc.temp_item_description = "";
+        DND_GM_Helper_N::NPC_N::npc.temp_item_prix        = 0;
+        DND_GM_Helper_N::NPC_N::npc.temp_item_poids       = 0;
         ui->ItemDetale->setText("No Item Selected");
         return;
     }
@@ -804,14 +803,14 @@ void NPCbattlestats::on_ddItems_activated(int index) {
         ui->ItemDetale->setText("Item not found.");
         return;
     }
-    DND_GM_Helper_N::NPC_N::npc.TempItemName        = item["Name"].as<std::string>();
-    DND_GM_Helper_N::NPC_N::npc.TempItemDescription = item["Description"].as<std::string>();
-    DND_GM_Helper_N::NPC_N::npc.TempItemPrix        = item["Prix"].as<int>();
-    DND_GM_Helper_N::NPC_N::npc.TempItemPoids       = item["Poids"].as<int>();
-    std::string entry = "Name : "        + DND_GM_Helper_N::NPC_N::npc.TempItemName
-                        + "\nDescription : " + DND_GM_Helper_N::NPC_N::npc.TempItemDescription
-                        + "\nPrice : "      + std::to_string(DND_GM_Helper_N::NPC_N::npc.TempItemPrix)  + " pc"
-                        + "\nWeight : "     + std::to_string(DND_GM_Helper_N::NPC_N::npc.TempItemPoids) + " g";
+    DND_GM_Helper_N::NPC_N::npc.temp_item_name        = item["Name"].as<std::string>();
+    DND_GM_Helper_N::NPC_N::npc.temp_item_description = item["Description"].as<std::string>();
+    DND_GM_Helper_N::NPC_N::npc.temp_item_prix        = item["Prix"].as<int>();
+    DND_GM_Helper_N::NPC_N::npc.temp_item_poids       = item["Poids"].as<int>();
+    std::string entry = "Name : "        + DND_GM_Helper_N::NPC_N::npc.temp_item_name
+                        + "\nDescription : " + DND_GM_Helper_N::NPC_N::npc.temp_item_description
+                        + "\nPrice : "      + std::to_string(DND_GM_Helper_N::NPC_N::npc.temp_item_prix)  + " pc"
+                        + "\nWeight : "     + std::to_string(DND_GM_Helper_N::NPC_N::npc.temp_item_poids) + " g";
     ui->ItemDetale->setText(QString::fromStdString(entry));
 }
 
@@ -863,24 +862,24 @@ void NPCbattlestats::on_butCreatNewItem_clicked() {
 }
 
 void NPCbattlestats::on_butinventorybyclass_clicked() {
-    YAML::Node ClassInventory = npcConfig["NPC_conf"][DND_GM_Helper_N::NPC_N::npc.classtype.name]["Inventory"];
+    YAML::Node ClassInventory = npcConfig["npc_conf"][DND_GM_Helper_N::NPC_N::npc.classtype.name]["Inventory"];
     for (const auto& Node : ClassInventory) {
         YAML::Node item = ItemConfig["Item_conf"]["Items"][Node.as<std::string>()];
         if (!item) {
             ui->ItemDetale->setText("Item not found.");
             return;
         }
-        DND_GM_Helper_N::NPC_N::npc.TempItemName = item["Name"].as<std::string>();
-        DND_GM_Helper_N::NPC_N::npc.TempItemDescription  = item["Description"].as<std::string>();
-        DND_GM_Helper_N::NPC_N::npc.TempItemPrix = item["Prix"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.TempItemPoids = item["Poids"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.itemVector.push_back(DND_GM_Helper_N::NPC_N::npc.NewItem(DND_GM_Helper_N::NPC_N::npc.TempItemName , DND_GM_Helper_N::NPC_N::npc.TempItemDescription , DND_GM_Helper_N::NPC_N::npc.TempItemPrix , DND_GM_Helper_N::NPC_N::npc.TempItemPoids));
+        DND_GM_Helper_N::NPC_N::npc.temp_item_name = item["Name"].as<std::string>();
+        DND_GM_Helper_N::NPC_N::npc.temp_item_description  = item["Description"].as<std::string>();
+        DND_GM_Helper_N::NPC_N::npc.temp_item_prix = item["Prix"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.temp_item_poids = item["Poids"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.item_vector.push_back(DND_GM_Helper_N::NPC_N::npc.NewItem(DND_GM_Helper_N::NPC_N::npc.temp_item_name , DND_GM_Helper_N::NPC_N::npc.temp_item_description , DND_GM_Helper_N::NPC_N::npc.temp_item_prix , DND_GM_Helper_N::NPC_N::npc.temp_item_poids));
         ui->ItemDetale->setText("Inventory Added");
     }
 }
 
 void NPCbattlestats::on_butrandinvintory_clicked() {
-    DND_GM_Helper_N::NPC_N::npc.itemVector.clear();
+    DND_GM_Helper_N::NPC_N::npc.item_vector.clear();
     int Num_Items = Item_list.size();
     for (int i = 0 ; i < 20 ; i++) {
         std::random_device rd;
@@ -893,12 +892,11 @@ void NPCbattlestats::on_butrandinvintory_clicked() {
             ui->ItemDetale->setText("Item not found.");
             return;
         }
-        DND_GM_Helper_N::NPC_N::npc.TempItemName = item["Name"].as<std::string>();
-        DND_GM_Helper_N::NPC_N::npc.TempItemDescription  = item["Description"].as<std::string>();
-        DND_GM_Helper_N::NPC_N::npc.TempItemPrix = item["Prix"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.TempItemPoids = item["Poids"].as<int>();
-        DND_GM_Helper_N::NPC_N::npc.itemVector.push_back(DND_GM_Helper_N::NPC_N::npc.NewItem(DND_GM_Helper_N::NPC_N::npc.TempItemName , DND_GM_Helper_N::NPC_N::npc.TempItemDescription , DND_GM_Helper_N::NPC_N::npc.TempItemPrix , DND_GM_Helper_N::NPC_N::npc.TempItemPoids));
-        ui->ItemDetale->setText("Inventory Added");
+        DND_GM_Helper_N::NPC_N::npc.temp_item_name = item["Name"].as<std::string>();
+        DND_GM_Helper_N::NPC_N::npc.temp_item_description  = item["Description"].as<std::string>();
+        DND_GM_Helper_N::NPC_N::npc.temp_item_prix = item["Prix"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.temp_item_poids = item["Poids"].as<int>();
+        DND_GM_Helper_N::NPC_N::npc.item_vector.push_back(DND_GM_Helper_N::NPC_N::npc.NewItem(DND_GM_Helper_N::NPC_N::npc.temp_item_name , DND_GM_Helper_N::NPC_N::npc.temp_item_description , DND_GM_Helper_N::NPC_N::npc.temp_item_prix , DND_GM_Helper_N::NPC_N::npc.temp_item_poids));        ui->ItemDetale->setText("Inventory Added");
     }
 
 }

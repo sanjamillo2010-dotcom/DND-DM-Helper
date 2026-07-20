@@ -1,0 +1,243 @@
+/* ═══════════════════════════════════════════════════════════
+   D&D 3.5e Player's Handbook Theme
+   Parchment background · Maroon headers · Serif fonts
+   ═══════════════════════════════════════════════════════════ */
+
+/* ── Root widget ───────────────────────────────────────────── */
+QWidget {
+    background-color: #f2e8d5;
+    color: #1a0a00;
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    font-size: 11pt;
+}
+
+/* ── Title label (NPC Creator) ─────────────────────────────── */
+QLabel#label_8 {
+    color: #6b0000;
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    font-size: 24pt;
+    font-weight: bold;
+    border-bottom: 2px solid #6b0000;
+    padding-bottom: 4px;
+}
+
+/* ── All other labels ──────────────────────────────────────── */
+QLabel {
+    color: #3b0a00;
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    font-weight: bold;
+    font-size: 11pt;
+    background-color: transparent;
+}
+
+/* ── Line edits ────────────────────────────────────────────── */
+QLineEdit {
+    background-color: #fdf6e3;
+    color: #1a0a00;
+    border: 1px solid #8b5a2b;
+    border-radius: 2px;
+    padding: 3px 6px;
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    font-size: 10pt;
+    selection-background-color: #8b1a1a;
+    selection-color: #fdf6e3;
+}
+
+QLineEdit:focus {
+    border: 1px solid #6b0000;
+    background-color: #fffbf0;
+}
+
+/* ── Combo boxes ───────────────────────────────────────────── */
+QComboBox {
+    background-color: #fdf6e3;
+    color: #1a0a00;
+    border: 1px solid #8b5a2b;
+    border-radius: 2px;
+    padding: 3px 6px;
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    font-size: 10pt;
+}
+
+QComboBox:focus {
+    border: 1px solid #6b0000;
+}
+
+QComboBox::drop-down {
+    border-left: 1px solid #8b5a2b;
+    width: 18px;
+    background-color: #e8d5b0;
+}
+
+QComboBox::down-arrow {
+    border-left:  4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top:   6px solid #6b0000;
+    width: 0;
+    height: 0;
+}
+
+QComboBox QAbstractItemView {
+    background-color: #fdf6e3;
+    color: #1a0a00;
+    border: 1px solid #8b5a2b;
+    selection-background-color: #6b0000;
+    selection-color: #fdf6e3;
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+}
+
+/* ── Buttons — base style ──────────────────────────────────── */
+QPushButton {
+    background-color: #c8a46e;
+    color: #1a0a00;
+    border: 1px solid #8b5a2b;
+    border-radius: 2px;
+    padding: 4px 10px;
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    font-size: 10pt;
+}
+
+QPushButton:hover {
+    background-color: #d4b483;
+    border-color: #6b0000;
+    color: #3b0000;
+}
+
+QPushButton:pressed {
+    background-color: #a07840;
+    border-color: #3b0000;
+    color: #fdf6e3;
+}
+
+/* ── Rand buttons — slightly greenish parchment ────────────── */
+QPushButton[text="Rand Race"],
+QPushButton[text="Rand Class"],
+QPushButton[text="Rand Name"],
+QPushButton[text="Rand Last Name"],
+QPushButton[text="Rand Level"],
+QPushButton[text="Rand XP"],
+QPushButton[text="Rand Age (with race)"],
+QPushButton[text="Rand Size (with race)"],
+QPushButton[text="Rand Alignment"],
+QPushButton[text="Rand Divinity"] {
+    background-color: #b8c49a;
+    border-color: #5a7040;
+    color: #1a2a00;
+}
+
+QPushButton[text="Rand Race"]:hover,
+QPushButton[text="Rand Class"]:hover,
+QPushButton[text="Rand Name"]:hover,
+QPushButton[text="Rand Last Name"]:hover,
+QPushButton[text="Rand Level"]:hover,
+QPushButton[text="Rand XP"]:hover,
+QPushButton[text="Rand Age (with race)"]:hover,
+QPushButton[text="Rand Size (with race)"]:hover,
+QPushButton[text="Rand Alignment"]:hover,
+QPushButton[text="Rand Divinity"]:hover {
+    background-color: #ccd4a8;
+    border-color: #6b0000;
+}
+
+/* ── Danger buttons ────────────────────────────────────────── */
+QPushButton#butMakeNPCFItablain {
+    background-color: #8b1a1a;
+    color: #fdf6e3;
+    border: 1px solid #5a0000;
+    font-weight: bold;
+}
+
+QPushButton#butMakeNPCFItablain:hover {
+    background-color: #a02020;
+    border-color: #3b0000;
+}
+
+QPushButton#butResetallstatsin {
+    background-color: #8b1a1a;
+    color: #fdf6e3;
+    border: 1px solid #5a0000;
+}
+
+QPushButton#butResetallstatsin:hover {
+    background-color: #a02020;
+    border-color: #3b0000;
+}
+
+/* ── Print / PDF buttons ───────────────────────────────────── */
+QPushButton#butPrintNPCinfo,
+QPushButton#butPrintNPCinfoPDF {
+    background-color: #2a4a6b;
+    color: #fdf6e3;
+    border: 1px solid #1a2a4b;
+}
+
+QPushButton#butPrintNPCinfo:hover,
+QPushButton#butPrintNPCinfoPDF:hover {
+    background-color: #3a5a8b;
+    border-color: #6b0000;
+}
+
+/* ── Output text area ──────────────────────────────────────── */
+QTextEdit#outNPCinfo {
+    background-color: #fdf6e3;
+    color: #1a0a00;
+    border: 2px solid #8b5a2b;
+    border-radius: 2px;
+    padding: 8px;
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    font-size: 10pt;
+}
+
+/* ── Scrollbars ────────────────────────────────────────────── */
+QScrollBar:vertical {
+    background: #e8d5b0;
+    width: 12px;
+    border: 1px solid #8b5a2b;
+    border-radius: 2px;
+}
+
+QScrollBar::handle:vertical {
+    background: #8b5a2b;
+    border-radius: 2px;
+    min-height: 20px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #6b0000;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+QScrollBar:horizontal {
+    background: #e8d5b0;
+    height: 12px;
+    border: 1px solid #8b5a2b;
+    border-radius: 2px;
+}
+
+QScrollBar::handle:horizontal {
+    background: #8b5a2b;
+    border-radius: 2px;
+    min-width: 20px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background: #6b0000;
+}
+
+QScrollBar::add-line:horizontal,
+QScrollBar::sub-line:horizontal {
+    width: 0px;
+}
+
+/* ── Tooltip ───────────────────────────────────────────────── */
+QToolTip {
+    background-color: #fdf6e3;
+    color: #1a0a00;
+    border: 1px solid #8b5a2b;
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    padding: 3px;
+}

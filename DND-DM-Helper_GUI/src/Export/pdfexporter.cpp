@@ -5,6 +5,7 @@
 #include <QFileInfo>
 #include <QFileDialog>
 #include <QDir>
+#include <QBuffer>
 
 namespace DND_GM_Helper_N {
 namespace Export_N {
@@ -26,10 +27,10 @@ bool PdfExporter::exportNpcToPdf(const DND_GM_Helper_N::NPC_N::NPC& npc, const Q
 
     // Build item rows
     QString itemRows = "";
-    if (npc.itemVector.empty()) {
+    if (npc.item_vector.empty()) {
         itemRows = "<tr><td colspan='5' style='color:#888;font-style:italic;padding:4px;'>No items</td></tr>";
     } else {
-        for (int i = 0; i < (int)npc.itemVector.size(); i++) {
+        for (int i = 0; i < (int)npc.item_vector.size(); i++) {
             QString bg = (i % 2 == 0) ? "#f5ecd7" : "#fdf6e3";
             itemRows += QString("<tr style=\"background:%1;\">"
                                 "<td>%2</td><td>%3</td>"
@@ -38,50 +39,50 @@ bool PdfExporter::exportNpcToPdf(const DND_GM_Helper_N::NPC_N::NPC& npc, const Q
                                 "<td align='right'>%6 g</td></tr>")
                             .arg(bg)
                             .arg(i + 1)
-                            .arg(QString::fromStdString(npc.itemVector[i]->name))
-                            .arg(QString::fromStdString(npc.itemVector[i]->description))
-                            .arg(npc.itemVector[i]->Prix)
-                            .arg(npc.itemVector[i]->Poids);
+                            .arg(QString::fromStdString(npc.item_vector[i]->name))
+                            .arg(QString::fromStdString(npc.item_vector[i]->description))
+                            .arg(npc.item_vector[i]->price)
+                            .arg(npc.item_vector[i]->weigh);
         }
     }
 
     // Calculate total inventory weight (items + armor + weapons)
-    int totalPoids = 0;
-    for (int i = 0; i < (int)npc.itemVector.size(); i++) {
-        totalPoids += npc.itemVector[i]->Poids;
+    int total_weigh = 0;
+    for (int i = 0; i < (int)npc.item_vector.size(); i++) {
+        total_weigh += npc.item_vector[i]->weigh;
     }
-    totalPoids += npc.Armor.Poids;
-    totalPoids += npc.Shield.Poids;
-    totalPoids += npc.Weapon1.Poids;
-    totalPoids += npc.Weapon2.Poids;
-    totalPoids += npc.Weapon3.Poids;
-    totalPoids += npc.Weapon4.Poids;
-    totalPoids += npc.Weapon5.Poids;
+    total_weigh += npc.armor.weigh;
+    total_weigh += npc.shield.weigh;
+    total_weigh += npc.weapon1.weigh;
+    total_weigh += npc.weapon2.weigh;
+    total_weigh += npc.weapon3.weigh;
+    total_weigh += npc.weapon4.weigh;
+    total_weigh += npc.weapon5.weigh;
 
     // Build weapon rows — only non-empty weapons, with damage dice
     struct WeaponRef {
         const DND_GM_Helper_N::Inventory_N::Weapon* w;
     };
     std::vector<WeaponRef> weapons = {
-        {&npc.Weapon1}, {&npc.Weapon2}, {&npc.Weapon3},
-        {&npc.Weapon4}, {&npc.Weapon5}
+        {&npc.weapon1}, {&npc.weapon2}, {&npc.weapon3},
+        {&npc.weapon4}, {&npc.weapon5}
     };
     QString weaponRows = "";
     int wi = 0;
     for (const auto& wr : weapons) {
-        if (wr.w->Name.empty()) continue;
+        if (wr.w->name.empty()) continue;
         QString bg = (wi % 2 == 0) ? "#fdf6e3" : "#f5ecd7";
         QString dice = QString("%1d%2")
-                           .arg(wr.w->Attack.Num_of_Dice)
-                           .arg(wr.w->Attack.Dice_Value);
+                           .arg(wr.w->attack.num_of_dice)
+                           .arg(wr.w->attack.dice_value);
         weaponRows += QString("<tr style=\"background:%1;\">"
                               "<td>%2</td>"
                               "<td style='font-size:10px;color:#555;'>%3</td>"
                               "<td align='center'><b>%4</b></td>"
                               "</tr>")
                           .arg(bg)
-                          .arg(QString::fromStdString(wr.w->Name))
-                          .arg(QString::fromStdString(wr.w->Type))
+                          .arg(QString::fromStdString(wr.w->name))
+                          .arg(QString::fromStdString(wr.w->type))
                           .arg(dice);
         wi++;
     }
@@ -91,14 +92,14 @@ bool PdfExporter::exportNpcToPdf(const DND_GM_Helper_N::NPC_N::NPC& npc, const Q
 
     // Build HP checkboxes — one per HP point, max 50
     QString hpBoxes = "";
-    int maxBoxes = qMin(npc.HP, 50);
+    int maxBoxes = qMin(npc.hp, 50);
     for (int i = 0; i < maxBoxes; i++) {
         hpBoxes += "&#9744; ";
         if ((i + 1) % 10 == 0) hpBoxes += "<br/>";
     }
-    if (npc.HP > 50) {
+    if (npc.hp > 50) {
         hpBoxes += QString("<span style='font-size:9px;color:#888;'>... +%1 more</span>")
-                       .arg(npc.HP - 50);
+                       .arg(npc.hp - 50);
     }
 
     QString html = QString(R"(
@@ -316,38 +317,214 @@ bool PdfExporter::exportNpcToPdf(const DND_GM_Helper_N::NPC_N::NPC& npc, const Q
 </body></html>
     )")
                        .arg(QString::fromStdString(npc.name),                                         // %1
-                            QString::fromStdString(npc.LastName),                                     // %2
+                            QString::fromStdString(npc.last_name),                                     // %2
                             QString::fromStdString(npc.race.name),                                    // %3
                             QString::fromStdString(npc.classtype.name))                               // %4
-                       .arg(QString::fromStdString(npc.Sexe))                                         // %5
-                       .arg(npc.Age)                                                                  // %6
+                       .arg(QString::fromStdString(npc.sexe))                                         // %5
+                       .arg(npc.age)                                                                  // %6
                        .arg(npc.level)                                                                // %7
-                       .arg(npc.XP)                                                                   // %8
-                       .arg(npc.HP)                                                                   // %9
-                       .arg(npc.CA)                                                                   // %10
-                       .arg(npc.Size)                                                                 // %11
-                       .arg(QString::fromStdString(npc.SizeCategory))                                 // %12
-                       .arg(npc.Natural_Armor)                                                        // %13
-                       .arg(QString::fromStdString(npc.alignment.alig1 + " " + npc.alignment.alig2)) // %14
+                       .arg(npc.xp)                                                                   // %8
+                       .arg(npc.hp)                                                                   // %9
+                       .arg(npc.ac)                                                                   // %10
+                       .arg(npc.size)                                                                 // %11
+                       .arg(QString::fromStdString(npc.size_category))                                 // %12
+                       .arg(npc.natural_armor)                                                        // %13
+                       .arg(QString::fromStdString(npc.alignment.part1_of_alignment + " " + npc.alignment.part2_of_alignment)) // %14
                        .arg(QString::fromStdString(npc.divinity.name))                                // %15
-                       .arg(npc.FOR).arg(bonus(npc.FOR_Bonus))                                        // %16 %17
-                       .arg(npc.DEX).arg(bonus(npc.DEX_Bonus))                                        // %18 %19
-                       .arg(npc.CON).arg(bonus(npc.CON_Bonus))                                        // %20 %21
-                       .arg(npc.INT).arg(bonus(npc.INT_Bonus))                                        // %22 %23
-                       .arg(npc.SAG).arg(bonus(npc.SAG_Bonus))                                        // %24 %25
-                       .arg(npc.CHA).arg(bonus(npc.CHA_Bonus))                                        // %26 %27
+                       .arg(npc.str).arg(bonus(npc.str_bonus))                                        // %16 %17
+                       .arg(npc.dex).arg(bonus(npc.dex_bonus))                                        // %18 %19
+                       .arg(npc.con).arg(bonus(npc.con_bonus))                                        // %20 %21
+                       .arg(npc.intl).arg(bonus(npc.intl_bonus))                                        // %22 %23
+                       .arg(npc.wis).arg(bonus(npc.wis_bonus))                                        // %24 %25
+                       .arg(npc.car).arg(bonus(npc.car_bonus))                                        // %26 %27
                        .arg(hpBoxes)                                                                  // %28
-                       .arg(QString::fromStdString(npc.Armor.Name))                                   // %29
-                       .arg(npc.Armor.Prot)                                                           // %30
-                       .arg(npc.Armor.MaxDEX_Bonus)                                                   // %31
-                       .arg(QString::fromStdString(npc.Armor.Type))                                   // %32
-                       .arg(QString::fromStdString(npc.Shield.Name))                                  // %33
-                       .arg(npc.Shield.Prot)                                                          // %34
-                       .arg(QString::fromStdString(npc.Shield.Type))                                  // %35
+                       .arg(QString::fromStdString(npc.armor.name))                                   // %29
+                       .arg(npc.armor.prot)                                                           // %30
+                       .arg(npc.armor.max_dex_bonus)                                                   // %31
+                       .arg(QString::fromStdString(npc.armor.type))                                   // %32
+                       .arg(QString::fromStdString(npc.shield.name))                                  // %33
+                       .arg(npc.shield.prot)                                                          // %34
+                       .arg(QString::fromStdString(npc.shield.type))                                  // %35
                        .arg(weaponRows)                                                               // %36
                        .arg(itemRows)                                                                 // %37
-                       .arg(totalPoids);                                                              // %38
+                       .arg(total_weigh);                                                              // %38
 
+    QTextDocument doc;
+    doc.setHtml(html);
+    doc.setPageSize(printer.pageRect(QPrinter::Point).size());
+    doc.print(&printer);
+
+    return QFileInfo::exists(filePath);
+}
+
+bool PdfExporter::exportEncounterToPdf(
+    const DND_GM_Helper_N::Encounter_N::Encounter& encounter,
+    const QString& filePath)
+{
+    QPrinter printer(QPrinter::HighResolution);
+    printer.setOutputFormat(QPrinter::PdfFormat);
+    printer.setOutputFileName(filePath);
+    printer.setPageSize(QPageSize::A4);
+    printer.setPageMargins(QMarginsF(10, 10, 10, 10), QPageLayout::Millimeter);
+
+    // ----------------------------
+    // BONUS HELPER
+    // ----------------------------
+    auto bonus = [](int b) -> QString {
+        return (b >= 0) ? QString("+%1").arg(b) : QString::number(b);
+    };
+
+    // ----------------------------
+    // SCALE + EMBED IMAGE (FIX)
+    // ----------------------------
+    QImage img;
+    img.load(encounter.image_path);
+
+    if (!img.isNull()) {
+        img = img.scaled(
+            300, 300,
+            Qt::KeepAspectRatioByExpanding,
+            Qt::SmoothTransformation
+            );
+    }
+
+    QByteArray byteArray;
+    QBuffer buffer(&byteArray);
+    buffer.open(QIODevice::WriteOnly);
+    img.save(&buffer, "PNG");
+
+    QString base64Image = QString(byteArray.toBase64());
+
+    // ----------------------------
+    // ATTACK TABLE
+    // ----------------------------
+    QString attackRows;
+
+    if (encounter.attacks.empty()) {
+        attackRows =
+            "<tr><td colspan='3' style='color:#888;font-style:italic;padding:4px;'>No natural attacks</td></tr>";
+    } else {
+        for (int i = 0; i < (int)encounter.attacks.size(); i++) {
+
+            QString bg = (i % 2 == 0) ? "#fdf6e3" : "#f5ecd7";
+
+            QString dice = QString("%1d%2")
+                               .arg(encounter.attacks[i].damage.num_of_dice)
+                               .arg(encounter.attacks[i].damage.dice_value);
+
+            attackRows += QString(
+                              "<tr style='background:%1;'>"
+                              "<td><b>%2</b></td>"
+                              "<td align='center'><b>%3</b></td>"
+                              "<td style='font-size:9px;color:#555;'>%4</td>"
+                              "</tr>"
+                              )
+                              .arg(bg)
+                              .arg(QString::fromStdString(encounter.attacks[i].name))
+                              .arg(dice)
+                              .arg(QString::fromStdString(encounter.attacks[i].description));
+        }
+    }
+
+    // ----------------------------
+    // HP BOXES
+    // ----------------------------
+    QString hpBoxes;
+    int maxBoxes = qMin(encounter.hp, 50);
+
+    for (int i = 0; i < maxBoxes; i++) {
+        hpBoxes += "&#9744; ";
+        if ((i + 1) % 10 == 0) hpBoxes += "<br/>";
+    }
+
+    if (encounter.hp > 50) {
+        hpBoxes += QString("<span style='font-size:9px;color:#888;'>... +%1 more</span>")
+                       .arg(encounter.hp - 50);
+    }
+
+    // ----------------------------
+    // HTML
+    // ----------------------------
+    QString html = QString(R"(
+<html>
+<body style="font-family: Georgia, serif; background:#fdf6e3; color:#1a0a00; margin:0;">
+
+<table width="100%" style="background:#1a3d00; color:#d4f5c8; font-size:20px;">
+<tr><td align="center">D&D ENCOUNTER SHEET</td></tr>
+</table>
+
+<table width="100%" style="background:#f5ecd7; margin-top:6px;">
+<tr>
+    <td style="font-size:18px; font-weight:bold;">%1</td>
+    <td align="right">
+       Race : %2 | Size: %3 (%4) | Age: %5 | Power: %6
+    </td>
+</tr>
+</table>
+
+<table width="100%" style="margin-top:6px;">
+<tr>
+
+<td width="50%" style="vertical-align:top;">
+    <b>Encounter Info</b><br>
+    HP: %7<br>
+    AC: %8<br>
+</td>
+
+<td width="50%" align="right">
+    <img src="data:image/png;base64,%IMG%"
+         width="88"
+         height="88"
+         style="border:2px solid #1a3d00;">
+</td>
+
+</tr>
+</table>
+
+<hr>
+
+<table width="100%">
+<tr><td><b>STR:</b> %9 %10</td><td><b>DEX:</b> %11 %12</td></tr>
+<tr><td><b>CON:</b> %13 %14</td><td><b>INT:</b> %15 %16</td></tr>
+<tr><td><b>WIS:</b> %17 %18</td><td><b>CHA:</b> %19 %20</td></tr>
+</table>
+
+<hr>
+
+<b>HP Tracking:</b><br>
+%21
+
+<hr>
+
+<table width="100%" border="1">
+<tr><th>Name</th><th>Damage</th><th>Description</th></tr>
+%22
+</table>
+
+</body>
+</html>
+)")
+                       .arg(QString::fromStdString(encounter.name)) // %1
+                       .arg(QString::fromStdString(encounter.race.name)) // #2
+                       .arg(encounter.size)                              // %3
+                       .arg(QString::fromStdString(encounter.size_category)) // %4
+                       .arg(encounter.age)                              // %5
+                       .arg(encounter.power)                            // %6
+                       .arg(encounter.hp)                               // %7
+                       .arg(encounter.ac)                               // %8
+                       .arg(encounter.str).arg(bonus(encounter.str_bonus)) // %9 %10
+                       .arg(encounter.dex).arg(bonus(encounter.dex_bonus)) // %11 %12
+                       .arg(encounter.con).arg(bonus(encounter.con_bonus)) // %13 %14
+                       .arg(encounter.intl).arg(bonus(encounter.intl_bonus)) // %15 %16
+                       .arg(encounter.wis).arg(bonus(encounter.wis_bonus)) // %17 %18
+                       .arg(encounter.car).arg(bonus(encounter.car_bonus)) // %19 %20
+                       .arg(hpBoxes)                                      // %21
+                       .arg(attackRows)                                   // %22
+                       .replace("%IMG%", base64Image);
+
+    // ----------------------------
+    // PRINT TO PDF
+    // ----------------------------
     QTextDocument doc;
     doc.setHtml(html);
     doc.setPageSize(printer.pageRect(QPrinter::Point).size());

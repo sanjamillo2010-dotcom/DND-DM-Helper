@@ -89,43 +89,43 @@ TEST(NPC_LVLFromXP, RoundTripConsistency) {
 
 TEST(NPC_CalculatBonus, FOR_10GivesBonus0) {
     NPC n;
-    n.FOR = 10;
+    n.str = 10;
     n.Calculat_Bonus("FOR");
-    EXPECT_EQ(n.FOR_Bonus, 0);
+    EXPECT_EQ(n.str_bonus, 0);
 }
 
 TEST(NPC_CalculatBonus, FOR_8GivesMinus1) {
     NPC n;
-    n.FOR = 8;
+    n.str = 8;
     n.Calculat_Bonus("FOR");
-    EXPECT_EQ(n.FOR_Bonus, -1);
+    EXPECT_EQ(n.str_bonus, -1);
 }
 
 TEST(NPC_CalculatBonus, DEX_14GivesPlus2) {
     NPC n;
-    n.DEX = 14;
+    n.dex = 14;
     n.Calculat_Bonus("DEX");
-    EXPECT_EQ(n.DEX_Bonus, 2);
+    EXPECT_EQ(n.dex_bonus, 2);
 }
 
 TEST(NPC_CalculatBonus, ALL_SetsAllBonuses) {
     NPC n;
-    n.FOR = 10; n.DEX = 12; n.CON = 14;
-    n.INT = 8;  n.SAG = 16; n.CHA = 18;
+    n.str = 10; n.dex = 12; n.con = 14;
+    n.intl = 8;  n.wis = 16; n.car = 18;
     n.Calculat_Bonus("ALL");
-    EXPECT_EQ(n.FOR_Bonus,  0);
-    EXPECT_EQ(n.DEX_Bonus,  1);
-    EXPECT_EQ(n.CON_Bonus,  2);
-    EXPECT_EQ(n.INT_Bonus, -1);
-    EXPECT_EQ(n.SAG_Bonus,  3);
-    EXPECT_EQ(n.CHA_Bonus,  4);
+    EXPECT_EQ(n.str_bonus,  0);
+    EXPECT_EQ(n.dex_bonus,  1);
+    EXPECT_EQ(n.con_bonus,  2);
+    EXPECT_EQ(n.intl_bonus, -1);
+    EXPECT_EQ(n.wis_bonus,  3);
+    EXPECT_EQ(n.car_bonus,  4);
 }
 
 TEST(NPC_CalculatBonus, UnknownKeyDoesNothing) {
     NPC n;
-    n.FOR_Bonus = 99;
+    n.str_bonus = 99;
     n.Calculat_Bonus("INVALID");
-    EXPECT_EQ(n.FOR_Bonus, 99); // unchanged
+    EXPECT_EQ(n.str_bonus, 99); // unchanged
 }
 
 // ─────────────────────────────────────────────
@@ -134,38 +134,38 @@ TEST(NPC_CalculatBonus, UnknownKeyDoesNothing) {
 
 TEST(NPC_SizeCategory, TinyBoundary) {
     NPC n;
-    n.Size = 1;  n.SizeCategoryfromSize(); EXPECT_EQ(n.SizeCategory, "Tiny");
-    n.Size = 20; n.SizeCategoryfromSize(); EXPECT_EQ(n.SizeCategory, "Tiny");
+    n.size = 1;  n.SizeCategoryfromSize(); EXPECT_EQ(n.size_category, "Tiny");
+    n.size = 20; n.SizeCategoryfromSize(); EXPECT_EQ(n.size_category, "Tiny");
 }
 
 TEST(NPC_SizeCategory, SmallBoundary) {
     NPC n;
-    n.Size = 21;  n.SizeCategoryfromSize(); EXPECT_EQ(n.SizeCategory, "Small");
-    n.Size = 100; n.SizeCategoryfromSize(); EXPECT_EQ(n.SizeCategory, "Small");
+    n.size = 21;  n.SizeCategoryfromSize(); EXPECT_EQ(n.size_category, "Small");
+    n.size = 100; n.SizeCategoryfromSize(); EXPECT_EQ(n.size_category, "Small");
 }
 
 TEST(NPC_SizeCategory, MediumBoundary) {
     NPC n;
-    n.Size = 101; n.SizeCategoryfromSize(); EXPECT_EQ(n.SizeCategory, "Medium");
-    n.Size = 190; n.SizeCategoryfromSize(); EXPECT_EQ(n.SizeCategory, "Medium");
+    n.size = 101; n.SizeCategoryfromSize(); EXPECT_EQ(n.size_category, "Medium");
+    n.size = 190; n.SizeCategoryfromSize(); EXPECT_EQ(n.size_category, "Medium");
 }
 
 TEST(NPC_SizeCategory, LargeBoundary) {
     NPC n;
-    n.Size = 191; n.SizeCategoryfromSize(); EXPECT_EQ(n.SizeCategory, "Large");
-    n.Size = 320; n.SizeCategoryfromSize(); EXPECT_EQ(n.SizeCategory, "Large");
+    n.size = 191; n.SizeCategoryfromSize(); EXPECT_EQ(n.size_category, "Large");
+    n.size = 320; n.SizeCategoryfromSize(); EXPECT_EQ(n.size_category, "Large");
 }
 
 TEST(NPC_SizeCategory, HugeBoundary) {
     NPC n;
-    n.Size = 321; n.SizeCategoryfromSize(); EXPECT_EQ(n.SizeCategory, "Huge");
-    n.Size = 640; n.SizeCategoryfromSize(); EXPECT_EQ(n.SizeCategory, "Huge");
+    n.size = 321; n.SizeCategoryfromSize(); EXPECT_EQ(n.size_category, "Huge");
+    n.size = 640; n.SizeCategoryfromSize(); EXPECT_EQ(n.size_category, "Huge");
 }
 
 TEST(NPC_SizeCategory, GargantuanBoundary) {
     NPC n;
-    n.Size = 641;   n.SizeCategoryfromSize(); EXPECT_EQ(n.SizeCategory, "Gargantuan");
-    n.Size = 99999; n.SizeCategoryfromSize(); EXPECT_EQ(n.SizeCategory, "Gargantuan");
+    n.size = 641;   n.SizeCategoryfromSize(); EXPECT_EQ(n.size_category, "Gargantuan");
+    n.size = 99999; n.SizeCategoryfromSize(); EXPECT_EQ(n.size_category, "Gargantuan");
 }
 
 // ─────────────────────────────────────────────
@@ -174,61 +174,61 @@ TEST(NPC_SizeCategory, GargantuanBoundary) {
 
 TEST(NPC_CalculatCA, BaseACNoModifiers) {
     NPC n;
-    n.DEX_Bonus    = 0;
-    n.SizeCategory = "Medium";
-    n.Natural_Armor = 0;
-    n.Armor.Prot   = 0;
-    n.Shield.Prot  = 0;
+    n.dex_bonus    = 0;
+    n.size_category = "Medium";
+    n.natural_armor = 0;
+    n.armor.prot   = 0;
+    n.shield.prot  = 0;
     EXPECT_EQ(n.Calculat_CA(), 10);
 }
 
 TEST(NPC_CalculatCA, DEXBonusApplied) {
     NPC n;
-    n.DEX_Bonus    = 3;
-    n.SizeCategory = "Medium";
-    n.Natural_Armor = 0;
-    n.Armor.Prot   = 0;
-    n.Shield.Prot  = 0;
+    n.dex_bonus    = 3;
+    n.size_category = "Medium";
+    n.natural_armor = 0;
+    n.armor.prot   = 0;
+    n.shield.prot  = 0;
     EXPECT_EQ(n.Calculat_CA(), 13);
 }
 
 TEST(NPC_CalculatCA, TinySizeBonus) {
     NPC n;
-    n.DEX_Bonus    = 0;
-    n.SizeCategory = "Tiny";
-    n.Natural_Armor = 0;
-    n.Armor.Prot   = 0;
-    n.Shield.Prot  = 0;
+    n.dex_bonus    = 0;
+    n.size_category = "Tiny";
+    n.natural_armor = 0;
+    n.armor.prot   = 0;
+    n.shield.prot  = 0;
     EXPECT_EQ(n.Calculat_CA(), 12); // 10 + 2
 }
 
 TEST(NPC_CalculatCA, LargeSizePenalty) {
     NPC n;
-    n.DEX_Bonus    = 0;
-    n.SizeCategory = "Large";
-    n.Natural_Armor = 0;
-    n.Armor.Prot   = 0;
-    n.Shield.Prot  = 0;
+    n.dex_bonus    = 0;
+    n.size_category = "Large";
+    n.natural_armor = 0;
+    n.armor.prot   = 0;
+    n.shield.prot  = 0;
     EXPECT_EQ(n.Calculat_CA(), 9); // 10 - 1
 }
 
 TEST(NPC_CalculatCA, HugeSizePenalty) {
     NPC n;
-    n.DEX_Bonus    = 0;
-    n.SizeCategory = "Huge";
-    n.Natural_Armor = 0;
-    n.Armor.Prot   = 0;
-    n.Shield.Prot  = 0;
+    n.dex_bonus    = 0;
+    n.size_category = "Huge";
+    n.natural_armor = 0;
+    n.armor.prot   = 0;
+    n.shield.prot  = 0;
     EXPECT_EQ(n.Calculat_CA(), 8); // 10 - 2
 }
 
 TEST(NPC_CalculatCA, AllBonusesCombined) {
     NPC n;
-    n.DEX_Bonus     = 2;
-    n.SizeCategory  = "Small";  // +1
-    n.Natural_Armor = 3;
-    n.Armor.Prot    = 4;
-    n.Shield.Prot   = 2;
+    n.dex_bonus     = 2;
+    n.size_category  = "Small";  // +1
+    n.natural_armor = 3;
+    n.armor.prot    = 4;
+    n.shield.prot   = 2;
     // 10 + 2 + 1 + 3 + 4 + 2 = 22
     EXPECT_EQ(n.Calculat_CA(), 22);
 }
@@ -240,29 +240,29 @@ TEST(NPC_CalculatCA, AllBonusesCombined) {
 TEST(NPC_ResetAllStats, ResetsToDefaults) {
     NPC n;
     n.name      = "Aragorn";
-    n.FOR       = 18;
+    n.str       = 18;
     n.level     = 15;
-    n.HP        = 200;
-    n.CA        = 25;
+    n.hp        = 200;
+    n.ac        = 25;
     n.Reset_All_Stats();
 
     EXPECT_EQ(n.name,      "");
-    EXPECT_EQ(n.LastName,  "");
-    EXPECT_EQ(n.FOR,       3);
-    EXPECT_EQ(n.DEX,       3);
-    EXPECT_EQ(n.CON,       3);
-    EXPECT_EQ(n.INT,       3);
-    EXPECT_EQ(n.SAG,       3);
-    EXPECT_EQ(n.CHA,       3);
-    EXPECT_EQ(n.FOR_Bonus, 0);
+    EXPECT_EQ(n.last_name,  "");
+    EXPECT_EQ(n.str,       3);
+    EXPECT_EQ(n.dex,       3);
+    EXPECT_EQ(n.con,       3);
+    EXPECT_EQ(n.intl,       3);
+    EXPECT_EQ(n.wis,       3);
+    EXPECT_EQ(n.car,       3);
+    EXPECT_EQ(n.str_bonus, 0);
     EXPECT_EQ(n.level,     1);
-    EXPECT_EQ(n.XP,        0);
-    EXPECT_EQ(n.HP,        0);
-    EXPECT_EQ(n.CA,        10);
-    EXPECT_EQ(n.Natural_Armor, 0);
-    EXPECT_EQ(n.SizeCategory,  "");
-    EXPECT_EQ(n.alignment.alig1, "");
-    EXPECT_EQ(n.alignment.alig2, "");
+    EXPECT_EQ(n.xp,        0);
+    EXPECT_EQ(n.hp,        0);
+    EXPECT_EQ(n.ac,        10);
+    EXPECT_EQ(n.natural_armor, 0);
+    EXPECT_EQ(n.size_category,  "");
+    EXPECT_EQ(n.alignment.part1_of_alignment, "");
+    EXPECT_EQ(n.alignment.part2_of_alignment, "");
 }
 
 // ─────────────────────────────────────────────

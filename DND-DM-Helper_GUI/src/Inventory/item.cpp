@@ -3,11 +3,11 @@
 namespace DND_GM_Helper_N {
 namespace Inventory_N {
 
-Item::Item(std::string iName , std::string idescription , int iPrix , int iPoids):
+Item::Item(std::string iName , std::string idescription , int iprice , int iweigh):
     name(iName),
     description(idescription),
-    Prix(iPrix),
-    Poids(iPoids)
+    price(iprice),
+    weigh(iweigh)
     {}
 
 } // namespace Inventory_N

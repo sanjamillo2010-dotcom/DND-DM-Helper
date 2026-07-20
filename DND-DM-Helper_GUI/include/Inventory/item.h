@@ -11,8 +11,8 @@ class Item
 public:
     std::string name;
     std::string description;
-    int Prix; //1 = 1 pc | 10 = 1 pa | 100 = 1 po | 1000 = 1 pp |
-    int Poids; //en 'g'
+    int price; //1 = 1 pc | 10 = 1 pa | 100 = 1 po | 1000 = 1 pp |
+    int weigh; //en 'g'
 
     Item(std::string iName , std::string idescription , int iPrix , int iPoids);
 };

@@ -1,0 +1,476 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>DND_GM_Helper</class>
+ <widget class="QWidget" name="DND_GM_Helper">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>643</height>
+   </rect>
+  </property>
+  <property name="sizePolicy">
+   <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+    <horstretch>0</horstretch>
+    <verstretch>0</verstretch>
+   </sizepolicy>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>800</width>
+    <height>580</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Widget</string>
+  </property>
+  <layout class="QGridLayout" name="gridLayout" rowstretch="0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0" columnstretch="0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0">
+   <item row="10" column="9" colspan="8">
+    <widget class="QPushButton" name="butRandAgein">
+     <property name="text">
+      <string>Rand Age (with race)</string>
+     </property>
+    </widget>
+   </item>
+   <item row="15" column="8" colspan="7">
+    <widget class="QPushButton" name="butDivinitybyaliment">
+     <property name="text">
+      <string>Divinity by Alignment</string>
+     </property>
+    </widget>
+   </item>
+   <item row="3" column="15" colspan="2">
+    <widget class="QPushButton" name="butRandRacein">
+     <property name="text">
+      <string>Rand Race</string>
+     </property>
+    </widget>
+   </item>
+   <item row="11" column="0" colspan="3">
+    <widget class="QLabel" name="Level">
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:14pt; font-weight:700;&quot;&gt;Level : &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+   </item>
+   <item row="3" column="9" colspan="6">
+    <widget class="QComboBox" name="ddRace">
+     <property name="sizePolicy">
+      <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+       <horstretch>0</horstretch>
+       <verstretch>0</verstretch>
+      </sizepolicy>
+     </property>
+     <item>
+      <property name="text">
+       <string>None</string>
+      </property>
+     </item>
+    </widget>
+   </item>
+   <item row="13" column="0" colspan="7">
+    <widget class="QLabel" name="Aliment">
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:14pt; font-weight:700;&quot;&gt;Alignment : &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+   </item>
+   <item row="4" column="3" colspan="6">
+    <widget class="QLineEdit" name="Classtxtin">
+     <property name="sizePolicy">
+      <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+       <horstretch>0</horstretch>
+       <verstretch>0</verstretch>
+      </sizepolicy>
+     </property>
+    </widget>
+   </item>
+   <item row="10" column="0" colspan="2">
+    <widget class="QLabel" name="Age">
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:14pt; font-weight:700;&quot;&gt;Age :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+   </item>
+   <item row="4" column="9" colspan="6">
+    <widget class="QComboBox" name="ddClassType">
+     <property name="sizePolicy">
+      <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+       <horstretch>0</horstretch>
+       <verstretch>0</verstretch>
+      </sizepolicy>
+     </property>
+     <item>
+      <property name="text">
+       <string>None</string>
+      </property>
+     </item>
+    </widget>
+   </item>
+   <item row="10" column="2" colspan="7">
+    <widget class="QLineEdit" name="agetxtin"/>
+   </item>
+   <item row="11" column="8" colspan="3">
+    <widget class="QPushButton" name="butrandlevel">
+     <property name="text">
+      <string>Rand Level</string>
+     </property>
+    </widget>
+   </item>
+   <item row="8" column="0" colspan="5">
+    <widget class="QLabel" name="Gender">
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:14pt; font-weight:700;&quot;&gt;Gender :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+   </item>
+   <item row="13" column="8" colspan="5">
+    <widget class="QComboBox" name="ddAlimetin">
+     <property name="sizePolicy">
+      <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+       <horstretch>0</horstretch>
+       <verstretch>0</verstretch>
+      </sizepolicy>
+     </property>
+     <item>
+      <property name="text">
+       <string>No alignment</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Lawful Good</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Neutral Good</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Chaotic Good</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Lawful Neutral</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>True Neutra</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Chaotic Neutral</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Lawful Evil</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Neutral Evil</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Chaotic Evil</string>
+      </property>
+     </item>
+    </widget>
+   </item>
+   <item row="6" column="12" colspan="5">
+    <widget class="QComboBox" name="ddLastName">
+     <property name="sizePolicy">
+      <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+       <horstretch>0</horstretch>
+       <verstretch>0</verstretch>
+      </sizepolicy>
+     </property>
+     <item>
+      <property name="text">
+       <string>None</string>
+      </property>
+     </item>
+    </widget>
+   </item>
+   <item row="12" column="8" colspan="7">
+    <widget class="QPushButton" name="butCalculatehp">
+     <property name="text">
+      <string>Calculate HP (with class)</string>
+     </property>
+    </widget>
+   </item>
+   <item row="5" column="4" colspan="5">
+    <widget class="QLineEdit" name="Nametxtin">
+     <property name="sizePolicy">
+      <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+       <horstretch>0</horstretch>
+       <verstretch>0</verstretch>
+      </sizepolicy>
+     </property>
+    </widget>
+   </item>
+   <item row="6" column="8" colspan="4">
+    <widget class="QLineEdit" name="LastNametxtin"/>
+   </item>
+   <item row="11" column="11" colspan="3">
+    <widget class="QLabel" name="XP">
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:14pt; font-weight:700;&quot;&gt;| XP : &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+   </item>
+   <item row="3" column="0" colspan="2">
+    <widget class="QLabel" name="Race">
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:14pt; font-weight:700;&quot;&gt;Race :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+   </item>
+   <item row="8" column="10" colspan="3">
+    <widget class="QPushButton" name="butMalein">
+     <property name="text">
+      <string>Male</string>
+     </property>
+    </widget>
+   </item>
+   <item row="13" column="13" colspan="4">
+    <widget class="QPushButton" name="butRandAlignmentin">
+     <property name="text">
+      <string>Rand Alignment</string>
+     </property>
+    </widget>
+   </item>
+   <item row="12" column="0">
+    <widget class="QLabel" name="HP">
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:14pt; font-weight:700;&quot;&gt;HP : &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+   </item>
+   <item row="11" column="3" colspan="4">
+    <widget class="QLineEdit" name="leveltxtin"/>
+   </item>
+   <item row="6" column="0" rowspan="2" colspan="8">
+    <widget class="QLabel" name="Last_Name">
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:14pt; font-weight:700;&quot;&gt;Last Name : &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+   </item>
+   <item row="3" column="2" colspan="7">
+    <widget class="QLineEdit" name="Racetxtin">
+     <property name="sizePolicy">
+      <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+       <horstretch>0</horstretch>
+       <verstretch>0</verstretch>
+      </sizepolicy>
+     </property>
+    </widget>
+   </item>
+   <item row="11" column="16">
+    <widget class="QPushButton" name="butRandXP">
+     <property name="text">
+      <string>Rand XP</string>
+     </property>
+    </widget>
+   </item>
+   <item row="18" column="0" colspan="5">
+    <widget class="QPushButton" name="butMainMenuin">
+     <property name="text">
+      <string>Main menu </string>
+     </property>
+    </widget>
+   </item>
+   <item row="12" column="1" colspan="6">
+    <widget class="QLineEdit" name="HPtxtin"/>
+   </item>
+   <item row="5" column="15" colspan="2">
+    <widget class="QPushButton" name="butRaceNamein">
+     <property name="text">
+      <string>Rand Name</string>
+     </property>
+    </widget>
+   </item>
+   <item row="18" column="5">
+    <widget class="QPushButton" name="butResetallstatsin">
+     <property name="text">
+      <string>Reset all stats</string>
+     </property>
+    </widget>
+   </item>
+   <item row="8" column="15" colspan="2">
+    <widget class="QPushButton" name="butNonBinaryin">
+     <property name="text">
+      <string>Non Binary</string>
+     </property>
+    </widget>
+   </item>
+   <item row="14" column="6" colspan="11">
+    <widget class="QComboBox" name="ddDivinity">
+     <property name="sizePolicy">
+      <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+       <horstretch>0</horstretch>
+       <verstretch>0</verstretch>
+      </sizepolicy>
+     </property>
+     <item>
+      <property name="text">
+       <string>No divinity</string>
+      </property>
+     </item>
+    </widget>
+   </item>
+   <item row="9" column="0" colspan="2">
+    <widget class="QLabel" name="Size">
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:14pt; font-weight:700;&quot;&gt;Size :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+   </item>
+   <item row="15" column="0" colspan="8">
+    <widget class="QPushButton" name="butRandDivinity">
+     <property name="text">
+      <string>Rand Divinity</string>
+     </property>
+    </widget>
+   </item>
+   <item row="9" column="2" colspan="7">
+    <widget class="QLineEdit" name="Sizetxtin">
+     <property name="sizePolicy">
+      <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+       <horstretch>0</horstretch>
+       <verstretch>0</verstretch>
+      </sizepolicy>
+     </property>
+    </widget>
+   </item>
+   <item row="8" column="5" colspan="5">
+    <widget class="QLineEdit" name="Sexetxtin"/>
+   </item>
+   <item row="16" column="0" colspan="11">
+    <widget class="QPushButton" name="butMakeNPCFItablain">
+     <property name="text">
+      <string>Make NPC a Fightable NPC</string>
+     </property>
+    </widget>
+   </item>
+   <item row="7" column="7" colspan="5">
+    <widget class="QPushButton" name="butRandLastNamein">
+     <property name="text">
+      <string>Rand Last Name</string>
+     </property>
+    </widget>
+   </item>
+   <item row="9" column="9" colspan="8">
+    <widget class="QPushButton" name="butRandsize">
+     <property name="text">
+      <string>Rand Size (with race)</string>
+     </property>
+    </widget>
+   </item>
+   <item row="4" column="0" colspan="2">
+    <widget class="QLabel" name="Class">
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:14pt; font-weight:700;&quot;&gt;Class :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+   </item>
+   <item row="11" column="14" colspan="2">
+    <widget class="QLineEdit" name="xptxtin"/>
+   </item>
+   <item row="0" column="16">
+    <widget class="QPushButton" name="butPrintNPCinfo">
+     <property name="text">
+      <string>Print NPC info</string>
+     </property>
+    </widget>
+   </item>
+   <item row="4" column="15" colspan="2">
+    <widget class="QPushButton" name="butRandClassin">
+     <property name="text">
+      <string>Rand Class</string>
+     </property>
+    </widget>
+   </item>
+   <item row="2" column="17" rowspan="17" colspan="2">
+    <widget class="QTextEdit" name="outNPCinfo">
+     <property name="sizePolicy">
+      <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+       <horstretch>3</horstretch>
+       <verstretch>1</verstretch>
+      </sizepolicy>
+     </property>
+     <property name="minimumSize">
+      <size>
+       <width>220</width>
+       <height>0</height>
+      </size>
+     </property>
+     <property name="readOnly">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+   <item row="8" column="13" colspan="2">
+    <widget class="QPushButton" name="butFemalein">
+     <property name="text">
+      <string>Female</string>
+     </property>
+    </widget>
+   </item>
+   <item row="14" column="0" colspan="5">
+    <widget class="QLabel" name="Divinity">
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:14pt; font-weight:700;&quot;&gt;Divinity : &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+   </item>
+   <item row="5" column="0" colspan="4">
+    <widget class="QLabel" name="Name">
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:14pt; font-weight:700;&quot;&gt;Name :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+   </item>
+   <item row="5" column="9" colspan="6">
+    <widget class="QComboBox" name="ddName">
+     <property name="sizePolicy">
+      <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+       <horstretch>0</horstretch>
+       <verstretch>0</verstretch>
+      </sizepolicy>
+     </property>
+     <item>
+      <property name="text">
+       <string>None</string>
+      </property>
+     </item>
+    </widget>
+   </item>
+   <item row="0" column="17" colspan="2">
+    <widget class="QPushButton" name="butPrintNPCinfoPDF">
+     <property name="text">
+      <string>Download NPC Info as PDF</string>
+     </property>
+    </widget>
+   </item>
+   <item row="0" column="0" colspan="15">
+    <widget class="QLabel" name="label_8">
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:26pt; font-weight:700;&quot;&gt;NPC Creator&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

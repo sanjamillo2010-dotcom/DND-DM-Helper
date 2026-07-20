@@ -1,0 +1,7560 @@
+encounter_conf:
+    encounter_list:
+        - aboleth
+        - achaierai
+        - air_elemental_small
+        - air_elemental_medium
+        - air_elemental_large
+        - air_elemental_huge
+        - air_elemental_greater
+        - air_elemental_elder
+        - air_mephit
+        - allip
+        - ankheg
+        - annis
+        - ape
+        - aranea
+        - assassin_vine
+        - babau
+        - baboon
+        - badger
+        - balor
+        - barghest
+        - greater_barghest
+        - basilisk
+        - bat
+        - black_bear
+        - brown_bear
+        - polar_bear
+        - bebilith
+        - behir
+        - belker
+        - bison
+        - black_pudding
+        - blink_dog
+        - boar
+        - bodak
+        - bugbear
+        - bulette
+        - camel
+        - carrion_crawler
+        - centipede_swarm
+        - chaos_beast
+        - cheetah
+        - chimera
+        - choker
+        - chuul
+        - cloaker
+        - cockatrice
+        - couatl
+        - crocodile
+        - giant_crocodile
+        - darkmantle
+        - deinonychus
+        - delver
+        - destrachan
+        - digester
+        - dire_ape
+        - dire_badger
+        - dire_bat
+        - dire_bear
+        - dire_boar
+        - dire_lion
+        - dire_rat
+        - dire_shark
+        - dire_tiger
+        - dire_weasel
+        - dire_wolf
+        - dire_wolverine
+        - doppelganger
+        - earth_elemental_small
+        - earth_elemental_medium
+        - earth_elemental_large
+        - earth_elemental_huge
+        - earth_elemental_greater
+        - earth_elemental_elder
+        - earth_mephit
+        - elasmosaurus
+        - elephant
+        - ettin
+        - fire_elemental_small
+        - fire_elemental_medium
+        - fire_elemental_large
+        - fire_elemental_huge
+        - fire_elemental_greater
+        - fire_elemental_elder
+        - fire_mephit
+        - formian_worker
+        - formian_warrior
+        - formian_taskmaster
+        - formian_myrmarch
+        - formian_queen
+        - frost_worm
+        - gargoyle
+        - gelatinous_cube
+        - ghaele
+        - ghoul
+        - ghast
+        - giant_ant_worker
+        - giant_ant_soldier
+        - giant_ant_queen
+        - giant_bee
+        - giant_bombardier_beetle
+        - giant_fire_beetle
+        - giant_stag_beetle
+        - giant_praying_mantis
+        - giant_wasp
+        - girallon
+        - gnoll
+        - goblin
+        - golem_clay
+        - golem_flesh
+        - golem_iron
+        - golem_stone
+        - gorgon
+        - gray_render
+        - griffon
+        - grimlock
+        - gynosphinx
+        - androsphinx
+        - harpy
+        - hell_hound
+        - nessian_warhound
+        - hippogriff
+        - hobgoblin
+        - homunculus
+        - howler
+        - hydra_5heads
+        - hydra_6heads
+        - hydra_12heads
+        - ice_mephit
+        - kobold
+        - kraken
+        - kuo_toa
+        - lamia
+        - lammasu
+        - leopard
+        - lion
+        - lizardfolk
+        - locust_swarm
+        - magmin
+        - manticore
+        - medusa
+        - megaraptor
+        - merfolk
+        - minotaur
+        - mohrg
+        - monkey
+        - mule
+        - mummy
+        - naga_dark
+        - naga_guardian
+        - naga_spirit
+        - naga_water
+        - night_hag
+        - nightmare
+        - nightshade_nightcrawler
+        - nightshade_nightwalker
+        - nightshade_nightwing
+        - nymph
+        - octopus
+        - giant_octopus
+        - ogre
+        - ogre_mage
+        - orca
+        - orc
+        - otyugh
+        - owl
+        - giant_owl
+        - owlbear
+        - pegasus
+        - phase_spider
+        - pixie
+        - pseudodragon
+        - purple_worm
+        - pyrohydra_5heads
+        - rakshasa
+        - rast
+        - rat
+        - rat_swarm
+        - raven
+        - remorhaz
+        - rhinoceros
+        - roc
+        - roper
+        - rust_monster
+        - sahuagin
+        - salamander_flamebrother
+        - salamander_average
+        - salamander_noble
+        - satyr
+        - scorpion_monstrous_small
+        - scorpion_monstrous_medium
+        - scorpion_monstrous_large
+        - scorpion_monstrous_huge
+        - scorpion_monstrous_gargantuan
+        - scorpion_monstrous_colossal
+        - sea_cat
+        - sea_hag
+        - shadow
+        - greater_shadow
+        - shambling_mound
+        - shark_medium
+        - shark_large
+        - shark_huge
+        - shield_guardian
+        - shocker_lizard
+        - skeleton_human
+        - skeleton_wolf
+        - skeleton_owlbear
+        - skum
+        - snake_constrictor
+        - snake_giant_constrictor
+        - spectre
+        - spider_monstrous_tiny
+        - spider_monstrous_small
+        - spider_monstrous_medium
+        - spider_monstrous_large
+        - spider_monstrous_huge
+        - spider_monstrous_gargantuan
+        - spider_monstrous_colossal
+        - spider_swarm
+        - squid
+        - giant_squid
+        - stirge
+        - succubus
+        - tarrasque
+        - tendriculos
+        - thoqqua
+        - tiger
+        - titan
+        - toad
+        - treant
+        - triceratops
+        - triton
+        - troglodyte
+        - troll
+        - cave_troll
+        - scrag
+        - tyrannosaurus
+        - unicorn
+        - vampire_spawn
+        - vargouille
+        - violet_fungus
+        - vrock
+        - wasp_swarm
+        - water_elemental_small
+        - water_elemental_medium
+        - water_elemental_large
+        - water_elemental_huge
+        - water_elemental_greater
+        - water_elemental_elder
+        - water_mephit
+        - weasel
+        - wereboar
+        - werebear
+        - wererat
+        - weretiger
+        - werewolf
+        - will_o_wisp
+        - winter_wolf
+        - wolf
+        - wolverine
+        - worg
+        - wraith
+        - dread_wraith
+        - wyvern
+        - xorn_minor
+        - xorn_average
+        - xorn_elder
+        - yeth_hound
+        - yuan_ti_pureblood
+        - yuan_ti_halfblood
+        - yuan_ti_abomination
+        - zombie_human
+        - zombie_troglodyte
+        - zombie_ogre
+
+    # ------------------------------------------------------------------ A
+    aboleth:
+        name: "Aboleth"
+        race: "Aboleth"
+        hp: 63
+        ac: 16
+        str: 26
+        dex: 12
+        con: 20
+        intl: 15
+        wis: 17
+        car: 17
+        max_size: 20
+        max_age: 10000
+        attaks:
+            num_of_attaks: 4
+            1:
+                name: "Tentacle"
+                num_of_dice: 1
+                dice_value: 6
+                description: "plus 6 str damage, DC 19 Fort or skin transforms to membrane"
+            2:
+                name: "Tentacle"
+                num_of_dice: 1
+                dice_value: 6
+                description: "plus 6 str damage"
+            3:
+                name: "Tentacle"
+                num_of_dice: 1
+                dice_value: 6
+                description: "plus 6 str damage"
+            4:
+                name: "Tentacle"
+                num_of_dice: 1
+                dice_value: 6
+                description: "plus 6 str damage"
+
+    achaierai:
+        name: "Achaierai"
+        race: "Achaierai"
+        hp: 52
+        ac: 20
+        str: 19
+        dex: 13
+        con: 14
+        intl: 11
+        wis: 14
+        car: 16
+        max_size: 15
+        max_age: 500
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Front claw"
+            2:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Front claw"
+            3:
+                name: "Bite"
+                num_of_dice: 4
+                dice_value: 6
+                description: "Main bite attack"
+
+    # ------------------------------------------------------------------ AIR ELEMENTALS
+    air_elemental_small:
+        name: "Air Elemental (Small)"
+        race: "Air Elemental"
+        hp: 11
+        ac: 17
+        str: 10
+        dex: 17
+        con: 10
+        intl: 4
+        wis: 11
+        car: 11
+        max_size: 4
+        max_age: 1000
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Slam"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Air slam"
+
+    air_elemental_medium:
+        name: "Air Elemental (Medium)"
+        race: "Air Elemental"
+        hp: 30
+        ac: 18
+        str: 12
+        dex: 19
+        con: 10
+        intl: 4
+        wis: 11
+        car: 11
+        max_size: 8
+        max_age: 1000
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Slam"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Air slam"
+
+    air_elemental_large:
+        name: "Air Elemental (Large)"
+        race: "Air Elemental"
+        hp: 52
+        ac: 19
+        str: 14
+        dex: 21
+        con: 10
+        intl: 6
+        wis: 11
+        car: 11
+        max_size: 16
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Air slam"
+            2:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Air slam"
+
+    air_elemental_huge:
+        name: "Air Elemental (Huge)"
+        race: "Air Elemental"
+        hp: 95
+        ac: 20
+        str: 18
+        dex: 23
+        con: 10
+        intl: 6
+        wis: 11
+        car: 11
+        max_size: 25
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Air slam"
+            2:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Air slam"
+
+    air_elemental_greater:
+        name: "Air Elemental (Greater)"
+        race: "Air Elemental"
+        hp: 136
+        ac: 21
+        str: 20
+        dex: 25
+        con: 10
+        intl: 8
+        wis: 11
+        car: 11
+        max_size: 32
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 10
+                description: "Air slam"
+            2:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 10
+                description: "Air slam"
+
+    air_elemental_elder:
+        name: "Air Elemental (Elder)"
+        race: "Air Elemental"
+        hp: 204
+        ac: 22
+        str: 22
+        dex: 27
+        con: 10
+        intl: 10
+        wis: 11
+        car: 11
+        max_size: 40
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 4
+                dice_value: 8
+                description: "Air slam"
+            2:
+                name: "Slam"
+                num_of_dice: 4
+                dice_value: 8
+                description: "Air slam"
+
+    air_mephit:
+        name: "Air Mephit"
+        race: "Air Mephit"
+        hp: 19
+        ac: 17
+        str: 10
+        dex: 17
+        con: 10
+        intl: 6
+        wis: 11
+        car: 15
+        max_size: 4
+        max_age: 500
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Claw slash"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Claw slash"
+
+    allip:
+        name: "Allip"
+        race: "Allip"
+        hp: 26
+        ac: 15
+        str: 0
+        dex: 15
+        con: 0
+        intl: 11
+        wis: 11
+        car: 18
+        max_size: 5
+        max_age: 500
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Incorporeal Touch"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Wisdom drain 2d4, DC 16 Will or babble"
+
+    ankheg:
+        name: "Ankheg"
+        race: "Ankheg"
+        hp: 28
+        ac: 18
+        str: 25
+        dex: 10
+        con: 17
+        intl: 1
+        wis: 13
+        car: 6
+        max_size: 15
+        max_age: 100
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 6
+                description: "plus 1d4 acid damage, grab on hit"
+
+    annis:
+        name: "Annis"
+        race: "Annis Hag"
+        hp: 45
+        ac: 20
+        str: 25
+        dex: 12
+        con: 20
+        intl: 13
+        wis: 13
+        car: 10
+        max_size: 16
+        max_age: 500
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw rake"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw rake"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Bite attack"
+
+    ape:
+        name: "Ape"
+        race: "Ape"
+        hp: 29
+        ac: 14
+        str: 21
+        dex: 15
+        con: 14
+        intl: 2
+        wis: 12
+        car: 7
+        max_size: 12
+        max_age: 50
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw swipe"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw swipe"
+
+    aranea:
+        name: "Aranea"
+        race: "Aranea"
+        hp: 22
+        ac: 13
+        str: 11
+        dex: 13
+        con: 11
+        intl: 14
+        wis: 13
+        car: 14
+        max_size: 5
+        max_age: 200
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "DC 13 Fort or 1d6 Str damage (poison)"
+
+    assassin_vine:
+        name: "Assassin Vine"
+        race: "Assassin Vine"
+        hp: 30
+        ac: 15
+        str: 20
+        dex: 6
+        con: 14
+        intl: 0
+        wis: 13
+        car: 9
+        max_size: 20
+        max_age: 500
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Slam"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Grab on hit, then constrict 1d6+7"
+
+    # ------------------------------------------------------------------ B
+    babau:
+        name: "Babau"
+        race: "Babau Demon"
+        hp: 66
+        ac: 19
+        str: 21
+        dex: 14
+        con: 17
+        intl: 14
+        wis: 13
+        car: 16
+        max_size: 10
+        max_age: 1000
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw slash"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw slash"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Bite"
+
+    baboon:
+        name: "Baboon"
+        race: "Baboon"
+        hp: 5
+        ac: 13
+        str: 12
+        dex: 14
+        con: 12
+        intl: 2
+        wis: 12
+        car: 4
+        max_size: 5
+        max_age: 30
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Bite"
+
+    badger:
+        name: "Badger"
+        race: "Badger"
+        hp: 6
+        ac: 15
+        str: 8
+        dex: 17
+        con: 15
+        intl: 2
+        wis: 12
+        car: 6
+        max_size: 3
+        max_age: 20
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 2
+                description: "Front claw"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 2
+                description: "Front claw"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Bite"
+
+    balor:
+        name: "Balor"
+        race: "Balor Demon"
+        hp: 290
+        ac: 35
+        str: 35
+        dex: 19
+        con: 31
+        intl: 24
+        wis: 24
+        car: 26
+        max_size: 20
+        max_age: 10000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Longsword"
+                num_of_dice: 2
+                dice_value: 6
+                description: "+1 vorpal longsword, vorpal on nat 20"
+            2:
+                name: "Whip"
+                num_of_dice: 1
+                dice_value: 4
+                description: "+1 flaming whip, entangle and 3d6 fire"
+
+    barghest:
+        name: "Barghest"
+        race: "Barghest"
+        hp: 33
+        ac: 17
+        str: 17
+        dex: 15
+        con: 15
+        intl: 14
+        wis: 13
+        car: 14
+        max_size: 8
+        max_age: 500
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Main bite"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw"
+            3:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw"
+
+    greater_barghest:
+        name: "Greater Barghest"
+        race: "Greater Barghest"
+        hp: 76
+        ac: 20
+        str: 23
+        dex: 17
+        con: 19
+        intl: 16
+        wis: 15
+        car: 16
+        max_size: 12
+        max_age: 500
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Main bite"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw"
+            3:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw"
+
+    basilisk:
+        name: "Basilisk"
+        race: "Basilisk"
+        hp: 45
+        ac: 16
+        str: 15
+        dex: 8
+        con: 15
+        intl: 2
+        wis: 12
+        car: 11
+        max_size: 12
+        max_age: 100
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Bite, gaze attack: DC 13 Fort or petrified"
+
+    bat:
+        name: "Bat"
+        race: "Bat"
+        hp: 2
+        ac: 16
+        str: 1
+        dex: 15
+        con: 10
+        intl: 2
+        wis: 14
+        car: 4
+        max_size: 1
+        max_age: 15
+        attaks:
+            num_of_attaks: 0
+            1:
+                name: "None"
+                num_of_dice: 0
+                dice_value: 0
+                description: "No attack"
+
+    black_bear:
+        name: "Black Bear"
+        race: "Bear"
+        hp: 19
+        ac: 13
+        str: 19
+        dex: 13
+        con: 15
+        intl: 2
+        wis: 12
+        car: 6
+        max_size: 10
+        max_age: 25
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw, hug if both hit for 1d6+4"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw"
+
+    brown_bear:
+        name: "Brown Bear"
+        race: "Bear"
+        hp: 51
+        ac: 15
+        str: 27
+        dex: 13
+        con: 19
+        intl: 2
+        wis: 12
+        car: 6
+        max_size: 15
+        max_age: 30
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Claw, improved grab"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Claw"
+
+    polar_bear:
+        name: "Polar Bear"
+        race: "Bear"
+        hp: 52
+        ac: 15
+        str: 27
+        dex: 13
+        con: 19
+        intl: 2
+        wis: 12
+        car: 6
+        max_size: 15
+        max_age: 30
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Claw, improved grab"
+            2:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Claw"
+
+    bebilith:
+        name: "Bebilith"
+        race: "Bebilith Demon"
+        hp: 150
+        ac: 22
+        str: 28
+        dex: 12
+        con: 24
+        intl: 11
+        wis: 13
+        car: 13
+        max_size: 25
+        max_age: 10000
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Bite, DC 22 Fort or poison 1d6 Con/2d6 Con"
+            2:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 4
+                description: "Claw"
+            3:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 4
+                description: "Claw"
+
+    behir:
+        name: "Behir"
+        race: "Behir"
+        hp: 94
+        ac: 20
+        str: 26
+        dex: 15
+        con: 21
+        intl: 7
+        wis: 14
+        car: 12
+        max_size: 25
+        max_age: 500
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Bite, grab then rake 2d4, lightning 7d6 DC 19 Ref half"
+
+    belker:
+        name: "Belker"
+        race: "Belker"
+        hp: 38
+        ac: 22
+        str: 14
+        dex: 21
+        con: 0
+        intl: 6
+        wis: 11
+        car: 11
+        max_size: 10
+        max_age: 1000
+        attaks:
+            num_of_attaks: 4
+            1:
+                name: "Wing"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Wing buffet"
+            2:
+                name: "Wing"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Wing buffet"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Bite"
+            4:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Smoke claws"
+
+    bison:
+        name: "Bison"
+        race: "Bison"
+        hp: 37
+        ac: 13
+        str: 22
+        dex: 10
+        con: 16
+        intl: 2
+        wis: 11
+        car: 4
+        max_size: 18
+        max_age: 25
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Gore"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Horn gore, stampede trample 1d12+5"
+
+    black_pudding:
+        name: "Black Pudding"
+        race: "Black Pudding"
+        hp: 115
+        ac: 3
+        str: 17
+        dex: 5
+        con: 22
+        intl: 0
+        wis: 1
+        car: 1
+        max_size: 25
+        max_age: 1000
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Acid 2d6 + corrode metal"
+
+    blink_dog:
+        name: "Blink Dog"
+        race: "Blink Dog"
+        hp: 22
+        ac: 16
+        str: 10
+        dex: 13
+        con: 12
+        intl: 10
+        wis: 13
+        car: 11
+        max_size: 8
+        max_age: 50
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Bite"
+
+    boar:
+        name: "Boar"
+        race: "Boar"
+        hp: 11
+        ac: 16
+        str: 15
+        dex: 10
+        con: 17
+        intl: 2
+        wis: 13
+        car: 4
+        max_size: 6
+        max_age: 20
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Gore"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Gore, ferocity (fights until -10 hp)"
+
+    bodak:
+        name: "Bodak"
+        race: "Bodak"
+        hp: 60
+        ac: 20
+        str: 17
+        dex: 13
+        con: 0
+        intl: 6
+        wis: 12
+        car: 12
+        max_size: 10
+        max_age: 1000
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Slam"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Slam; Death Gaze DC 15 Fort or die"
+
+    bugbear:
+        name: "Bugbear"
+        race: "Bugbear"
+        hp: 16
+        ac: 17
+        str: 15
+        dex: 12
+        con: 13
+        intl: 10
+        wis: 10
+        car: 9
+        max_size: 9
+        max_age: 80
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Morningstar"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Morningstar (or claws 1d3x2 + bite 1d2)"
+
+    bulette:
+        name: "Bulette"
+        race: "Bulette"
+        hp: 94
+        ac: 22
+        str: 27
+        dex: 15
+        con: 24
+        intl: 2
+        wis: 13
+        car: 6
+        max_size: 18
+        max_age: 100
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Bite"
+            2:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Front claw"
+            3:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Front claw"
+
+    # ------------------------------------------------------------------ C
+    camel:
+        name: "Camel"
+        race: "Camel"
+        hp: 19
+        ac: 13
+        str: 18
+        dex: 16
+        con: 14
+        intl: 2
+        wis: 11
+        car: 4
+        max_size: 14
+        max_age: 40
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Bite"
+
+    carrion_crawler:
+        name: "Carrion Crawler"
+        race: "Carrion Crawler"
+        hp: 30
+        ac: 17
+        str: 14
+        dex: 13
+        con: 14
+        intl: 1
+        wis: 11
+        car: 6
+        max_size: 12
+        max_age: 50
+        attaks:
+            num_of_attaks: 8
+            1:
+                name: "Tentacle"
+                num_of_dice: 0
+                dice_value: 0
+                description: "DC 13 Fort or paralyzed 2d6 rounds"
+            2:
+                name: "Tentacle"
+                num_of_dice: 0
+                dice_value: 0
+                description: "DC 13 Fort or paralyzed 2d6 rounds"
+            3:
+                name: "Tentacle"
+                num_of_dice: 0
+                dice_value: 0
+                description: "DC 13 Fort or paralyzed 2d6 rounds"
+            4:
+                name: "Tentacle"
+                num_of_dice: 0
+                dice_value: 0
+                description: "DC 13 Fort or paralyzed 2d6 rounds"
+            5:
+                name: "Tentacle"
+                num_of_dice: 0
+                dice_value: 0
+                description: "DC 13 Fort or paralyzed 2d6 rounds"
+            6:
+                name: "Tentacle"
+                num_of_dice: 0
+                dice_value: 0
+                description: "DC 13 Fort or paralyzed 2d6 rounds"
+            7:
+                name: "Tentacle"
+                num_of_dice: 0
+                dice_value: 0
+                description: "DC 13 Fort or paralyzed 2d6 rounds"
+            8:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Bite"
+
+    centipede_swarm:
+        name: "Centipede Swarm"
+        race: "Centipede Swarm"
+        hp: 31
+        ac: 16
+        str: 1
+        dex: 17
+        con: 10
+        intl: 0
+        wis: 10
+        car: 2
+        max_size: 10
+        max_age: 10
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Swarm"
+                num_of_dice: 2
+                dice_value: 6
+                description: "DC 11 Fort or 1d4 Dex damage (poison)"
+
+    chaos_beast:
+        name: "Chaos Beast"
+        race: "Chaos Beast"
+        hp: 47
+        ac: 16
+        str: 14
+        dex: 13
+        con: 10
+        intl: 10
+        wis: 10
+        car: 10
+        max_size: 8
+        max_age: 500
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "DC 15 Fort or corporeal instability"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "DC 15 Fort or corporeal instability"
+
+    cheetah:
+        name: "Cheetah"
+        race: "Cheetah"
+        hp: 19
+        ac: 15
+        str: 16
+        dex: 19
+        con: 15
+        intl: 2
+        wis: 12
+        car: 6
+        max_size: 7
+        max_age: 15
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Bite"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 2
+                description: "Claw"
+            3:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 2
+                description: "Claw"
+
+    chimera:
+        name: "Chimera"
+        race: "Chimera"
+        hp: 76
+        ac: 19
+        str: 19
+        dex: 11
+        con: 17
+        intl: 4
+        wis: 13
+        car: 10
+        max_size: 18
+        max_age: 200
+        attaks:
+            num_of_attaks: 5
+            1:
+                name: "Bite (Dragon)"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Dragon head bite"
+            2:
+                name: "Horns"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Goat head horns"
+            3:
+                name: "Bite (Lion)"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Lion head bite"
+            4:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Front claw"
+            5:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Front claw"
+
+    choker:
+        name: "Choker"
+        race: "Choker"
+        hp: 16
+        ac: 17
+        str: 16
+        dex: 14
+        con: 13
+        intl: 4
+        wis: 13
+        car: 7
+        max_size: 5
+        max_age: 100
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Tentacle"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Improved grab, constrict 1d3+3"
+            2:
+                name: "Tentacle"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Improved grab, constrict 1d3+3"
+
+    chuul:
+        name: "Chuul"
+        race: "Chuul"
+        hp: 93
+        ac: 22
+        str: 20
+        dex: 10
+        con: 18
+        intl: 10
+        wis: 14
+        car: 5
+        max_size: 15
+        max_age: 500
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Improved grab, then paralytic tentacles DC 19 Fort"
+            2:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Improved grab"
+
+    cloaker:
+        name: "Cloaker"
+        race: "Cloaker"
+        hp: 45
+        ac: 19
+        str: 19
+        dex: 16
+        con: 17
+        intl: 14
+        wis: 15
+        car: 15
+        max_size: 15
+        max_age: 500
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Tail Slap"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Tail slap"
+            2:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Bite"
+
+    cockatrice:
+        name: "Cockatrice"
+        race: "Cockatrice"
+        hp: 27
+        ac: 14
+        str: 8
+        dex: 13
+        con: 12
+        intl: 2
+        wis: 13
+        car: 9
+        max_size: 6
+        max_age: 50
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Bite, DC 12 Fort or petrified"
+
+    couatl:
+        name: "Couatl"
+        race: "Couatl"
+        hp: 68
+        ac: 21
+        str: 16
+        dex: 15
+        con: 13
+        intl: 17
+        wis: 16
+        car: 16
+        max_size: 20
+        max_age: 1000
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Bite + constrict 2d8+6, DC 16 Fort or poison 2d4 Str"
+
+    crocodile:
+        name: "Crocodile"
+        race: "Crocodile"
+        hp: 22
+        ac: 15
+        str: 19
+        dex: 12
+        con: 17
+        intl: 1
+        wis: 12
+        car: 2
+        max_size: 15
+        max_age: 70
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Improved grab, hold under water"
+            2:
+                name: "Tail Slap"
+                num_of_dice: 1
+                dice_value: 12
+                description: "Tail"
+
+    giant_crocodile:
+        name: "Giant Crocodile"
+        race: "Giant Crocodile"
+        hp: 59
+        ac: 16
+        str: 27
+        dex: 10
+        con: 19
+        intl: 1
+        wis: 12
+        car: 2
+        max_size: 25
+        max_age: 100
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Improved grab"
+            2:
+                name: "Tail Slap"
+                num_of_dice: 1
+                dice_value: 12
+                description: "Tail"
+
+    # ------------------------------------------------------------------ D
+    darkmantle:
+        name: "Darkmantle"
+        race: "Darkmantle"
+        hp: 13
+        ac: 17
+        str: 11
+        dex: 13
+        con: 13
+        intl: 2
+        wis: 12
+        car: 10
+        max_size: 5
+        max_age: 50
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Slam"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Crush grab for 1d4 each round"
+
+    deinonychus:
+        name: "Deinonychus"
+        race: "Deinonychus"
+        hp: 22
+        ac: 16
+        str: 19
+        dex: 15
+        con: 19
+        intl: 2
+        wis: 12
+        car: 10
+        max_size: 12
+        max_age: 30
+        attaks:
+            num_of_attaks: 4
+            1:
+                name: "Talon"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Large talon kick"
+            2:
+                name: "Talon"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Large talon kick"
+            3:
+                name: "Fore Claw"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Fore claw"
+            4:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 4
+                description: "Bite"
+
+    delver:
+        name: "Delver"
+        race: "Delver"
+        hp: 115
+        ac: 25
+        str: 27
+        dex: 10
+        con: 22
+        intl: 13
+        wis: 16
+        car: 11
+        max_size: 30
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Acid slime 1d8, DC 22 Fort or slow"
+            2:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Acid slime 1d8"
+
+    destrachan:
+        name: "Destrachan"
+        race: "Destrachan"
+        hp: 57
+        ac: 18
+        str: 22
+        dex: 15
+        con: 20
+        intl: 12
+        wis: 16
+        car: 12
+        max_size: 14
+        max_age: 200
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw, Destructive Harmonics sonic"
+
+    digester:
+        name: "Digester"
+        race: "Digester"
+        hp: 51
+        ac: 17
+        str: 17
+        dex: 15
+        con: 17
+        intl: 2
+        wis: 15
+        car: 10
+        max_size: 10
+        max_age: 50
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Acid spray 4d8 DC 16 Ref half, 10-ft cone"
+
+    # -- Dire Animals --
+    dire_ape:
+        name: "Dire Ape"
+        race: "Dire Ape"
+        hp: 35
+        ac: 15
+        str: 22
+        dex: 15
+        con: 14
+        intl: 2
+        wis: 12
+        car: 7
+        max_size: 14
+        max_age: 50
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Bite"
+
+    dire_badger:
+        name: "Dire Badger"
+        race: "Dire Badger"
+        hp: 25
+        ac: 16
+        str: 14
+        dex: 17
+        con: 19
+        intl: 2
+        wis: 12
+        car: 10
+        max_size: 7
+        max_age: 20
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Bite"
+
+    dire_bat:
+        name: "Dire Bat"
+        race: "Dire Bat"
+        hp: 40
+        ac: 20
+        str: 17
+        dex: 22
+        con: 17
+        intl: 2
+        wis: 14
+        car: 6
+        max_size: 14
+        max_age: 20
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Bite"
+
+    dire_bear:
+        name: "Dire Bear"
+        race: "Dire Bear"
+        hp: 105
+        ac: 17
+        str: 31
+        dex: 13
+        con: 19
+        intl: 2
+        wis: 12
+        car: 10
+        max_size: 25
+        max_age: 40
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 4
+                description: "Improved grab"
+            2:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 4
+                description: "Improved grab"
+
+    dire_boar:
+        name: "Dire Boar"
+        race: "Dire Boar"
+        hp: 52
+        ac: 15
+        str: 27
+        dex: 10
+        con: 23
+        intl: 2
+        wis: 13
+        car: 8
+        max_size: 14
+        max_age: 25
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Gore"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Gore, ferocity"
+
+    dire_lion:
+        name: "Dire Lion"
+        race: "Dire Lion"
+        hp: 60
+        ac: 15
+        str: 25
+        dex: 15
+        con: 19
+        intl: 2
+        wis: 12
+        car: 10
+        max_size: 15
+        max_age: 25
+        attaks:
+            num_of_attaks: 4
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Improved grab then rake 2x 1d6+4"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Bite"
+            4:
+                name: "Pounce"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Pounce + rake on charge"
+
+    dire_rat:
+        name: "Dire Rat"
+        race: "Dire Rat"
+        hp: 5
+        ac: 15
+        str: 10
+        dex: 17
+        con: 12
+        intl: 1
+        wis: 12
+        car: 4
+        max_size: 5
+        max_age: 10
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Bite, DC 11 Fort or filth fever"
+
+    dire_shark:
+        name: "Dire Shark"
+        race: "Dire Shark"
+        hp: 132
+        ac: 17
+        str: 27
+        dex: 11
+        con: 21
+        intl: 1
+        wis: 10
+        car: 4
+        max_size: 40
+        max_age: 50
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 3
+                dice_value: 6
+                description: "Bite, improved grab, swallow whole"
+
+    dire_tiger:
+        name: "Dire Tiger"
+        race: "Dire Tiger"
+        hp: 120
+        ac: 17
+        str: 31
+        dex: 15
+        con: 21
+        intl: 2
+        wis: 12
+        car: 10
+        max_size: 20
+        max_age: 30
+        attaks:
+            num_of_attaks: 4
+            1:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 4
+                description: "Improved grab then rake 2x 2d4+8"
+            2:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 4
+                description: "Claw"
+            3:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Bite"
+            4:
+                name: "Pounce"
+                num_of_dice: 2
+                dice_value: 4
+                description: "Pounce + rake on charge"
+
+    dire_weasel:
+        name: "Dire Weasel"
+        race: "Dire Weasel"
+        hp: 9
+        ac: 16
+        str: 14
+        dex: 19
+        con: 10
+        intl: 2
+        wis: 12
+        car: 11
+        max_size: 7
+        max_age: 15
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Bite, blood drain 1d4 Con after grab"
+
+    dire_wolf:
+        name: "Dire Wolf"
+        race: "Dire Wolf"
+        hp: 45
+        ac: 14
+        str: 25
+        dex: 15
+        con: 17
+        intl: 2
+        wis: 12
+        car: 10
+        max_size: 14
+        max_age: 15
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Trip on hit (Str check DC 24)"
+
+    dire_wolverine:
+        name: "Dire Wolverine"
+        race: "Dire Wolverine"
+        hp: 36
+        ac: 16
+        str: 22
+        dex: 17
+        con: 19
+        intl: 2
+        wis: 12
+        car: 10
+        max_size: 10
+        max_age: 15
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Claw"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Claw"
+            3:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Bite, rage when reduced below 0 hp"
+
+    doppelganger:
+        name: "Doppelganger"
+        race: "Doppelganger"
+        hp: 22
+        ac: 15
+        str: 12
+        dex: 13
+        con: 12
+        intl: 13
+        wis: 14
+        car: 13
+        max_size: 8
+        max_age: 200
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Slam"
+            2:
+                name: "Slam"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Slam"
+
+    # ------------------------------------------------------------------ E
+    earth_elemental_small:
+        name: "Earth Elemental (Small)"
+        race: "Earth Elemental"
+        hp: 13
+        ac: 17
+        str: 17
+        dex: 8
+        con: 13
+        intl: 4
+        wis: 11
+        car: 11
+        max_size: 4
+        max_age: 1000
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Slam"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Slam"
+
+    earth_elemental_medium:
+        name: "Earth Elemental (Medium)"
+        race: "Earth Elemental"
+        hp: 30
+        ac: 18
+        str: 21
+        dex: 8
+        con: 13
+        intl: 4
+        wis: 11
+        car: 11
+        max_size: 8
+        max_age: 1000
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Slam"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Slam"
+
+    earth_elemental_large:
+        name: "Earth Elemental (Large)"
+        race: "Earth Elemental"
+        hp: 52
+        ac: 19
+        str: 25
+        dex: 8
+        con: 15
+        intl: 6
+        wis: 11
+        car: 11
+        max_size: 16
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Slam"
+            2:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Slam"
+
+    earth_elemental_huge:
+        name: "Earth Elemental (Huge)"
+        race: "Earth Elemental"
+        hp: 95
+        ac: 20
+        str: 29
+        dex: 8
+        con: 17
+        intl: 6
+        wis: 11
+        car: 11
+        max_size: 25
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 10
+                description: "Slam"
+            2:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 10
+                description: "Slam"
+
+    earth_elemental_greater:
+        name: "Earth Elemental (Greater)"
+        race: "Earth Elemental"
+        hp: 136
+        ac: 21
+        str: 31
+        dex: 8
+        con: 19
+        intl: 8
+        wis: 11
+        car: 11
+        max_size: 32
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 3
+                dice_value: 10
+                description: "Slam"
+            2:
+                name: "Slam"
+                num_of_dice: 3
+                dice_value: 10
+                description: "Slam"
+
+    earth_elemental_elder:
+        name: "Earth Elemental (Elder)"
+        race: "Earth Elemental"
+        hp: 204
+        ac: 22
+        str: 33
+        dex: 8
+        con: 21
+        intl: 10
+        wis: 11
+        car: 11
+        max_size: 40
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 4
+                dice_value: 10
+                description: "Slam"
+            2:
+                name: "Slam"
+                num_of_dice: 4
+                dice_value: 10
+                description: "Slam"
+
+    earth_mephit:
+        name: "Earth Mephit"
+        race: "Earth Mephit"
+        hp: 19
+        ac: 16
+        str: 17
+        dex: 8
+        con: 13
+        intl: 6
+        wis: 11
+        car: 15
+        max_size: 4
+        max_age: 500
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Claw"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Claw"
+
+    elasmosaurus:
+        name: "Elasmosaurus"
+        race: "Elasmosaurus"
+        hp: 60
+        ac: 13
+        str: 26
+        dex: 14
+        con: 22
+        intl: 2
+        wis: 13
+        car: 9
+        max_size: 40
+        max_age: 100
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Bite"
+
+    elephant:
+        name: "Elephant"
+        race: "Elephant"
+        hp: 104
+        ac: 15
+        str: 30
+        dex: 10
+        con: 21
+        intl: 2
+        wis: 13
+        car: 7
+        max_size: 25
+        max_age: 70
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Trunk slam"
+            2:
+                name: "Gore"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Tusk gore"
+
+    ettin:
+        name: "Ettin"
+        race: "Ettin"
+        hp: 65
+        ac: 18
+        str: 23
+        dex: 8
+        con: 21
+        intl: 6
+        wis: 10
+        car: 11
+        max_size: 20
+        max_age: 75
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Morningstar (Right)"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Right hand morningstar"
+            2:
+                name: "Morningstar (Left)"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Left hand morningstar"
+
+    # ------------------------------------------------------------------ F
+    fire_elemental_small:
+        name: "Fire Elemental (Small)"
+        race: "Fire Elemental"
+        hp: 11
+        ac: 15
+        str: 10
+        dex: 13
+        con: 10
+        intl: 4
+        wis: 11
+        car: 11
+        max_size: 4
+        max_age: 1000
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Slam"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Slam + 1d4 fire"
+
+    fire_elemental_medium:
+        name: "Fire Elemental (Medium)"
+        race: "Fire Elemental"
+        hp: 30
+        ac: 16
+        str: 12
+        dex: 15
+        con: 10
+        intl: 4
+        wis: 11
+        car: 11
+        max_size: 8
+        max_age: 1000
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Slam"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Slam + 1d6 fire"
+
+    fire_elemental_large:
+        name: "Fire Elemental (Large)"
+        race: "Fire Elemental"
+        hp: 52
+        ac: 17
+        str: 14
+        dex: 17
+        con: 10
+        intl: 6
+        wis: 11
+        car: 11
+        max_size: 16
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Slam + 2d6 fire"
+            2:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Slam + 2d6 fire"
+
+    fire_elemental_huge:
+        name: "Fire Elemental (Huge)"
+        race: "Fire Elemental"
+        hp: 95
+        ac: 18
+        str: 18
+        dex: 19
+        con: 10
+        intl: 6
+        wis: 11
+        car: 11
+        max_size: 25
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Slam + 2d8 fire"
+            2:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Slam + 2d8 fire"
+
+    fire_elemental_greater:
+        name: "Fire Elemental (Greater)"
+        race: "Fire Elemental"
+        hp: 136
+        ac: 19
+        str: 20
+        dex: 21
+        con: 10
+        intl: 8
+        wis: 11
+        car: 11
+        max_size: 32
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 3
+                dice_value: 6
+                description: "Slam + 3d6 fire"
+            2:
+                name: "Slam"
+                num_of_dice: 3
+                dice_value: 6
+                description: "Slam + 3d6 fire"
+
+    fire_elemental_elder:
+        name: "Fire Elemental (Elder)"
+        race: "Fire Elemental"
+        hp: 204
+        ac: 20
+        str: 22
+        dex: 23
+        con: 10
+        intl: 10
+        wis: 11
+        car: 11
+        max_size: 40
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 4
+                dice_value: 6
+                description: "Slam + 4d6 fire"
+            2:
+                name: "Slam"
+                num_of_dice: 4
+                dice_value: 6
+                description: "Slam + 4d6 fire"
+
+    fire_mephit:
+        name: "Fire Mephit"
+        race: "Fire Mephit"
+        hp: 19
+        ac: 16
+        str: 10
+        dex: 13
+        con: 10
+        intl: 6
+        wis: 11
+        car: 15
+        max_size: 4
+        max_age: 500
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Claw + 1d4 fire"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Claw + 1d4 fire"
+
+    # -- Formians --
+    formian_worker:
+        name: "Formian Worker"
+        race: "Formian"
+        hp: 5
+        ac: 17
+        str: 13
+        dex: 14
+        con: 13
+        intl: 6
+        wis: 10
+        car: 9
+        max_size: 5
+        max_age: 30
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Bite"
+
+    formian_warrior:
+        name: "Formian Warrior"
+        race: "Formian"
+        hp: 22
+        ac: 18
+        str: 17
+        dex: 12
+        con: 16
+        intl: 10
+        wis: 12
+        car: 11
+        max_size: 8
+        max_age: 30
+        attaks:
+            num_of_attaks: 5
+            1:
+                name: "Sting"
+                num_of_dice: 1
+                dice_value: 4
+                description: "DC 14 Fort or poison 1d6 Str"
+            2:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Bite"
+            3:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw"
+            4:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw"
+            5:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw"
+
+    formian_taskmaster:
+        name: "Formian Taskmaster"
+        race: "Formian"
+        hp: 30
+        ac: 19
+        str: 14
+        dex: 13
+        con: 13
+        intl: 16
+        wis: 16
+        car: 19
+        max_size: 8
+        max_age: 60
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Sting"
+                num_of_dice: 1
+                dice_value: 4
+                description: "DC 13 Fort poison 1d6 Str"
+            2:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Bite"
+
+    formian_myrmarch:
+        name: "Formian Myrmarch"
+        race: "Formian"
+        hp: 60
+        ac: 24
+        str: 19
+        dex: 15
+        con: 16
+        intl: 18
+        wis: 16
+        car: 17
+        max_size: 10
+        max_age: 100
+        attaks:
+            num_of_attaks: 4
+            1:
+                name: "Sting"
+                num_of_dice: 2
+                dice_value: 4
+                description: "DC 17 Fort poison 2d6 Str"
+            2:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 4
+                description: "Bite"
+            3:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Claw"
+            4:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Claw"
+
+    formian_queen:
+        name: "Formian Queen"
+        race: "Formian"
+        hp: 127
+        ac: 26
+        str: 16
+        dex: 13
+        con: 20
+        intl: 22
+        wis: 20
+        car: 21
+        max_size: 15
+        max_age: 200
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Sting"
+                num_of_dice: 2
+                dice_value: 4
+                description: "DC 20 Fort poison 2d6 Str, rarely fights"
+
+    frost_worm:
+        name: "Frost Worm"
+        race: "Frost Worm"
+        hp: 133
+        ac: 18
+        str: 26
+        dex: 10
+        con: 20
+        intl: 2
+        wis: 11
+        car: 11
+        max_size: 40
+        max_age: 100
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Bite + 1d8 cold, trill DC 18 Will or paralyzed"
+
+    # ------------------------------------------------------------------ G
+    gargoyle:
+        name: "Gargoyle"
+        race: "Gargoyle"
+        hp: 37
+        ac: 16
+        str: 15
+        dex: 14
+        con: 18
+        intl: 6
+        wis: 11
+        car: 7
+        max_size: 8
+        max_age: 500
+        attaks:
+            num_of_attaks: 4
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Bite"
+            4:
+                name: "Gore"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Horn gore"
+
+    gelatinous_cube:
+        name: "Gelatinous Cube"
+        race: "Gelatinous Cube"
+        hp: 54
+        ac: 3
+        str: 10
+        dex: 1
+        con: 26
+        intl: 0
+        wis: 1
+        car: 1
+        max_size: 15
+        max_age: 500
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Slam"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Engulf DC 13 Ref or paralyzed + 1d6 acid/rd"
+
+    ghaele:
+        name: "Ghaele"
+        race: "Ghaele"
+        hp: 65
+        ac: 25
+        str: 25
+        dex: 12
+        con: 15
+        intl: 16
+        wis: 17
+        car: 16
+        max_size: 6
+        max_age: 5000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Greatsword"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Holy Greatsword"
+            2:
+                name: "Light Ray"
+                num_of_dice: 2
+                dice_value: 12
+                description: "Gaze energy beam"
+
+    ghoul:
+        name: "Ghoul"
+        race: "Ghoul"
+        hp: 13
+        ac: 14
+        str: 13
+        dex: 15
+        con: 0
+        intl: 13
+        wis: 14
+        car: 16
+        max_size: 7
+        max_age: 200
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "DC 12 Fort or paralyzed 1d4+1 min"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 3
+                description: "DC 12 Fort or paralyzed"
+            3:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 3
+                description: "DC 12 Fort or paralyzed"
+
+    ghast:
+        name: "Ghast"
+        race: "Ghast"
+        hp: 26
+        ac: 15
+        str: 17
+        dex: 17
+        con: 0
+        intl: 13
+        wis: 14
+        car: 16
+        max_size: 7
+        max_age: 200
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 8
+                description: "DC 15 Fort or paralyzed, stench aura"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "DC 15 Fort or paralyzed"
+            3:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "DC 15 Fort or paralyzed"
+
+    # -- Giant Insects --
+    giant_ant_worker:
+        name: "Giant Ant Worker"
+        race: "Giant Ant"
+        hp: 13
+        ac: 17
+        str: 16
+        dex: 10
+        con: 13
+        intl: 1
+        wis: 11
+        car: 9
+        max_size: 5
+        max_age: 5
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Improved grab"
+
+    giant_ant_soldier:
+        name: "Giant Ant Soldier"
+        race: "Giant Ant"
+        hp: 22
+        ac: 17
+        str: 18
+        dex: 10
+        con: 13
+        intl: 1
+        wis: 11
+        car: 9
+        max_size: 6
+        max_age: 5
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 4
+                description: "Improved grab"
+            2:
+                name: "Sting"
+                num_of_dice: 1
+                dice_value: 4
+                description: "DC 12 Fort poison 1d4 Dex/1d4 Dex"
+
+    giant_ant_queen:
+        name: "Giant Ant Queen"
+        race: "Giant Ant"
+        hp: 42
+        ac: 17
+        str: 20
+        dex: 10
+        con: 13
+        intl: 1
+        wis: 11
+        car: 9
+        max_size: 10
+        max_age: 30
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Bite"
+            2:
+                name: "Sting"
+                num_of_dice: 1
+                dice_value: 6
+                description: "DC 13 Fort poison"
+
+    giant_bee:
+        name: "Giant Bee"
+        race: "Giant Bee"
+        hp: 13
+        ac: 14
+        str: 11
+        dex: 14
+        con: 11
+        intl: 2
+        wis: 12
+        car: 9
+        max_size: 5
+        max_age: 5
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Sting"
+                num_of_dice: 1
+                dice_value: 4
+                description: "DC 11 Fort poison 1d4 Con/1d4 Con, then bee dies"
+
+    giant_bombardier_beetle:
+        name: "Giant Bombardier Beetle"
+        race: "Giant Beetle"
+        hp: 22
+        ac: 16
+        str: 17
+        dex: 10
+        con: 15
+        intl: 1
+        wis: 10
+        car: 9
+        max_size: 8
+        max_age: 5
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Acid spray 2d6 DC 14 Ref half"
+
+    giant_fire_beetle:
+        name: "Giant Fire Beetle"
+        race: "Giant Beetle"
+        hp: 4
+        ac: 16
+        str: 10
+        dex: 11
+        con: 11
+        intl: 1
+        wis: 10
+        car: 7
+        max_size: 3
+        max_age: 3
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Bite"
+
+    giant_stag_beetle:
+        name: "Giant Stag Beetle"
+        race: "Giant Beetle"
+        hp: 47
+        ac: 19
+        str: 23
+        dex: 10
+        con: 17
+        intl: 1
+        wis: 10
+        car: 9
+        max_size: 10
+        max_age: 5
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 4
+                dice_value: 6
+                description: "Improved grab, then trample 2d8+9"
+
+    giant_praying_mantis:
+        name: "Giant Praying Mantis"
+        race: "Giant Insect"
+        hp: 28
+        ac: 14
+        str: 23
+        dex: 10
+        con: 15
+        intl: 1
+        wis: 14
+        car: 11
+        max_size: 12
+        max_age: 3
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Improved grab, constrict 1d8+6"
+            2:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Bite"
+
+    giant_wasp:
+        name: "Giant Wasp"
+        race: "Giant Wasp"
+        hp: 18
+        ac: 14
+        str: 18
+        dex: 12
+        con: 14
+        intl: 1
+        wis: 13
+        car: 11
+        max_size: 10
+        max_age: 5
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Sting"
+                num_of_dice: 1
+                dice_value: 6
+                description: "DC 14 Fort poison 1d6 Dex/1d6 Dex"
+            2:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Bite"
+
+    girallon:
+        name: "Girallon"
+        race: "Girallon"
+        hp: 52
+        ac: 16
+        str: 26
+        dex: 13
+        con: 17
+        intl: 3
+        wis: 12
+        car: 7
+        max_size: 14
+        max_age: 50
+        attaks:
+            num_of_attaks: 5
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Rend 2d4+8 if 2+ claws hit same target"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw"
+            3:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw"
+            4:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw"
+            5:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Bite"
+
+    gnoll:
+        name: "Gnoll"
+        race: "Gnoll"
+        hp: 11
+        ac: 15
+        str: 15
+        dex: 10
+        con: 13
+        intl: 8
+        wis: 11
+        car: 8
+        max_size: 9
+        max_age: 50
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Battleaxe"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Battleaxe (or bite 1d6+2)"
+
+    goblin:
+        name: "Goblin"
+        race: "Goblin"
+        hp: 5
+        ac: 15
+        str: 11
+        dex: 13
+        con: 12
+        intl: 10
+        wis: 9
+        car: 6
+        max_size: 4
+        max_age: 50
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Morningstar"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Morningstar (or javelin 1d4)"
+
+    # -- Golems --
+    golem_clay:
+        name: "Golem Clay"
+        race: "Clay Golem"
+        hp: 96
+        ac: 22
+        str: 25
+        dex: 7
+        con: 0
+        intl: 0
+        wis: 11
+        car: 1
+        max_size: 15
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 10
+                description: "Slam, cursed wounds (only heal spell heals)"
+            2:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 10
+                description: "Slam"
+
+    golem_flesh:
+        name: "Golem Flesh"
+        race: "Flesh Golem"
+        hp: 79
+        ac: 18
+        str: 23
+        dex: 9
+        con: 0
+        intl: 0
+        wis: 11
+        car: 1
+        max_size: 12
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Slam"
+            2:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Slam"
+
+    golem_iron:
+        name: "Golem Iron"
+        race: "Iron Golem"
+        hp: 129
+        ac: 30
+        str: 37
+        dex: 9
+        con: 0
+        intl: 0
+        wis: 11
+        car: 1
+        max_size: 18
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 10
+                description: "Slam + DC 19 Fort or poisoned"
+            2:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 10
+                description: "Slam"
+
+    golem_stone:
+        name: "Golem Stone"
+        race: "Stone Golem"
+        hp: 107
+        ac: 26
+        str: 29
+        dex: 9
+        con: 0
+        intl: 0
+        wis: 11
+        car: 1
+        max_size: 15
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 10
+                description: "Slam, slow DC 17 Fort"
+            2:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 10
+                description: "Slam"
+
+    gorgon:
+        name: "Gorgon"
+        race: "Gorgon"
+        hp: 114
+        ac: 19
+        str: 26
+        dex: 9
+        con: 22
+        intl: 2
+        wis: 13
+        car: 10
+        max_size: 18
+        max_age: 100
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Gore"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Gore + breath: 60ft cone DC 21 Fort or petrified"
+
+    gray_render:
+        name: "Gray Render"
+        race: "Gray Render"
+        hp: 94
+        ac: 19
+        str: 30
+        dex: 13
+        con: 23
+        intl: 3
+        wis: 12
+        car: 8
+        max_size: 15
+        max_age: 100
+        attaks:
+            num_of_attaks: 5
+            1:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Bite"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Improved grab"
+            3:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw"
+            4:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw"
+            5:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw"
+
+    griffon:
+        name: "Griffon"
+        race: "Griffon"
+        hp: 59
+        ac: 17
+        str: 22
+        dex: 15
+        con: 16
+        intl: 5
+        wis: 13
+        car: 8
+        max_size: 14
+        max_age: 80
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Bite"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Improved grab, rake 1d6+3 x2"
+            3:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw"
+
+    grimlock:
+        name: "Grimlock"
+        race: "Grimlock"
+        hp: 11
+        ac: 15
+        str: 15
+        dex: 13
+        con: 13
+        intl: 10
+        wis: 8
+        car: 6
+        max_size: 8
+        max_age: 40
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Battleaxe"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Battleaxe (or bite 1d4+2)"
+
+    gynosphinx:
+        name: "Gynosphinx"
+        race: "Gynosphinx"
+        hp: 102
+        ac: 21
+        str: 21
+        dex: 12
+        con: 17
+        intl: 18
+        wis: 19
+        car: 19
+        max_size: 20
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw, rake 1d6+2 x2"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw"
+
+    androsphinx:
+        name: "Androsphinx"
+        race: "Androsphinx"
+        hp: 199
+        ac: 25
+        str: 31
+        dex: 12
+        con: 23
+        intl: 16
+        wis: 21
+        car: 20
+        max_size: 25
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Claw, roar DC 25 Will or panic"
+            2:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Claw"
+
+    # ------------------------------------------------------------------ H
+    harpy:
+        name: "Harpy"
+        race: "Harpy"
+        hp: 38
+        ac: 13
+        str: 10
+        dex: 13
+        con: 12
+        intl: 7
+        wis: 12
+        car: 17
+        max_size: 8
+        max_age: 100
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Club"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Club"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Claw"
+            3:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Claw; Captivating Song DC 16 Will"
+
+    hell_hound:
+        name: "Hell Hound"
+        race: "Hell Hound"
+        hp: 22
+        ac: 16
+        str: 13
+        dex: 13
+        con: 13
+        intl: 6
+        wis: 10
+        car: 6
+        max_size: 7
+        max_age: 200
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Bite + 1d6 fire, breath 10ft cone 2d6 fire DC 13 Ref"
+
+    nessian_warhound:
+        name: "Nessian Warhound"
+        race: "Hell Hound"
+        hp: 126
+        ac: 24
+        str: 25
+        dex: 15
+        con: 19
+        intl: 6
+        wis: 10
+        car: 6
+        max_size: 14
+        max_age: 500
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 4
+                dice_value: 6
+                description: "Bite + 1d8 fire, breath 30ft cone 6d6 fire DC 24 Ref"
+
+    hippogriff:
+        name: "Hippogriff"
+        race: "Hippogriff"
+        hp: 25
+        ac: 15
+        str: 18
+        dex: 13
+        con: 16
+        intl: 2
+        wis: 13
+        car: 8
+        max_size: 14
+        max_age: 80
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Bite"
+
+    hobgoblin:
+        name: "Hobgoblin"
+        race: "Hobgoblin"
+        hp: 6
+        ac: 15
+        str: 13
+        dex: 13
+        con: 12
+        intl: 10
+        wis: 9
+        car: 8
+        max_size: 7
+        max_age: 60
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Longsword"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Longsword (or javelin 1d6)"
+
+    homunculus:
+        name: "Homunculus"
+        race: "Homunculus"
+        hp: 11
+        ac: 14
+        str: 8
+        dex: 15
+        con: 0
+        intl: 10
+        wis: 12
+        car: 7
+        max_size: 2
+        max_age: 1000
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 4
+                description: "DC 13 Fort or sleep 1 min"
+
+    howler:
+        name: "Howler"
+        race: "Howler"
+        hp: 45
+        ac: 17
+        str: 17
+        dex: 15
+        con: 15
+        intl: 6
+        wis: 14
+        car: 8
+        max_size: 12
+        max_age: 200
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Bite"
+            2:
+                name: "Quill"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Quills x1d4, howl DC 14 Will or shaken"
+
+    # -- Hydras --
+    hydra_5heads:
+        name: "Hydra (5 heads)"
+        race: "Hydra"
+        hp: 52
+        ac: 15
+        str: 20
+        dex: 12
+        con: 20
+        intl: 2
+        wis: 10
+        car: 9
+        max_size: 20
+        max_age: 200
+        attaks:
+            num_of_attaks: 5
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Head 1 bite"
+            2:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Head 2 bite"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Head 3 bite"
+            4:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Head 4 bite"
+            5:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Head 5 bite"
+
+    hydra_6heads:
+        name: "Hydra (6 heads)"
+        race: "Hydra"
+        hp: 63
+        ac: 15
+        str: 20
+        dex: 12
+        con: 20
+        intl: 2
+        wis: 10
+        car: 9
+        max_size: 20
+        max_age: 200
+        attaks:
+            num_of_attaks: 6
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Bite (head 1)"
+            2:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Bite (head 2)"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Bite (head 3)"
+            4:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Bite (head 4)"
+            5:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Bite (head 5)"
+            6:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Bite (head 6)"
+
+    hydra_12heads:
+        name: "Hydra (12 heads)"
+        race: "Hydra"
+        hp: 126
+        ac: 15
+        str: 20
+        dex: 12
+        con: 20
+        intl: 2
+        wis: 10
+        car: 9
+        max_size: 20
+        max_age: 200
+        attaks:
+            num_of_attaks: 12
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Bite (head 1)"
+            2:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Bite (head 2)"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Bite (head 3)"
+            4:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Bite (head 4)"
+            5:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Bite (head 5)"
+            6:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Bite (head 6)"
+            7:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Bite (head 7)"
+            8:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Bite (head 8)"
+            9:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Bite (head 9)"
+            10:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Bite (head 10)"
+            11:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Bite (head 11)"
+            12:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Bite (head 12)"
+
+    # ------------------------------------------------------------------ I-K
+    ice_mephit:
+        name: "Ice Mephit"
+        race: "Ice Mephit"
+        hp: 19
+        ac: 18
+        str: 10
+        dex: 17
+        con: 10
+        intl: 6
+        wis: 11
+        car: 15
+        max_size: 4
+        max_age: 500
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Claw + 1d4 cold"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Claw + 1d4 cold"
+
+    kobold:
+        name: "Kobold"
+        race: "Kobold"
+        hp: 4
+        ac: 15
+        str: 9
+        dex: 13
+        con: 10
+        intl: 10
+        wis: 9
+        car: 8
+        max_size: 4
+        max_age: 120
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Spear"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Spear (or sling 1d3)"
+
+    kraken:
+        name: "Kraken"
+        race: "Kraken"
+        hp: 290
+        ac: 20
+        str: 34
+        dex: 10
+        con: 29
+        intl: 21
+        wis: 20
+        car: 20
+        max_size: 60
+        max_age: 10000
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Tentacle Arm"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Improved grab, constrict 2d8+12"
+            2:
+                name: "Tentacle Arm"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Improved grab, constrict 2d8+12"
+            3:
+                name: "Bite"
+                num_of_dice: 4
+                dice_value: 6
+                description: "Bite"
+
+    kuo_toa:
+        name: "Kuo-toa"
+        race: "Kuo-toa"
+        hp: 18
+        ac: 16
+        str: 14
+        dex: 10
+        con: 13
+        intl: 13
+        wis: 14
+        car: 8
+        max_size: 8
+        max_age: 100
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Shortspear"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Shortspear (or pincer staff 1d6+grab)"
+
+    # ------------------------------------------------------------------ L
+    lamia:
+        name: "Lamia"
+        race: "Lamia"
+        hp: 67
+        ac: 13
+        str: 22
+        dex: 13
+        con: 17
+        intl: 14
+        wis: 15
+        car: 12
+        max_size: 14
+        max_age: 500
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw + touch 1d4 Wis drain"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw"
+            3:
+                name: "Longsword"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Longsword"
+
+    lammasu:
+        name: "Lammasu"
+        race: "Lammasu"
+        hp: 57
+        ac: 20
+        str: 18
+        dex: 13
+        con: 18
+        intl: 17
+        wis: 19
+        car: 14
+        max_size: 15
+        max_age: 500
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw"
+
+    leopard:
+        name: "Leopard"
+        race: "Leopard"
+        hp: 19
+        ac: 15
+        str: 16
+        dex: 19
+        con: 15
+        intl: 2
+        wis: 12
+        car: 6
+        max_size: 7
+        max_age: 20
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Bite"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Claw"
+            3:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Claw"
+
+    lion:
+        name: "Lion"
+        race: "Lion"
+        hp: 32
+        ac: 15
+        str: 21
+        dex: 17
+        con: 15
+        intl: 2
+        wis: 12
+        car: 6
+        max_size: 10
+        max_age: 20
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Bite"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw, rake 1d4+3 x2"
+            3:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw"
+
+    lizardfolk:
+        name: "Lizardfolk"
+        race: "Lizardfolk"
+        hp: 11
+        ac: 15
+        str: 15
+        dex: 10
+        con: 13
+        intl: 9
+        wis: 12
+        car: 10
+        max_size: 8
+        max_age: 60
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Bite"
+
+    locust_swarm:
+        name: "Locust Swarm"
+        race: "Locust Swarm"
+        hp: 22
+        ac: 16
+        str: 1
+        dex: 19
+        con: 8
+        intl: 0
+        wis: 10
+        car: 2
+        max_size: 10
+        max_age: 5
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Swarm"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Distraction DC 11 Fort or nauseated"
+
+    # ------------------------------------------------------------------ M
+    magmin:
+        name: "Magmin"
+        race: "Magmin"
+        hp: 9
+        ac: 17
+        str: 10
+        dex: 13
+        con: 13
+        intl: 8
+        wis: 11
+        car: 10
+        max_size: 4
+        max_age: 500
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Burning Touch"
+                num_of_dice: 1
+                dice_value: 8
+                description: "1d8 fire + combustion, death explosion 1d6/2HD DC 16 Ref"
+
+    manticore:
+        name: "Manticore"
+        race: "Manticore"
+        hp: 57
+        ac: 17
+        str: 20
+        dex: 15
+        con: 19
+        intl: 7
+        wis: 12
+        car: 9
+        max_size: 14
+        max_age: 100
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 4
+                description: "Claw"
+            2:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 4
+                description: "Claw"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Bite; tail spikes ranged 1d8+2 x6"
+
+    medusa:
+        name: "Medusa"
+        race: "Medusa"
+        hp: 45
+        ac: 15
+        str: 10
+        dex: 15
+        con: 12
+        intl: 12
+        wis: 13
+        car: 15
+        max_size: 7
+        max_age: 500
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Shortbow"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Poisoned arrows DC 14 Fort"
+            2:
+                name: "Dagger"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Dagger; Petrifying gaze DC 15 Fort"
+
+    megaraptor:
+        name: "Megaraptor"
+        race: "Megaraptor"
+        hp: 52
+        ac: 16
+        str: 21
+        dex: 15
+        con: 21
+        intl: 2
+        wis: 15
+        car: 10
+        max_size: 16
+        max_age: 30
+        attaks:
+            num_of_attaks: 4
+            1:
+                name: "Talon"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Large talon"
+            2:
+                name: "Talon"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Large talon"
+            3:
+                name: "Fore Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Fore claw"
+            4:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Bite"
+
+    merfolk:
+        name: "Merfolk"
+        race: "Merfolk"
+        hp: 11
+        ac: 13
+        str: 13
+        dex: 13
+        con: 14
+        intl: 12
+        wis: 13
+        car: 11
+        max_size: 7
+        max_age: 100
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Trident"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Trident (or tail slap 1d6)"
+
+    minotaur:
+        name: "Minotaur"
+        race: "Minotaur"
+        hp: 45
+        ac: 14
+        str: 19
+        dex: 10
+        con: 15
+        intl: 7
+        wis: 10
+        car: 8
+        max_size: 12
+        max_age: 80
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Greataxe"
+                num_of_dice: 1
+                dice_value: 12
+                description: "Greataxe, natural gore 1d8+2 on charge"
+            2:
+                name: "Gore"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Horn gore (secondary)"
+
+    mohrg:
+        name: "Mohrg"
+        race: "Mohrg"
+        hp: 51
+        ac: 15
+        str: 21
+        dex: 15
+        con: 0
+        intl: 11
+        wis: 10
+        car: 10
+        max_size: 7
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Improved grab"
+            2:
+                name: "Tongue"
+                num_of_dice: 0
+                dice_value: 0
+                description: "DC 17 Fort or paralyzed"
+
+    monkey:
+        name: "Monkey"
+        race: "Monkey"
+        hp: 3
+        ac: 14
+        str: 8
+        dex: 17
+        con: 10
+        intl: 2
+        wis: 12
+        car: 5
+        max_size: 3
+        max_age: 20
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Bite"
+
+    mule:
+        name: "Mule"
+        race: "Mule"
+        hp: 13
+        ac: 13
+        str: 16
+        dex: 13
+        con: 17
+        intl: 2
+        wis: 11
+        car: 5
+        max_size: 11
+        max_age: 30
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Hoof"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Hoof"
+            2:
+                name: "Hoof"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Hoof"
+
+    mummy:
+        name: "Mummy"
+        race: "Mummy"
+        hp: 51
+        ac: 20
+        str: 24
+        dex: 8
+        con: 0
+        intl: 6
+        wis: 14
+        car: 15
+        max_size: 7
+        max_age: 10000
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Slam"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Slam + mummy rot DC 16 Fort, despair DC 16 Will or paralyzed"
+
+    # ------------------------------------------------------------------ N
+    naga_dark:
+        name: "Naga Dark"
+        race: "Dark Naga"
+        hp: 58
+        ac: 14
+        str: 16
+        dex: 13
+        con: 14
+        intl: 16
+        wis: 15
+        car: 17
+        max_size: 25
+        max_age: 500
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Sting DC 14 Fort or sleep (no Con damage for dark naga)"
+            2:
+                name: "Sting"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Sting, DC 14 Fort or sleep"
+
+    naga_guardian:
+        name: "Naga Guardian"
+        race: "Guardian Naga"
+        hp: 85
+        ac: 18
+        str: 21
+        dex: 17
+        con: 19
+        intl: 16
+        wis: 19
+        car: 18
+        max_size: 25
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Bite"
+            2:
+                name: "Spit"
+                num_of_dice: 0
+                dice_value: 0
+                description: "Venom spit DC 19 Fort 1d6 Con/1d6 Con, 30ft range"
+
+    naga_spirit:
+        name: "Naga Spirit"
+        race: "Spirit Naga"
+        hp: 58
+        ac: 14
+        str: 14
+        dex: 13
+        con: 12
+        intl: 12
+        wis: 15
+        car: 17
+        max_size: 25
+        max_age: 500
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Bite"
+            2:
+                name: "Charm"
+                num_of_dice: 0
+                dice_value: 0
+                description: "Gaze: DC 15 Will or charmed"
+
+    naga_water:
+        name: "Naga Water"
+        race: "Water Naga"
+        hp: 59
+        ac: 13
+        str: 16
+        dex: 13
+        con: 14
+        intl: 10
+        wis: 17
+        car: 15
+        max_size: 25
+        max_age: 500
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Bite"
+            2:
+                name: "Sting"
+                num_of_dice: 1
+                dice_value: 4
+                description: "DC 14 Fort poison 1d6 Con/1d6 Con"
+
+    night_hag:
+        name: "Night Hag"
+        race: "Night Hag"
+        hp: 52
+        ac: 22
+        str: 19
+        dex: 15
+        con: 20
+        intl: 11
+        wis: 16
+        car: 13
+        max_size: 8
+        max_age: 1000
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Bite + Weakness DC 20 Fort 2d6 Str"
+
+    nightmare:
+        name: "Nightmare"
+        race: "Nightmare"
+        hp: 45
+        ac: 24
+        str: 18
+        dex: 15
+        con: 16
+        intl: 13
+        wis: 13
+        car: 12
+        max_size: 14
+        max_age: 500
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Hoof"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Flaming hooves + 1d4 fire"
+            2:
+                name: "Hoof"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Flaming hoof + 1d4 fire"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Bite"
+
+    # -- Nightshades --
+    nightshade_nightwing:
+        name: "Nightwing"
+        race: "Nightshade"
+        hp: 142
+        ac: 32
+        str: 30
+        dex: 18
+        con: 0
+        intl: 18
+        wis: 20
+        car: 20
+        max_size: 40
+        max_age: 10000
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 4
+                dice_value: 6
+                description: "Desecrating aura, energy drain DC 25 Fort"
+
+    nightshade_nightwalker:
+        name: "Nightwalker"
+        race: "Nightshade"
+        hp: 199
+        ac: 34
+        str: 38
+        dex: 16
+        con: 0
+        intl: 20
+        wis: 20
+        car: 20
+        max_size: 40
+        max_age: 10000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 4
+                dice_value: 6
+                description: "Crush DC 28 Fort, energy drain"
+            2:
+                name: "Slam"
+                num_of_dice: 4
+                dice_value: 6
+                description: "Slam"
+
+    nightshade_nightcrawler:
+        name: "Nightcrawler"
+        race: "Nightshade"
+        hp: 270
+        ac: 35
+        str: 42
+        dex: 18
+        con: 0
+        intl: 22
+        wis: 20
+        car: 20
+        max_size: 60
+        max_age: 10000
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 6
+                dice_value: 6
+                description: "Swallow whole, energy drain, desecrate aura"
+
+    nymph:
+        name: "Nymph"
+        race: "Nymph"
+        hp: 22
+        ac: 17
+        str: 10
+        dex: 17
+        con: 11
+        intl: 16
+        wis: 17
+        car: 19
+        max_size: 6
+        max_age: 500
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Dagger"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Dagger; Blinding Beauty DC 17 Fort or blind, Unearthly Grace"
+
+    # ------------------------------------------------------------------ O
+    octopus:
+        name: "Octopus"
+        race: "Octopus"
+        hp: 8
+        ac: 13
+        str: 12
+        dex: 15
+        con: 13
+        intl: 2
+        wis: 12
+        car: 3
+        max_size: 5
+        max_age: 10
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Arms"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Improved grab"
+            2:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Bite + paralytic poison DC 12"
+
+    giant_octopus:
+        name: "Giant Octopus"
+        race: "Giant Octopus"
+        hp: 44
+        ac: 18
+        str: 20
+        dex: 15
+        con: 13
+        intl: 2
+        wis: 12
+        car: 3
+        max_size: 20
+        max_age: 20
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Tentacle"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Improved grab, constrict 1d4+5"
+            2:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 4
+                description: "Bite + poison DC 15 paralytic"
+
+    ogre:
+        name: "Ogre"
+        race: "Ogre"
+        hp: 29
+        ac: 16
+        str: 21
+        dex: 8
+        con: 15
+        intl: 6
+        wis: 10
+        car: 7
+        max_size: 18
+        max_age: 90
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Greatclub"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Greatclub (or 2 claws 1d6+5)"
+
+    ogre_mage:
+        name: "Ogre Mage"
+        race: "Ogre Mage"
+        hp: 37
+        ac: 18
+        str: 21
+        dex: 12
+        con: 14
+        intl: 14
+        wis: 14
+        car: 17
+        max_size: 18
+        max_age: 200
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Greatsword"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Greatsword"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw (secondary)"
+
+    orca:
+        name: "Orca"
+        race: "Orca"
+        hp: 67
+        ac: 16
+        str: 27
+        dex: 15
+        con: 21
+        intl: 2
+        wis: 14
+        car: 6
+        max_size: 30
+        max_age: 50
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Bite"
+
+    orc:
+        name: "Orc"
+        race: "Orc"
+        hp: 5
+        ac: 13
+        str: 17
+        dex: 11
+        con: 11
+        intl: 8
+        wis: 7
+        car: 6
+        max_size: 7
+        max_age: 40
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Falchion"
+                num_of_dice: 2
+                dice_value: 4
+                description: "Falchion (or javelin 1d6)"
+
+    otyugh:
+        name: "Otyugh"
+        race: "Otyugh"
+        hp: 39
+        ac: 17
+        str: 17
+        dex: 10
+        con: 13
+        intl: 5
+        wis: 13
+        car: 6
+        max_size: 10
+        max_age: 100
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Tentacle"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Improved grab, filth fever DC 14 Fort"
+            2:
+                name: "Tentacle"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Improved grab"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Bite"
+
+    owl:
+        name: "Owl"
+        race: "Owl"
+        hp: 5
+        ac: 17
+        str: 4
+        dex: 17
+        con: 10
+        intl: 2
+        wis: 14
+        car: 4
+        max_size: 2
+        max_age: 20
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Talon"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Talon"
+            2:
+                name: "Talon"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Talon"
+
+    giant_owl:
+        name: "Giant Owl"
+        race: "Giant Owl"
+        hp: 52
+        ac: 15
+        str: 18
+        dex: 15
+        con: 18
+        intl: 10
+        wis: 18
+        car: 10
+        max_size: 14
+        max_age: 50
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Talon"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Talon"
+            2:
+                name: "Talon"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Talon"
+
+    owlbear:
+        name: "Owlbear"
+        race: "Owlbear"
+        hp: 52
+        ac: 15
+        str: 21
+        dex: 12
+        con: 21
+        intl: 2
+        wis: 12
+        car: 10
+        max_size: 12
+        max_age: 30
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Improved grab, hug 2d6+5"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Bite"
+
+    # ------------------------------------------------------------------ P
+    pegasus:
+        name: "Pegasus"
+        race: "Pegasus"
+        hp: 34
+        ac: 14
+        str: 18
+        dex: 13
+        con: 16
+        intl: 10
+        wis: 13
+        car: 13
+        max_size: 14
+        max_age: 80
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Hoof"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Hoof"
+            2:
+                name: "Hoof"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Hoof"
+
+    phase_spider:
+        name: "Phase Spider"
+        race: "Phase Spider"
+        hp: 32
+        ac: 15
+        str: 17
+        dex: 17
+        con: 12
+        intl: 7
+        wis: 13
+        car: 10
+        max_size: 14
+        max_age: 50
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Bite + poison DC 14 Fort 1d8 Con/1d8 Con"
+
+    pixie:
+        name: "Pixie"
+        race: "Pixie"
+        hp: 3
+        ac: 16
+        str: 7
+        dex: 18
+        con: 11
+        intl: 16
+        wis: 15
+        car: 16
+        max_size: 2
+        max_age: 500
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Short Sword"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Short sword; arrows cause sleep DC 14 Will"
+
+    pseudodragon:
+        name: "Pseudodragon"
+        race: "Pseudodragon"
+        hp: 12
+        ac: 18
+        str: 6
+        dex: 15
+        con: 13
+        intl: 10
+        wis: 12
+        car: 10
+        max_size: 3
+        max_age: 200
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Sting"
+                num_of_dice: 1
+                dice_value: 3
+                description: "DC 14 Fort or sleep 1 min (or deep sleep 1 hr)"
+            2:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Bite"
+
+    purple_worm:
+        name: "Purple Worm"
+        race: "Purple Worm"
+        hp: 200
+        ac: 19
+        str: 35
+        dex: 6
+        con: 25
+        intl: 1
+        wis: 8
+        car: 8
+        max_size: 60
+        max_age: 100
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Swallow whole AC 21 in stomach"
+            2:
+                name: "Sting"
+                num_of_dice: 2
+                dice_value: 6
+                description: "DC 24 Fort poison 1d6 Str/2d6 Str"
+
+    pyrohydra_5heads:
+        name: "Pyrohydra (5 heads)"
+        race: "Pyrohydra"
+        hp: 52
+        ac: 15
+        str: 20
+        dex: 12
+        con: 20
+        intl: 2
+        wis: 10
+        car: 9
+        max_size: 20
+        max_age: 200
+        attaks:
+            num_of_attaks: 5
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Bite + 1d6 fire, breathes 10ft flame"
+            2:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Bite + fire"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Bite + fire"
+            4:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Bite + fire"
+            5:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Bite + fire"
+
+    # ------------------------------------------------------------------ R
+    rakshasa:
+        name: "Rakshasa"
+        race: "Rakshasa"
+        hp: 40
+        ac: 21
+        str: 12
+        dex: 14
+        con: 12
+        intl: 13
+        wis: 13
+        car: 17
+        max_size: 7
+        max_age: 1000
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Bite, only by +3 or good weapons"
+
+    rast:
+        name: "Rast"
+        race: "Rast"
+        hp: 22
+        ac: 16
+        str: 12
+        dex: 13
+        con: 13
+        intl: 4
+        wis: 13
+        car: 11
+        max_size: 5
+        max_age: 200
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Improved grab x4 tentacle-claws"
+            2:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Bite, blood drain 1d4 Con"
+
+    rat:
+        name: "Rat"
+        race: "Rat"
+        hp: 1
+        ac: 14
+        str: 2
+        dex: 15
+        con: 10
+        intl: 2
+        wis: 12
+        car: 2
+        max_size: 1
+        max_age: 5
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Bite"
+
+    rat_swarm:
+        name: "Rat Swarm"
+        race: "Rat Swarm"
+        hp: 13
+        ac: 14
+        str: 2
+        dex: 15
+        con: 10
+        intl: 2
+        wis: 12
+        car: 2
+        max_size: 10
+        max_age: 5
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Swarm"
+                num_of_dice: 1
+                dice_value: 6
+                description: "DC 10 Fort or disease filth fever"
+
+    raven:
+        name: "Raven"
+        race: "Raven"
+        hp: 2
+        ac: 14
+        str: 1
+        dex: 15
+        con: 10
+        intl: 2
+        wis: 14
+        car: 6
+        max_size: 1
+        max_age: 15
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Claws"
+                num_of_dice: 1
+                dice_value: 2
+                description: "Claws"
+
+    remorhaz:
+        name: "Remorhaz"
+        race: "Remorhaz"
+        hp: 120
+        ac: 20
+        str: 26
+        dex: 13
+        con: 21
+        intl: 5
+        wis: 12
+        car: 10
+        max_size: 35
+        max_age: 200
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Improved grab, swallow, heat aura 8d6 DC 18 Ref"
+
+    rhinoceros:
+        name: "Rhinoceros"
+        race: "Rhinoceros"
+        hp: 45
+        ac: 16
+        str: 26
+        dex: 10
+        con: 21
+        intl: 2
+        wis: 13
+        car: 2
+        max_size: 15
+        max_age: 45
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Gore"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Gore, trample 2d6+12"
+
+    roc:
+        name: "Roc"
+        race: "Roc"
+        hp: 184
+        ac: 17
+        str: 34
+        dex: 10
+        con: 24
+        intl: 2
+        wis: 13
+        car: 9
+        max_size: 80
+        max_age: 400
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Talon"
+                num_of_dice: 4
+                dice_value: 6
+                description: "Improved grab"
+            2:
+                name: "Talon"
+                num_of_dice: 4
+                dice_value: 6
+                description: "Improved grab"
+            3:
+                name: "Bite"
+                num_of_dice: 4
+                dice_value: 8
+                description: "Bite"
+
+    roper:
+        name: "Roper"
+        race: "Roper"
+        hp: 85
+        ac: 24
+        str: 19
+        dex: 13
+        con: 17
+        intl: 12
+        wis: 16
+        car: 12
+        max_size: 10
+        max_age: 500
+        attaks:
+            num_of_attaks: 6
+            1:
+                name: "Strand"
+                num_of_dice: 0
+                dice_value: 0
+                description: "Improved grab, DC 17 Fort or 2d6 Str"
+            2:
+                name: "Strand"
+                num_of_dice: 0
+                dice_value: 0
+                description: "Strand"
+            3:
+                name: "Strand"
+                num_of_dice: 0
+                dice_value: 0
+                description: "Strand"
+            4:
+                name: "Strand"
+                num_of_dice: 0
+                dice_value: 0
+                description: "Strand"
+            5:
+                name: "Strand"
+                num_of_dice: 0
+                dice_value: 0
+                description: "Strand"
+            6:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Bite"
+
+    rust_monster:
+        name: "Rust Monster"
+        race: "Rust Monster"
+        hp: 27
+        ac: 18
+        str: 10
+        dex: 13
+        con: 13
+        intl: 2
+        wis: 13
+        car: 8
+        max_size: 10
+        max_age: 50
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Antennae Touch"
+                num_of_dice: 0
+                dice_value: 0
+                description: "Touch rusts metal on contact"
+            2:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Bite"
+
+    # ------------------------------------------------------------------ S
+    sahuagin:
+        name: "Sahuagin"
+        race: "Sahuagin"
+        hp: 11
+        ac: 16
+        str: 14
+        dex: 13
+        con: 12
+        intl: 14
+        wis: 13
+        car: 9
+        max_size: 7
+        max_age: 60
+        attaks:
+            num_of_attaks: 4
+            1:
+                name: "Trident"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Trident"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw"
+            3:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw"
+            4:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Bite"
+
+    salamander_flamebrother:
+        name: "Salamander (Flamebrother)"
+        race: "Salamander"
+        hp: 22
+        ac: 19
+        str: 10
+        dex: 14
+        con: 13
+        intl: 14
+        wis: 15
+        car: 13
+        max_size: 6
+        max_age: 500
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Spear"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Spear + 1d4 fire"
+            2:
+                name: "Tail Slap"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Constrict 1d4+fire"
+
+    salamander_average:
+        name: "Salamander (Average)"
+        race: "Salamander"
+        hp: 52
+        ac: 18
+        str: 18
+        dex: 13
+        con: 14
+        intl: 14
+        wis: 15
+        car: 13
+        max_size: 14
+        max_age: 500
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Spear"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Spear + 1d6 fire"
+            2:
+                name: "Tail Slap"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Constrict 2d6 + fire"
+
+    salamander_noble:
+        name: "Salamander (Noble)"
+        race: "Salamander"
+        hp: 97
+        ac: 18
+        str: 22
+        dex: 13
+        con: 14
+        intl: 16
+        wis: 15
+        car: 15
+        max_size: 18
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Spear"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Spear + 2d6 fire"
+            2:
+                name: "Tail Slap"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Constrict 2d8 + fire"
+
+    satyr:
+        name: "Satyr"
+        race: "Satyr"
+        hp: 22
+        ac: 15
+        str: 10
+        dex: 15
+        con: 13
+        intl: 12
+        wis: 11
+        car: 13
+        max_size: 7
+        max_age: 500
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Head Butt"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Head butt"
+            2:
+                name: "Short Sword"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Sword (pipes: DC 13 Will various effects)"
+
+    # -- Monstrous Scorpions --
+    scorpion_monstrous_small:
+        name: "Monstrous Scorpion (Small)"
+        race: "Monstrous Scorpion"
+        hp: 9
+        ac: 14
+        str: 7
+        dex: 14
+        con: 12
+        intl: 0
+        wis: 10
+        car: 2
+        max_size: 4
+        max_age: 10
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Improved grab"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Improved grab"
+            3:
+                name: "Sting"
+                num_of_dice: 1
+                dice_value: 3
+                description: "DC 11 Fort poison 1d2 Con/1d2 Con"
+
+    scorpion_monstrous_medium:
+        name: "Monstrous Scorpion (Medium)"
+        race: "Monstrous Scorpion"
+        hp: 16
+        ac: 14
+        str: 11
+        dex: 12
+        con: 12
+        intl: 0
+        wis: 10
+        car: 2
+        max_size: 8
+        max_age: 10
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Improved grab"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Improved grab"
+            3:
+                name: "Sting"
+                num_of_dice: 1
+                dice_value: 4
+                description: "DC 12 Fort poison 1d3 Con/1d3 Con"
+
+    scorpion_monstrous_large:
+        name: "Monstrous Scorpion (Large)"
+        race: "Monstrous Scorpion"
+        hp: 36
+        ac: 16
+        str: 15
+        dex: 10
+        con: 14
+        intl: 0
+        wis: 10
+        car: 2
+        max_size: 16
+        max_age: 15
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Improved grab, constrict 1d6+2"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw"
+            3:
+                name: "Sting"
+                num_of_dice: 1
+                dice_value: 6
+                description: "DC 14 Fort poison 1d4 Con/1d4 Con"
+
+    scorpion_monstrous_huge:
+        name: "Monstrous Scorpion (Huge)"
+        race: "Monstrous Scorpion"
+        hp: 79
+        ac: 20
+        str: 21
+        dex: 10
+        con: 16
+        intl: 0
+        wis: 10
+        car: 2
+        max_size: 25
+        max_age: 20
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Improved grab, constrict 2d6+5"
+            2:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Claw"
+            3:
+                name: "Sting"
+                num_of_dice: 1
+                dice_value: 8
+                description: "DC 18 Fort poison 1d6 Con/1d6 Con"
+
+    scorpion_monstrous_gargantuan:
+        name: "Monstrous Scorpion (Gargantuan)"
+        race: "Monstrous Scorpion"
+        hp: 150
+        ac: 24
+        str: 27
+        dex: 10
+        con: 18
+        intl: 0
+        wis: 10
+        car: 2
+        max_size: 40
+        max_age: 30
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Improved grab, constrict 2d8+8"
+            2:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Claw"
+            3:
+                name: "Sting"
+                num_of_dice: 2
+                dice_value: 6
+                description: "DC 22 Fort poison 1d8 Con/1d8 Con"
+
+    scorpion_monstrous_colossal:
+        name: "Monstrous Scorpion (Colossal)"
+        race: "Monstrous Scorpion"
+        hp: 219
+        ac: 26
+        str: 35
+        dex: 10
+        con: 22
+        intl: 0
+        wis: 10
+        car: 2
+        max_size: 60
+        max_age: 50
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 4
+                dice_value: 6
+                description: "Improved grab, constrict 4d6+12"
+            2:
+                name: "Claw"
+                num_of_dice: 4
+                dice_value: 6
+                description: "Claw"
+            3:
+                name: "Sting"
+                num_of_dice: 2
+                dice_value: 8
+                description: "DC 28 Fort poison 1d10 Con/1d10 Con"
+
+    sea_cat:
+        name: "Sea Cat"
+        race: "Sea Cat"
+        hp: 45
+        ac: 16
+        str: 21
+        dex: 14
+        con: 18
+        intl: 2
+        wis: 13
+        car: 7
+        max_size: 15
+        max_age: 40
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Improved grab, rake 1d6+3 x2"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Bite"
+
+    sea_hag:
+        name: "Sea Hag"
+        race: "Sea Hag"
+        hp: 19
+        ac: 14
+        str: 19
+        dex: 12
+        con: 18
+        intl: 10
+        wis: 13
+        car: 14
+        max_size: 7
+        max_age: 500
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw, Evil Eye DC 16 Will or coma"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw"
+
+    shadow:
+        name: "Shadow"
+        race: "Shadow"
+        hp: 19
+        ac: 13
+        str: 6
+        dex: 17
+        con: 0
+        intl: 6
+        wis: 12
+        car: 13
+        max_size: 5
+        max_age: 500
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Incorporeal Touch"
+                num_of_dice: 1
+                dice_value: 6
+                description: "1d6 Str drain, create spawn if killed"
+
+    greater_shadow:
+        name: "Greater Shadow"
+        race: "Shadow"
+        hp: 58
+        ac: 14
+        str: 8
+        dex: 19
+        con: 0
+        intl: 14
+        wis: 14
+        car: 17
+        max_size: 5
+        max_age: 1000
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Incorporeal Touch"
+                num_of_dice: 2
+                dice_value: 6
+                description: "2d6 Str drain"
+
+    shambling_mound:
+        name: "Shambling Mound"
+        race: "Shambling Mound"
+        hp: 60
+        ac: 20
+        str: 21
+        dex: 8
+        con: 21
+        intl: 7
+        wis: 10
+        car: 9
+        max_size: 12
+        max_age: 200
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Improved grab, constrict 2d6+7"
+            2:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Slam"
+
+    shark_medium:
+        name: "Shark Medium"
+        race: "Shark"
+        hp: 16
+        ac: 15
+        str: 13
+        dex: 15
+        con: 13
+        intl: 1
+        wis: 12
+        car: 2
+        max_size: 8
+        max_age: 30
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Bite, blood frenzy"
+
+    shark_large:
+        name: "Shark Large"
+        race: "Shark"
+        hp: 38
+        ac: 15
+        str: 17
+        dex: 15
+        con: 13
+        intl: 1
+        wis: 12
+        car: 2
+        max_size: 18
+        max_age: 40
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Bite, blood frenzy"
+
+    shark_huge:
+        name: "Shark Huge"
+        race: "Shark"
+        hp: 67
+        ac: 15
+        str: 21
+        dex: 15
+        con: 15
+        intl: 1
+        wis: 12
+        car: 2
+        max_size: 30
+        max_age: 50
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Bite, blood frenzy"
+
+    shield_guardian:
+        name: "Shield Guardian"
+        race: "Shield Guardian"
+        hp: 112
+        ac: 24
+        str: 22
+        dex: 10
+        con: 0
+        intl: 0
+        wis: 10
+        car: 1
+        max_size: 18
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Slam"
+            2:
+                name: "Slam"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Slam"
+
+    shocker_lizard:
+        name: "Shocker Lizard"
+        race: "Shocker Lizard"
+        hp: 13
+        ac: 16
+        str: 10
+        dex: 15
+        con: 13
+        intl: 2
+        wis: 12
+        car: 6
+        max_size: 5
+        max_age: 20
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Bite + shock 2d8 DC 12 Ref half"
+
+    skeleton_human:
+        name: "Skeleton Human"
+        race: "Skeleton"
+        hp: 6
+        ac: 13
+        str: 13
+        dex: 13
+        con: 0
+        intl: 0
+        wis: 10
+        car: 1
+        max_size: 7
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw"
+
+    skeleton_wolf:
+        name: "Skeleton Wolf"
+        race: "Skeleton"
+        hp: 13
+        ac: 13
+        str: 13
+        dex: 15
+        con: 0
+        intl: 0
+        wis: 10
+        car: 1
+        max_size: 7
+        max_age: 1000
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Bite"
+
+    skeleton_owlbear:
+        name: "Skeleton Owlbear"
+        race: "Skeleton"
+        hp: 38
+        ac: 13
+        str: 21
+        dex: 14
+        con: 0
+        intl: 0
+        wis: 10
+        car: 1
+        max_size: 12
+        max_age: 1000
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Bite"
+
+    skum:
+        name: "Skum"
+        race: "Skum"
+        hp: 11
+        ac: 13
+        str: 14
+        dex: 13
+        con: 14
+        intl: 10
+        wis: 11
+        car: 6
+        max_size: 7
+        max_age: 50
+        attaks:
+            num_of_attaks: 4
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw"
+            3:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 4
+                description: "Bite"
+            4:
+                name: "Rake"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Rake x2 on grab"
+
+    snake_constrictor:
+        name: "Constrictor Snake"
+        race: "Snake"
+        hp: 19
+        ac: 15
+        str: 17
+        dex: 17
+        con: 13
+        intl: 1
+        wis: 12
+        car: 2
+        max_size: 16
+        max_age: 20
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Bite + constrict 1d8+4"
+
+    snake_giant_constrictor:
+        name: "Giant Constrictor Snake"
+        race: "Snake"
+        hp: 60
+        ac: 15
+        str: 25
+        dex: 17
+        con: 13
+        intl: 1
+        wis: 12
+        car: 2
+        max_size: 35
+        max_age: 30
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Bite + constrict 1d8+7"
+
+    snake_large_viper:
+        name: "Large Viper Snake"
+        race: "Viper Snake"
+        hp: 13
+        ac: 15
+        str: 10
+        dex: 17
+        con: 11
+        intl: 1
+        wis: 12
+        car: 2
+        max_size: 10
+        max_age: 15
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 4
+                description: "DC 12 Fort poison 1d6 Con/1d6 Con"
+
+    snake_huge_viper:
+        name: "Huge Viper Snake"
+        race: "Viper Snake"
+        hp: 30
+        ac: 15
+        str: 16
+        dex: 15
+        con: 13
+        intl: 1
+        wis: 12
+        car: 2
+        max_size: 18
+        max_age: 20
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 4
+                description: "DC 13 Fort poison 1d6 Con/1d6 Con"
+
+    snake_giant_viper:
+        name: "Giant Viper Snake"
+        race: "Viper Snake"
+        hp: 40
+        ac: 15
+        str: 16
+        dex: 15
+        con: 13
+        intl: 1
+        wis: 12
+        car: 2
+        max_size: 25
+        max_age: 25
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 6
+                description: "DC 14 Fort poison 1d8 Con/1d8 Con"
+
+    spectre:
+        name: "Spectre"
+        race: "Spectre"
+        hp: 45
+        ac: 15
+        str: 0
+        dex: 14
+        con: 0
+        intl: 14
+        wis: 14
+        car: 15
+        max_size: 7
+        max_age: 1000
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Incorporeal Touch"
+                num_of_dice: 1
+                dice_value: 8
+                description: "1d8 + 2 negative levels, create spawn"
+
+    # -- Monstrous Spiders --
+    spider_monstrous_tiny:
+        name: "Monstrous Spider (Tiny)"
+        race: "Monstrous Spider"
+        hp: 4
+        ac: 15
+        str: 3
+        dex: 17
+        con: 10
+        intl: 0
+        wis: 10
+        car: 2
+        max_size: 1
+        max_age: 5
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 3
+                description: "DC 10 Fort poison 1d2 Str/1d2 Str"
+
+    spider_monstrous_small:
+        name: "Monstrous Spider (Small)"
+        race: "Monstrous Spider"
+        hp: 4
+        ac: 13
+        str: 7
+        dex: 17
+        con: 10
+        intl: 0
+        wis: 10
+        car: 2
+        max_size: 4
+        max_age: 5
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 4
+                description: "DC 11 Fort poison 1d3 Str/1d3 Str"
+
+    spider_monstrous_medium:
+        name: "Monstrous Spider (Medium)"
+        race: "Monstrous Spider"
+        hp: 11
+        ac: 14
+        str: 11
+        dex: 15
+        con: 12
+        intl: 0
+        wis: 10
+        car: 2
+        max_size: 7
+        max_age: 5
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "DC 12 Fort poison 1d4 Str/1d4 Str"
+
+    spider_monstrous_large:
+        name: "Monstrous Spider (Large)"
+        race: "Monstrous Spider"
+        hp: 22
+        ac: 14
+        str: 15
+        dex: 13
+        con: 12
+        intl: 0
+        wis: 10
+        car: 2
+        max_size: 12
+        max_age: 10
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 8
+                description: "DC 13 Fort poison 1d6 Str/1d6 Str"
+
+    spider_monstrous_huge:
+        name: "Monstrous Spider (Huge)"
+        race: "Monstrous Spider"
+        hp: 59
+        ac: 16
+        str: 19
+        dex: 13
+        con: 12
+        intl: 0
+        wis: 10
+        car: 2
+        max_size: 20
+        max_age: 15
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 6
+                description: "DC 16 Fort poison 1d8 Str/1d8 Str"
+
+    spider_monstrous_gargantuan:
+        name: "Monstrous Spider (Gargantuan)"
+        race: "Monstrous Spider"
+        hp: 94
+        ac: 20
+        str: 23
+        dex: 13
+        con: 14
+        intl: 0
+        wis: 10
+        car: 2
+        max_size: 30
+        max_age: 20
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 8
+                description: "DC 18 Fort poison 1d10 Str/1d10 Str"
+
+    spider_monstrous_colossal:
+        name: "Monstrous Spider (Colossal)"
+        race: "Monstrous Spider"
+        hp: 142
+        ac: 24
+        str: 27
+        dex: 13
+        con: 16
+        intl: 0
+        wis: 10
+        car: 2
+        max_size: 50
+        max_age: 30
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 4
+                dice_value: 6
+                description: "DC 20 Fort poison 2d6 Str/2d6 Str"
+
+    spider_swarm:
+        name: "Spider Swarm"
+        race: "Spider Swarm"
+        hp: 13
+        ac: 16
+        str: 1
+        dex: 17
+        con: 10
+        intl: 0
+        wis: 10
+        car: 2
+        max_size: 10
+        max_age: 5
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Swarm"
+                num_of_dice: 1
+                dice_value: 6
+                description: "DC 11 Fort poison 1d3 Str/1d3 Str"
+
+    squid:
+        name: "Squid"
+        race: "Squid"
+        hp: 13
+        ac: 16
+        str: 6
+        dex: 17
+        con: 11
+        intl: 2
+        wis: 12
+        car: 3
+        max_size: 8
+        max_age: 10
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Tentacle"
+                num_of_dice: 0
+                dice_value: 0
+                description: "Improved grab"
+            2:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Bite"
+
+    giant_squid:
+        name: "Giant Squid"
+        race: "Giant Squid"
+        hp: 67
+        ac: 17
+        str: 26
+        dex: 17
+        con: 13
+        intl: 2
+        wis: 12
+        car: 3
+        max_size: 30
+        max_age: 20
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Tentacle"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Improved grab, constrict 1d6+8"
+            2:
+                name: "Bite"
+                num_of_dice: 3
+                dice_value: 6
+                description: "Bite"
+
+    stirge:
+        name: "Stirge"
+        race: "Stirge"
+        hp: 5
+        ac: 16
+        str: 3
+        dex: 19
+        con: 10
+        intl: 1
+        wis: 12
+        car: 6
+        max_size: 1
+        max_age: 10
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Touch"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Attach then drain 1d4 Con/round"
+
+    succubus:
+        name: "Succubus"
+        race: "Succubus"
+        hp: 33
+        ac: 20
+        str: 13
+        dex: 13
+        con: 13
+        intl: 16
+        wis: 14
+        car: 26
+        max_size: 7
+        max_age: 10000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw, Energy Drain kiss 1d4 neg levels DC 15 Fort"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw"
+
+    # ------------------------------------------------------------------ T
+    tarrasque:
+        name: "Tarrasque"
+        race: "Tarrasque"
+        hp: 858
+        ac: 35
+        str: 55
+        dex: 10
+        con: 41
+        intl: 3
+        wis: 14
+        car: 14
+        max_size: 70
+        max_age: 10000
+        attaks:
+            num_of_attaks: 6
+            1:
+                name: "Bite"
+                num_of_dice: 4
+                dice_value: 8
+                description: "Swallow whole, rush 2d8+27"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 12
+                description: "Claw"
+            3:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 12
+                description: "Claw"
+            4:
+                name: "Horn"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Horn"
+            5:
+                name: "Horn"
+                num_of_dice: 1
+                dice_value: 10
+                description: "Horn"
+            6:
+                name: "Tail Slap"
+                num_of_dice: 3
+                dice_value: 8
+                description: "Tail"
+
+    tendriculos:
+        name: "Tendriculos"
+        race: "Tendriculos"
+        hp: 94
+        ac: 16
+        str: 28
+        dex: 8
+        con: 22
+        intl: 2
+        wis: 13
+        car: 9
+        max_size: 18
+        max_age: 200
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Improved grab, DC 19 Fort or paralyzed 3d6 rounds"
+            2:
+                name: "Tentacle"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Constrict 1d6+6"
+            3:
+                name: "Tentacle"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Constrict 1d6+6"
+
+    thoqqua:
+        name: "Thoqqua"
+        race: "Thoqqua"
+        hp: 13
+        ac: 18
+        str: 15
+        dex: 13
+        con: 13
+        intl: 6
+        wis: 12
+        car: 10
+        max_size: 8
+        max_age: 100
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Slam"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Slam + 2d6 fire"
+
+    tiger:
+        name: "Tiger"
+        race: "Tiger"
+        hp: 45
+        ac: 14
+        str: 23
+        dex: 15
+        con: 17
+        intl: 2
+        wis: 12
+        car: 6
+        max_size: 12
+        max_age: 25
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Improved grab, rake 1d8+5 x2"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Claw"
+            3:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Bite"
+
+    titan:
+        name: "Titan"
+        race: "Titan"
+        hp: 192
+        ac: 35
+        str: 43
+        dex: 12
+        con: 31
+        intl: 21
+        wis: 22
+        car: 22
+        max_size: 40
+        max_age: 10000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Warhammer"
+                num_of_dice: 4
+                dice_value: 6
+                description: "+3 warhammer"
+            2:
+                name: "Warhammer"
+                num_of_dice: 4
+                dice_value: 6
+                description: "+3 warhammer (off hand)"
+
+    toad:
+        name: "Toad"
+        race: "Toad"
+        hp: 1
+        ac: 15
+        str: 1
+        dex: 12
+        con: 11
+        intl: 1
+        wis: 14
+        car: 4
+        max_size: 1
+        max_age: 15
+        attaks:
+            num_of_attaks: 0
+            1:
+                name: "None"
+                num_of_dice: 0
+                dice_value: 0
+                description: "No attack"
+
+    treant:
+        name: "Treant"
+        race: "Treant"
+        hp: 66
+        ac: 20
+        str: 29
+        dex: 8
+        con: 21
+        intl: 12
+        wis: 15
+        car: 12
+        max_size: 30
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Slam, trample 2d6+15"
+            2:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Slam"
+
+    triceratops:
+        name: "Triceratops"
+        race: "Triceratops"
+        hp: 115
+        ac: 18
+        str: 30
+        dex: 9
+        con: 25
+        intl: 1
+        wis: 12
+        car: 7
+        max_size: 30
+        max_age: 80
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Gore"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Gore, trample 2d12+15"
+
+    triton:
+        name: "Triton"
+        race: "Triton"
+        hp: 22
+        ac: 16
+        str: 14
+        dex: 13
+        con: 14
+        intl: 13
+        wis: 11
+        car: 11
+        max_size: 7
+        max_age: 300
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Trident"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Trident"
+
+    troglodyte:
+        name: "Troglodyte"
+        race: "Troglodyte"
+        hp: 13
+        ac: 15
+        str: 14
+        dex: 10
+        con: 14
+        intl: 8
+        wis: 11
+        car: 10
+        max_size: 7
+        max_age: 50
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Stench aura DC 13 Fort or sickened"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Bite"
+
+    troll:
+        name: "Troll"
+        race: "Troll"
+        hp: 63
+        ac: 16
+        str: 23
+        dex: 14
+        con: 23
+        intl: 6
+        wis: 9
+        car: 6
+        max_size: 12
+        max_age: 50
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Rend 2d6+9 if both claws hit"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Bite, regenerate 5/rd (acid and fire)"
+
+    cave_troll:
+        name: "Cave Troll"
+        race: "Cave Troll"
+        hp: 48
+        ac: 18
+        str: 23
+        dex: 16
+        con: 23
+        intl: 5
+        wis: 9
+        car: 6
+        max_size: 8
+        max_age: 40
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Rend 2d8+9 if both claws hit"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Claw"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Bite, regenerate 5/rd"
+
+    scrag:
+        name: "Scrag (Sea Troll)"
+        race: "Scrag"
+        hp: 63
+        ac: 16
+        str: 23
+        dex: 14
+        con: 23
+        intl: 6
+        wis: 9
+        car: 6
+        max_size: 12
+        max_age: 50
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Rend 2d6+9 if both hit, regenerate in water"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Claw"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Bite"
+
+    tyrannosaurus:
+        name: "Tyrannosaurus"
+        race: "Tyrannosaurus"
+        hp: 184
+        ac: 14
+        str: 28
+        dex: 12
+        con: 21
+        intl: 2
+        wis: 15
+        car: 10
+        max_size: 50
+        max_age: 80
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 3
+                dice_value: 6
+                description: "Bite, improved grab, swallow 2d8+13"
+
+    # ------------------------------------------------------------------ U-V
+    unicorn:
+        name: "Unicorn"
+        race: "Unicorn"
+        hp: 42
+        ac: 18
+        str: 20
+        dex: 17
+        con: 21
+        intl: 10
+        wis: 21
+        car: 24
+        max_size: 12
+        max_age: 500
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Horn"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Horn, cure wounds 3x/day, neutralize poison 1x/day"
+            2:
+                name: "Hoof"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Hoof"
+            3:
+                name: "Hoof"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Hoof"
+
+    vampire_spawn:
+        name: "Vampire Spawn"
+        race: "Vampire Spawn"
+        hp: 29
+        ac: 15
+        str: 18
+        dex: 16
+        con: 0
+        intl: 13
+        wis: 13
+        car: 14
+        max_size: 7
+        max_age: 1000
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Slam"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Slam + energy drain 1 neg level, blood drain 1d4 Con"
+
+    vargouille:
+        name: "Vargouille"
+        race: "Vargouille"
+        hp: 13
+        ac: 12
+        str: 8
+        dex: 13
+        con: 11
+        intl: 5
+        wis: 8
+        car: 8
+        max_size: 4
+        max_age: 100
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Bite, Shriek DC 13 Fort or paralyzed, Kiss DC 15 Fort or transform"
+
+    violet_fungus:
+        name: "Violet Fungus"
+        race: "Violet Fungus"
+        hp: 22
+        ac: 13
+        str: 8
+        dex: 10
+        con: 12
+        intl: 0
+        wis: 11
+        car: 9
+        max_size: 7
+        max_age: 100
+        attaks:
+            num_of_attaks: 4
+            1:
+                name: "Tentacle"
+                num_of_dice: 1
+                dice_value: 4
+                description: "DC 14 Fort or 1d4 Str + 1d4 Con rot"
+            2:
+                name: "Tentacle"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Rotting touch"
+            3:
+                name: "Tentacle"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Rotting touch"
+            4:
+                name: "Tentacle"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Rotting touch"
+
+    vrock:
+        name: "Vrock"
+        race: "Vrock Demon"
+        hp: 115
+        ac: 22
+        str: 23
+        dex: 14
+        con: 21
+        intl: 14
+        wis: 16
+        car: 16
+        max_size: 12
+        max_age: 10000
+        attaks:
+            num_of_attaks: 5
+            1:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Claw"
+            2:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Claw"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Bite"
+            4:
+                name: "Talon"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Talon, spores DC 17 Fort or 1d8/rd"
+            5:
+                name: "Talon"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Talon"
+
+    # ------------------------------------------------------------------ W
+    wasp_swarm:
+        name: "Wasp Swarm"
+        race: "Wasp Swarm"
+        hp: 31
+        ac: 16
+        str: 1
+        dex: 14
+        con: 10
+        intl: 0
+        wis: 10
+        car: 2
+        max_size: 10
+        max_age: 5
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Swarm"
+                num_of_dice: 2
+                dice_value: 6
+                description: "DC 12 Fort or 1d4 Dex poison"
+
+    water_elemental_small:
+        name: "Water Elemental (Small)"
+        race: "Water Elemental"
+        hp: 13
+        ac: 17
+        str: 14
+        dex: 10
+        con: 13
+        intl: 4
+        wis: 11
+        car: 11
+        max_size: 4
+        max_age: 1000
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Slam"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Slam"
+
+    water_elemental_medium:
+        name: "Water Elemental (Medium)"
+        race: "Water Elemental"
+        hp: 30
+        ac: 18
+        str: 18
+        dex: 10
+        con: 13
+        intl: 4
+        wis: 11
+        car: 11
+        max_size: 8
+        max_age: 1000
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Slam"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Slam"
+
+    water_elemental_large:
+        name: "Water Elemental (Large)"
+        race: "Water Elemental"
+        hp: 52
+        ac: 19
+        str: 22
+        dex: 10
+        con: 15
+        intl: 6
+        wis: 11
+        car: 11
+        max_size: 16
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Slam"
+            2:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Slam"
+
+    water_elemental_huge:
+        name: "Water Elemental (Huge)"
+        race: "Water Elemental"
+        hp: 95
+        ac: 20
+        str: 26
+        dex: 10
+        con: 17
+        intl: 6
+        wis: 11
+        car: 11
+        max_size: 25
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 10
+                description: "Slam"
+            2:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 10
+                description: "Slam"
+
+    water_elemental_greater:
+        name: "Water Elemental (Greater)"
+        race: "Water Elemental"
+        hp: 136
+        ac: 21
+        str: 28
+        dex: 10
+        con: 19
+        intl: 8
+        wis: 11
+        car: 11
+        max_size: 32
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 3
+                dice_value: 10
+                description: "Slam"
+            2:
+                name: "Slam"
+                num_of_dice: 3
+                dice_value: 10
+                description: "Slam"
+
+    water_elemental_elder:
+        name: "Water Elemental (Elder)"
+        race: "Water Elemental"
+        hp: 204
+        ac: 22
+        str: 30
+        dex: 10
+        con: 21
+        intl: 10
+        wis: 11
+        car: 11
+        max_size: 40
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 4
+                dice_value: 10
+                description: "Slam"
+            2:
+                name: "Slam"
+                num_of_dice: 4
+                dice_value: 10
+                description: "Slam"
+
+    water_mephit:
+        name: "Water Mephit"
+        race: "Water Mephit"
+        hp: 19
+        ac: 16
+        str: 14
+        dex: 10
+        con: 13
+        intl: 6
+        wis: 11
+        car: 15
+        max_size: 4
+        max_age: 500
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Claw"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Claw"
+
+    weasel:
+        name: "Weasel"
+        race: "Weasel"
+        hp: 2
+        ac: 14
+        str: 3
+        dex: 15
+        con: 10
+        intl: 2
+        wis: 12
+        car: 5
+        max_size: 2
+        max_age: 10
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 3
+                description: "Bite, blood drain 1 Con/rd after attach"
+
+    # -- Lycanthropes --
+    wereboar:
+        name: "Wereboar"
+        race: "Wereboar"
+        hp: 26
+        ac: 17
+        str: 17
+        dex: 9
+        con: 17
+        intl: 10
+        wis: 11
+        car: 8
+        max_size: 7
+        max_age: 60
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite (boar form)"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Curse of lycanthropy DC 15 Fort"
+
+    werebear:
+        name: "Werebear"
+        race: "Werebear"
+        hp: 34
+        ac: 19
+        str: 23
+        dex: 11
+        con: 21
+        intl: 10
+        wis: 11
+        car: 10
+        max_size: 8
+        max_age: 80
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Improved grab, curse DC 15 Fort"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Claw"
+
+    wererat:
+        name: "Wererat"
+        race: "Wererat"
+        hp: 9
+        ac: 16
+        str: 10
+        dex: 17
+        con: 12
+        intl: 10
+        wis: 11
+        car: 8
+        max_size: 5
+        max_age: 50
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Curse of lycanthropy DC 15 Fort"
+
+    weretiger:
+        name: "Weretiger"
+        race: "Weretiger"
+        hp: 47
+        ac: 17
+        str: 23
+        dex: 15
+        con: 17
+        intl: 10
+        wis: 11
+        car: 10
+        max_size: 12
+        max_age: 60
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Rake on grab, curse DC 15 Fort"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Claw"
+            3:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Bite"
+
+    werewolf:
+        name: "Werewolf"
+        race: "Werewolf"
+        hp: 17
+        ac: 16
+        str: 17
+        dex: 15
+        con: 16
+        intl: 10
+        wis: 11
+        car: 8
+        max_size: 7
+        max_age: 60
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Bite + curse DC 15 Fort"
+
+    will_o_wisp:
+        name: "Will-o'-Wisp"
+        race: "Will-o'-Wisp"
+        hp: 40
+        ac: 29
+        str: 1
+        dex: 29
+        con: 0
+        intl: 15
+        wis: 16
+        car: 12
+        max_size: 2
+        max_age: 1000
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Shock"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Electrical shock"
+
+    winter_wolf:
+        name: "Winter Wolf"
+        race: "Winter Wolf"
+        hp: 51
+        ac: 15
+        str: 20
+        dex: 13
+        con: 18
+        intl: 9
+        wis: 13
+        car: 10
+        max_size: 14
+        max_age: 20
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Bite + trip, breath weapon 4d6 cold DC 18 Ref"
+
+    wolf:
+        name: "Wolf"
+        race: "Wolf"
+        hp: 13
+        ac: 14
+        str: 13
+        dex: 15
+        con: 15
+        intl: 2
+        wis: 12
+        car: 6
+        max_size: 8
+        max_age: 15
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Bite + trip (Str check)"
+
+    wolverine:
+        name: "Wolverine"
+        race: "Wolverine"
+        hp: 18
+        ac: 14
+        str: 14
+        dex: 15
+        con: 19
+        intl: 2
+        wis: 12
+        car: 10
+        max_size: 5
+        max_age: 15
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Rage at -0 hp"
+            2:
+                name: "Claw"
+                num_of_dice: 1
+                dice_value: 4
+                description: "Claw"
+            3:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Bite"
+
+    worg:
+        name: "Worg"
+        race: "Worg"
+        hp: 30
+        ac: 14
+        str: 17
+        dex: 13
+        con: 15
+        intl: 6
+        wis: 14
+        car: 10
+        max_size: 10
+        max_age: 15
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Bite + trip"
+
+    wraith:
+        name: "Wraith"
+        race: "Wraith"
+        hp: 32
+        ac: 15
+        str: 0
+        dex: 16
+        con: 0
+        intl: 14
+        wis: 14
+        car: 15
+        max_size: 7
+        max_age: 1000
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Incorporeal Touch"
+                num_of_dice: 1
+                dice_value: 4
+                description: "1d4 Con drain, create spawn"
+
+    dread_wraith:
+        name: "Dread Wraith"
+        race: "Dread Wraith"
+        hp: 104
+        ac: 25
+        str: 0
+        dex: 26
+        con: 0
+        intl: 17
+        wis: 18
+        car: 24
+        max_size: 15
+        max_age: 1000
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Incorporeal Touch"
+                num_of_dice: 2
+                dice_value: 6
+                description: "2d6 Con drain"
+
+    wyvern:
+        name: "Wyvern"
+        race: "Wyvern"
+        hp: 59
+        ac: 18
+        str: 23
+        dex: 10
+        con: 20
+        intl: 6
+        wis: 12
+        car: 9
+        max_size: 20
+        max_age: 100
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Sting"
+                num_of_dice: 1
+                dice_value: 6
+                description: "DC 17 Fort poison 2d6 Con/2d6 Con"
+            2:
+                name: "Talon"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Improved grab"
+            3:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Bite"
+
+    # ------------------------------------------------------------------ X
+    xorn_minor:
+        name: "Xorn Minor"
+        race: "Xorn"
+        hp: 32
+        ac: 23
+        str: 17
+        dex: 13
+        con: 17
+        intl: 10
+        wis: 11
+        car: 10
+        max_size: 5
+        max_age: 500
+        attaks:
+            num_of_attaks: 4
+            1:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 4
+                description: "Claw"
+            2:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 4
+                description: "Claw"
+            3:
+                name: "Claw"
+                num_of_dice: 2
+                dice_value: 4
+                description: "Claw"
+            4:
+                name: "Bite"
+                num_of_dice: 4
+                dice_value: 6
+                description: "Bite"
+
+    xorn_average:
+        name: "Xorn Average"
+        race: "Xorn"
+        hp: 73
+        ac: 24
+        str: 21
+        dex: 13
+        con: 21
+        intl: 10
+        wis: 11
+        car: 10
+        max_size: 8
+        max_age: 500
+        attaks:
+            num_of_attaks: 4
+            1:
+                name: "Claw"
+                num_of_dice: 4
+                dice_value: 6
+                description: "Claw"
+            2:
+                name: "Claw"
+                num_of_dice: 4
+                dice_value: 6
+                description: "Claw"
+            3:
+                name: "Claw"
+                num_of_dice: 4
+                dice_value: 6
+                description: "Claw"
+            4:
+                name: "Bite"
+                num_of_dice: 4
+                dice_value: 8
+                description: "Bite"
+
+    xorn_elder:
+        name: "Xorn Elder"
+        race: "Xorn"
+        hp: 147
+        ac: 25
+        str: 31
+        dex: 13
+        con: 27
+        intl: 10
+        wis: 11
+        car: 10
+        max_size: 15
+        max_age: 500
+        attaks:
+            num_of_attaks: 4
+            1:
+                name: "Claw"
+                num_of_dice: 4
+                dice_value: 8
+                description: "Claw"
+            2:
+                name: "Claw"
+                num_of_dice: 4
+                dice_value: 8
+                description: "Claw"
+            3:
+                name: "Claw"
+                num_of_dice: 4
+                dice_value: 8
+                description: "Claw"
+            4:
+                name: "Bite"
+                num_of_dice: 4
+                dice_value: 10
+                description: "Bite"
+
+    # ------------------------------------------------------------------ Y
+    yeth_hound:
+        name: "Yeth Hound"
+        race: "Yeth Hound"
+        hp: 26
+        ac: 20
+        str: 17
+        dex: 15
+        con: 0
+        intl: 6
+        wis: 14
+        car: 10
+        max_size: 8
+        max_age: 500
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Bite, Bay DC 11 Will or panicked"
+
+    yuan_ti_pureblood:
+        name: "Yuan-ti Pureblood"
+        race: "Yuan-ti"
+        hp: 18
+        ac: 17
+        str: 11
+        dex: 15
+        con: 12
+        intl: 18
+        wis: 17
+        car: 20
+        max_size: 7
+        max_age: 1000
+        attaks:
+            num_of_attaks: 1
+            1:
+                name: "Scimitar"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Scimitar (or bite 1d6 + poison DC 13)"
+
+    yuan_ti_halfblood:
+        name: "Yuan-ti Halfblood"
+        race: "Yuan-ti"
+        hp: 76
+        ac: 17
+        str: 20
+        dex: 15
+        con: 18
+        intl: 20
+        wis: 18
+        car: 21
+        max_size: 7
+        max_age: 1000
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Longsword"
+                num_of_dice: 1
+                dice_value: 8
+                description: "Longsword"
+            2:
+                name: "Bite"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Bite + poison DC 16 Fort 1d4 Con/1d4 Con"
+            3:
+                name: "Constrict"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Constrict 1d6+5 (snake half)"
+
+    yuan_ti_abomination:
+        name: "Yuan-ti Abomination"
+        race: "Yuan-ti"
+        hp: 127
+        ac: 21
+        str: 26
+        dex: 15
+        con: 23
+        intl: 22
+        wis: 20
+        car: 23
+        max_size: 20
+        max_age: 1000
+        attaks:
+            num_of_attaks: 3
+            1:
+                name: "Bite"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Poison DC 21 Fort 1d6 Con/1d6 Con"
+            2:
+                name: "Constrict"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Constrict 1d6+10"
+            3:
+                name: "Tail Slap"
+                num_of_dice: 2
+                dice_value: 6
+                description: "Tail slap"
+
+    # ------------------------------------------------------------------ Z
+    zombie_human:
+        name: "Zombie Human"
+        race: "Zombie"
+        hp: 16
+        ac: 11
+        str: 17
+        dex: 8
+        con: 0
+        intl: 0
+        wis: 10
+        car: 1
+        max_size: 7
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Slam"
+            2:
+                name: "Slam"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Slam"
+
+    zombie_troglodyte:
+        name: "Zombie Troglodyte"
+        race: "Zombie"
+        hp: 24
+        ac: 14
+        str: 18
+        dex: 8
+        con: 0
+        intl: 0
+        wis: 10
+        car: 1
+        max_size: 7
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Slam"
+            2:
+                name: "Slam"
+                num_of_dice: 1
+                dice_value: 6
+                description: "Slam"
+
+    zombie_ogre:
+        name: "Zombie Ogre"
+        race: "Zombie"
+        hp: 55
+        ac: 15
+        str: 25
+        dex: 8
+        con: 0
+        intl: 0
+        wis: 10
+        car: 1
+        max_size: 18
+        max_age: 1000
+        attaks:
+            num_of_attaks: 2
+            1:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Slam"
+            2:
+                name: "Slam"
+                num_of_dice: 2
+                dice_value: 8
+                description: "Slam"

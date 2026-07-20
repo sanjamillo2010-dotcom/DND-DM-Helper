@@ -6,8 +6,8 @@ namespace Inventory_N {
 
 class Damage_Dice {
 public:
-    int Num_of_Dice;
-    int Dice_Value;
+    int num_of_dice;
+    int dice_value;
     Damage_Dice();
 
     void Set_Damage_Dice(int Num_of_Dice , int Dice_Value);

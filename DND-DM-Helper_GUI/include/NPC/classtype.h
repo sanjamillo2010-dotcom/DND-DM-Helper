@@ -11,30 +11,30 @@ namespace NPC_N {
 class ClassType {
 public:
     std::string name;
-    std::vector<std::string> usualLastNames;
-    bool HasLightArmor;
-    bool HasMidArmor;
-    bool HasHeavyArmor;
+    std::vector<std::string> usual_last_names;
+    bool has_light_armor;
+    bool has_mid_armor;
+    bool has_heavy_armor;
 
-    bool HasShild;
-    bool Hastarge;
+    bool has_shild;
+    bool has_targe;
 
-    bool Hassimple_light;
-    bool Hassimple_one_handed;
-    bool Hassimple_two_handed;
-    bool Hassimple_ranged;
+    bool has_simple_light;
+    bool has_simple_one_handed;
+    bool has_simple_two_handed;
+    bool has_simple_ranged;
 
-    bool Hasmartial_light;
-    bool Hasmartial_one_handed;
-    bool Hasmartial_two_handed;
-    bool Hasmartial_ranged;
+    bool has_martial_light;
+    bool has_martial_one_handed;
+    bool has_martial_two_handed;
+    bool has_martial_ranged;
 
-    bool Hasexotic_light;
-    bool Hasexotic_one_handed;
-    bool Hasexotic_two_handed;
-    bool Hasexotic_ranged;
+    bool has_exotic_light;
+    bool has_exotic_one_handed;
+    bool has_exotic_two_handed;
+    bool has_exotic_ranged;
 
-    int HPdice = 0;
+    int hp_dice = 0;
 
     ClassType() = default;
 

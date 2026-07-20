@@ -17,13 +17,13 @@ void Armor::Get_Stats_from_YAML(std::string ArmorName, YAML::Node ArmorNODE) {
         throw std::runtime_error("Armor '" + ArmorName + "' not found in YAML node.");
     }
 
-    Name         = armorData["Name"].as<std::string>();
-    Prix         = armorData["Prix"].as<int>();
-    Prot         = armorData["Prot"].as<int>();
-    MaxDEX_Bonus = armorData["MaxDEX_Bonus"].as<int>();
-    Poids        = armorData["Poids"].as<int>();
-    Type         = armorData["Type"].as<std::string>();
-    isShild      = armorData["isShild"].as<bool>();
+    name         = armorData["Name"].as<std::string>();
+    price         = armorData["Prix"].as<int>();
+    prot         = armorData["Prot"].as<int>();
+    max_dex_bonus = armorData["MaxDEX_Bonus"].as<int>();
+    weigh        = armorData["Poids"].as<int>();
+    type         = armorData["Type"].as<std::string>();
+    is_shild      = armorData["isShild"].as<bool>();
 }
 
 }//Inventory

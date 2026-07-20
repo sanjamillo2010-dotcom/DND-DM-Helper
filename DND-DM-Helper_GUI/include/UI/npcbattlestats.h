@@ -76,8 +76,6 @@ private slots:
 
     void on_butaddNAin_clicked();
 
-    void on_butrandNAin_clicked();
-
     void on_DDArmorin_activated(int index);
 
     void on_DDShieldin_activated(int index);

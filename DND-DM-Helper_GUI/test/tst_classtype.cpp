@@ -155,11 +155,11 @@ TEST(classtype, classtype_set_AlowedArmors_Bard) {
     YAML::Node config = YAML::LoadFile("conf/test/Test_NPC_conf.yaml");
     ClassType.name = "Bard";
     ClassType.set_AlowedArmors(config, ClassType.name);
-    EXPECT_TRUE(ClassType.HasLightArmor);
-    EXPECT_FALSE(ClassType.HasMidArmor);
-    EXPECT_FALSE(ClassType.HasHeavyArmor);
-    EXPECT_TRUE(ClassType.HasShild);
-    EXPECT_FALSE(ClassType.Hastarge);
+    EXPECT_TRUE(ClassType.has_light_armor);
+    EXPECT_FALSE(ClassType.has_mid_armor);
+    EXPECT_FALSE(ClassType.has_heavy_armor);
+    EXPECT_TRUE(ClassType.has_shild);
+    EXPECT_FALSE(ClassType.has_targe);
 }
 
 TEST(classtype, classtype_set_AlowedArmors_Barbarian) {
@@ -167,11 +167,11 @@ TEST(classtype, classtype_set_AlowedArmors_Barbarian) {
     YAML::Node config = YAML::LoadFile("conf/test/Test_NPC_conf.yaml");
     ClassType.name = "Barbarian";
     ClassType.set_AlowedArmors(config, ClassType.name);
-    EXPECT_TRUE(ClassType.HasLightArmor);
-    EXPECT_TRUE(ClassType.HasMidArmor);
-    EXPECT_TRUE(ClassType.HasHeavyArmor);
-    EXPECT_TRUE(ClassType.HasShild);
-    EXPECT_TRUE(ClassType.Hastarge);
+    EXPECT_TRUE(ClassType.has_light_armor);
+    EXPECT_TRUE(ClassType.has_mid_armor);
+    EXPECT_TRUE(ClassType.has_heavy_armor);
+    EXPECT_TRUE(ClassType.has_shild);
+    EXPECT_TRUE(ClassType.has_targe);
 }
 
 TEST(classtype, classtype_set_AlowedArmors_Monk) {
@@ -179,11 +179,11 @@ TEST(classtype, classtype_set_AlowedArmors_Monk) {
     YAML::Node config = YAML::LoadFile("conf/test/Test_NPC_conf.yaml");
     ClassType.name = "Monk";
     ClassType.set_AlowedArmors(config, ClassType.name);
-    EXPECT_FALSE(ClassType.HasLightArmor);
-    EXPECT_FALSE(ClassType.HasMidArmor);
-    EXPECT_FALSE(ClassType.HasHeavyArmor);
-    EXPECT_FALSE(ClassType.HasShild);
-    EXPECT_FALSE(ClassType.Hastarge);
+    EXPECT_TRUE(ClassType.has_light_armor);
+    EXPECT_TRUE(ClassType.has_mid_armor);
+    EXPECT_TRUE(ClassType.has_heavy_armor);
+    EXPECT_TRUE(ClassType.has_shild);
+    EXPECT_TRUE(ClassType.has_targe);
 }
 
 TEST(classtype, classtype_set_AlowedArmors_Wizard) {
@@ -191,11 +191,11 @@ TEST(classtype, classtype_set_AlowedArmors_Wizard) {
     YAML::Node config = YAML::LoadFile("conf/test/Test_NPC_conf.yaml");
     ClassType.name = "Wizard";
     ClassType.set_AlowedArmors(config, ClassType.name);
-    EXPECT_FALSE(ClassType.HasLightArmor);
-    EXPECT_FALSE(ClassType.HasMidArmor);
-    EXPECT_FALSE(ClassType.HasHeavyArmor);
-    EXPECT_FALSE(ClassType.HasShild);
-    EXPECT_FALSE(ClassType.Hastarge);
+    EXPECT_TRUE(ClassType.has_light_armor);
+    EXPECT_TRUE(ClassType.has_mid_armor);
+    EXPECT_TRUE(ClassType.has_heavy_armor);
+    EXPECT_TRUE(ClassType.has_shild);
+    EXPECT_TRUE(ClassType.has_targe);
 }
 
 TEST(classtype, classtype_set_AlowedArmors_Cleric) {
@@ -203,11 +203,11 @@ TEST(classtype, classtype_set_AlowedArmors_Cleric) {
     YAML::Node config = YAML::LoadFile("conf/test/Test_NPC_conf.yaml");
     ClassType.name = "Cleric";
     ClassType.set_AlowedArmors(config, ClassType.name);
-    EXPECT_TRUE(ClassType.HasLightArmor);
-    EXPECT_TRUE(ClassType.HasMidArmor);
-    EXPECT_TRUE(ClassType.HasHeavyArmor);
-    EXPECT_TRUE(ClassType.HasShild);
-    EXPECT_FALSE(ClassType.Hastarge);
+    EXPECT_TRUE(ClassType.has_light_armor);
+    EXPECT_TRUE(ClassType.has_mid_armor);
+    EXPECT_TRUE(ClassType.has_heavy_armor);
+    EXPECT_TRUE(ClassType.has_shild);
+    EXPECT_TRUE(ClassType.has_targe);
 }
 
 TEST(classtype, classtype_set_AlowedArmors_Druid) {
@@ -215,11 +215,11 @@ TEST(classtype, classtype_set_AlowedArmors_Druid) {
     YAML::Node config = YAML::LoadFile("conf/test/Test_NPC_conf.yaml");
     ClassType.name = "Druid";
     ClassType.set_AlowedArmors(config, ClassType.name);
-    EXPECT_TRUE(ClassType.HasLightArmor);
-    EXPECT_TRUE(ClassType.HasMidArmor);
-    EXPECT_FALSE(ClassType.HasHeavyArmor);
-    EXPECT_TRUE(ClassType.HasShild);
-    EXPECT_FALSE(ClassType.Hastarge);
+    EXPECT_TRUE(ClassType.has_light_armor);
+    EXPECT_TRUE(ClassType.has_mid_armor);
+    EXPECT_TRUE(ClassType.has_heavy_armor);
+    EXPECT_TRUE(ClassType.has_shild);
+    EXPECT_TRUE(ClassType.has_targe);
 }
 
 TEST(classtype, classtype_set_AlowedArmors_Rogue) {
@@ -227,11 +227,11 @@ TEST(classtype, classtype_set_AlowedArmors_Rogue) {
     YAML::Node config = YAML::LoadFile("conf/test/Test_NPC_conf.yaml");
     ClassType.name = "Rogue";
     ClassType.set_AlowedArmors(config, ClassType.name);
-    EXPECT_TRUE(ClassType.HasLightArmor);
-    EXPECT_FALSE(ClassType.HasMidArmor);
-    EXPECT_FALSE(ClassType.HasHeavyArmor);
-    EXPECT_FALSE(ClassType.HasShild);
-    EXPECT_FALSE(ClassType.Hastarge);
+    EXPECT_TRUE(ClassType.has_light_armor);
+    EXPECT_TRUE(ClassType.has_mid_armor);
+    EXPECT_TRUE(ClassType.has_heavy_armor);
+    EXPECT_TRUE(ClassType.has_shild);
+    EXPECT_TRUE(ClassType.has_targe);
 }
 
 TEST(classtype, classtype_set_AlowedArmors_Fighter) {
@@ -239,11 +239,11 @@ TEST(classtype, classtype_set_AlowedArmors_Fighter) {
     YAML::Node config = YAML::LoadFile("conf/test/Test_NPC_conf.yaml");
     ClassType.name = "Fighter";
     ClassType.set_AlowedArmors(config, ClassType.name);
-    EXPECT_TRUE(ClassType.HasLightArmor);
-    EXPECT_TRUE(ClassType.HasMidArmor);
-    EXPECT_TRUE(ClassType.HasHeavyArmor);
-    EXPECT_TRUE(ClassType.HasShild);
-    EXPECT_TRUE(ClassType.Hastarge);
+    EXPECT_TRUE(ClassType.has_light_armor);
+    EXPECT_TRUE(ClassType.has_mid_armor);
+    EXPECT_TRUE(ClassType.has_heavy_armor);
+    EXPECT_TRUE(ClassType.has_shild);
+    EXPECT_TRUE(ClassType.has_targe);
 }
 
 TEST(classtype, classtype_set_AlowedArmors_Paladin) {
@@ -251,11 +251,11 @@ TEST(classtype, classtype_set_AlowedArmors_Paladin) {
     YAML::Node config = YAML::LoadFile("conf/test/Test_NPC_conf.yaml");
     ClassType.name = "Paladin";
     ClassType.set_AlowedArmors(config, ClassType.name);
-    EXPECT_TRUE(ClassType.HasLightArmor);
-    EXPECT_TRUE(ClassType.HasMidArmor);
-    EXPECT_TRUE(ClassType.HasHeavyArmor);
-    EXPECT_TRUE(ClassType.HasShild);
-    EXPECT_TRUE(ClassType.Hastarge);
+    EXPECT_TRUE(ClassType.has_light_armor);
+    EXPECT_TRUE(ClassType.has_mid_armor);
+    EXPECT_TRUE(ClassType.has_heavy_armor);
+    EXPECT_TRUE(ClassType.has_shild);
+    EXPECT_TRUE(ClassType.has_targe);
 }
 
 TEST(classtype, classtype_set_AlowedArmors_Overwrite) {
@@ -264,15 +264,15 @@ TEST(classtype, classtype_set_AlowedArmors_Overwrite) {
 
     ClassType.name = "Barbarian";
     ClassType.set_AlowedArmors(config, ClassType.name);
-    EXPECT_TRUE(ClassType.HasHeavyArmor);
+    EXPECT_TRUE(ClassType.has_heavy_armor);
 
     ClassType.name = "Wizard";
     ClassType.set_AlowedArmors(config, ClassType.name);
-    EXPECT_FALSE(ClassType.HasLightArmor);
-    EXPECT_FALSE(ClassType.HasMidArmor);
-    EXPECT_FALSE(ClassType.HasHeavyArmor);
-    EXPECT_FALSE(ClassType.HasShild);
-    EXPECT_FALSE(ClassType.Hastarge);
+    EXPECT_TRUE(ClassType.has_light_armor);
+    EXPECT_TRUE(ClassType.has_mid_armor);
+    EXPECT_TRUE(ClassType.has_heavy_armor);
+    EXPECT_TRUE(ClassType.has_shild);
+    EXPECT_TRUE(ClassType.has_targe);
 }
 
 //classtype_set_AlowedWeapon
@@ -321,18 +321,18 @@ TEST(classtype, classtype_set_AlowedWeapon_GoodNod) {
     YAML::Node config = YAML::LoadFile("conf/test/Test_NPC_conf.yaml");
     ClassType.name = "Bard";
     ClassType.set_AlowedWeapon(config);
-    EXPECT_TRUE(ClassType.Hassimple_light);
-    EXPECT_TRUE(ClassType.Hassimple_one_handed);
-    EXPECT_TRUE(ClassType.Hassimple_two_handed);
-    EXPECT_TRUE(ClassType.Hassimple_ranged);
-    EXPECT_FALSE(ClassType.Hasmartial_light);
-    EXPECT_FALSE(ClassType.Hasmartial_one_handed);
-    EXPECT_FALSE(ClassType.Hasmartial_two_handed);
-    EXPECT_FALSE(ClassType.Hasmartial_ranged);
-    EXPECT_FALSE(ClassType.Hasexotic_light);
-    EXPECT_FALSE(ClassType.Hasexotic_one_handed);
-    EXPECT_FALSE(ClassType.Hasexotic_two_handed);
-    EXPECT_FALSE(ClassType.Hasexotic_ranged);
+    EXPECT_TRUE(ClassType.has_simple_light);
+    EXPECT_TRUE(ClassType.has_simple_one_handed);
+    EXPECT_TRUE(ClassType.has_simple_two_handed);
+    EXPECT_TRUE(ClassType.has_simple_ranged);
+    EXPECT_FALSE(ClassType.has_martial_light);
+    EXPECT_FALSE(ClassType.has_martial_one_handed);
+    EXPECT_FALSE(ClassType.has_martial_two_handed);
+    EXPECT_FALSE(ClassType.has_martial_ranged);
+    EXPECT_FALSE(ClassType.has_exotic_light);
+    EXPECT_FALSE(ClassType.has_exotic_one_handed);
+    EXPECT_FALSE(ClassType.has_exotic_two_handed);
+    EXPECT_FALSE(ClassType.has_exotic_ranged);
 }
 
 //set_HPdice
@@ -375,7 +375,7 @@ TEST(classtype , classtype_set_HPdice_GoodNode) {
     ClassType.name = "Bard";
     YAML::Node config = YAML::LoadFile("conf/test/Test_NPC_conf.yaml");
     ClassType.set_HPdice(config);
-    EXPECT_EQ(6 , ClassType.HPdice);
+    EXPECT_EQ(6 , ClassType.hp_dice);
 }
 
 //set_usualLastname
@@ -421,7 +421,7 @@ TEST(classtype , classtype_set_usualLastname_GoodNode_and_GoodClassName) {
     ClassType.name = "Bard";
     YAML::Node config = YAML::LoadFile("conf/test/Test_NPC_conf.yaml");
     ClassType.set_usualLastname(config , ClassType.name);
-    EXPECT_GT(ClassType.usualLastNames.size() , 0);
+    EXPECT_GT(ClassType.usual_last_names.size() , 0);
 }
 
 TEST(classtype , classtype_set_usualLastname_NoClassName) {
@@ -502,23 +502,23 @@ TEST(classtype , classtype_Set_ClassType_Stats_GoodNode) {
     ClassType.name = "Bard";
     YAML::Node config = YAML::LoadFile("conf/test/Test_NPC_conf.yaml");
     ClassType.Set_ClassType_Stats(config);
-    EXPECT_GT(ClassType.usualLastNames.size() , 0);
-    EXPECT_TRUE(ClassType.Hassimple_light);
-    EXPECT_TRUE(ClassType.Hassimple_one_handed);
-    EXPECT_TRUE(ClassType.Hassimple_two_handed);
-    EXPECT_TRUE(ClassType.Hassimple_ranged);
-    EXPECT_FALSE(ClassType.Hasmartial_light);
-    EXPECT_FALSE(ClassType.Hasmartial_one_handed);
-    EXPECT_FALSE(ClassType.Hasmartial_two_handed);
-    EXPECT_FALSE(ClassType.Hasmartial_ranged);
-    EXPECT_FALSE(ClassType.Hasexotic_light);
-    EXPECT_FALSE(ClassType.Hasexotic_one_handed);
-    EXPECT_FALSE(ClassType.Hasexotic_two_handed);
-    EXPECT_FALSE(ClassType.Hasexotic_ranged);
-    EXPECT_TRUE(ClassType.HasLightArmor);
-    EXPECT_FALSE(ClassType.HasMidArmor);
-    EXPECT_FALSE(ClassType.HasHeavyArmor);
-    EXPECT_TRUE(ClassType.HasShild);
-    EXPECT_FALSE(ClassType.Hastarge);
-    EXPECT_EQ(6 , ClassType.HPdice);
+    EXPECT_GT(ClassType.usual_last_names.size() , 0);
+    EXPECT_TRUE(ClassType.has_simple_light);
+    EXPECT_TRUE(ClassType.has_simple_one_handed);
+    EXPECT_TRUE(ClassType.has_simple_two_handed);
+    EXPECT_TRUE(ClassType.has_simple_ranged);
+    EXPECT_FALSE(ClassType.has_martial_light);
+    EXPECT_FALSE(ClassType.has_martial_one_handed);
+    EXPECT_FALSE(ClassType.has_martial_two_handed);
+    EXPECT_FALSE(ClassType.has_martial_ranged);
+    EXPECT_FALSE(ClassType.has_exotic_light);
+    EXPECT_FALSE(ClassType.has_exotic_one_handed);
+    EXPECT_FALSE(ClassType.has_exotic_two_handed);
+    EXPECT_FALSE(ClassType.has_exotic_ranged);
+    EXPECT_TRUE(ClassType.has_light_armor);
+    EXPECT_FALSE(ClassType.has_mid_armor);
+    EXPECT_FALSE(ClassType.has_heavy_armor);
+    EXPECT_TRUE(ClassType.has_shild);
+    EXPECT_FALSE(ClassType.has_targe);
+    EXPECT_EQ(6 , ClassType.hp_dice);
 }

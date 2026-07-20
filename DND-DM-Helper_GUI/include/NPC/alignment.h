@@ -8,12 +8,11 @@ namespace NPC_N {
 
 class Alignment {
 public:
-    std::string alig1;
-    std::string alig2;
+    std::string part1_of_alignment;
+    std::string part2_of_alignment;
     int index;
     Alignment() = default;
-    Alignment(const std::string& n1, const std::string& n2) : alig1(n1), alig2(n2) {}
-
+    Alignment(const std::string& n1, const std::string& n2) : part1_of_alignment(n1), part2_of_alignment(n2) {}
 };
 
 } // namespace DND_GM_Helper_N

@@ -10,6 +10,6 @@ TEST(Item, Item_ItemGoodConfig)
     Item Item("Test Name" , "Test Description\nNew Line", 30 , 20);
     EXPECT_EQ("Test Name" , Item.name);
     EXPECT_EQ("Test Description\nNew Line" , Item.description);
-    EXPECT_EQ(30 , Item.Prix);
-    EXPECT_EQ(20 , Item.Poids);
+    EXPECT_EQ(30 , Item.price);
+    EXPECT_EQ(20 , Item.weigh);
 }

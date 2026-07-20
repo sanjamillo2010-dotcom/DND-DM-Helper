@@ -11,12 +11,12 @@ namespace Inventory_N {
 
 class Weapon {
 public:
-    std::string Name;
-    Damage_Dice Attack;
-    int Prix; //1 = 1 pc | 10 = 1 pa | 100 = 1 po | 1000 = 1 pp |
-    int Poids; //en 'g'
-    std::string Type;
-    int Index;
+    std::string name;
+    Damage_Dice attack;
+    int price; //1 = 1 pc | 10 = 1 pa | 100 = 1 po | 1000 = 1 pp |
+    int weigh; //en 'g'
+    std::string type;
+    int index;
     Weapon() = default;
 };
 

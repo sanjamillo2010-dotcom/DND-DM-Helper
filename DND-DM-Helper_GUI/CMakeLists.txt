@@ -17,6 +17,11 @@ find_package(Qt${QT_VERSION_MAJOR} REQUIRED COMPONENTS Widgets)
 find_package(yaml-cpp CONFIG REQUIRED)
 find_package(Qt6 REQUIRED COMPONENTS Core Gui Widgets PrintSupport)
 
+configure_file(
+    ${CMAKE_SOURCE_DIR}/ui/style.qss
+    ${CMAKE_BINARY_DIR}/style.qss
+    COPYONLY
+)
 
 # -------------------------------------------------------
 # Shared source files (used by both GUI and tests)
@@ -35,8 +40,14 @@ set(SHARED_SOURCES
 
     src/UI/npcbattlestats.cpp
     src/UI/widget.cpp
+    src/UI/mainmenu.cpp
+    src/UI/encounter_creator.cpp
+    src/UI/custom_encounter_creator.cpp
 
     src/Export/pdfexporter.cpp
+
+    src/Encounter/encounter.cpp
+    src/Encounter/natural_attack.cpp
 
     include/NPC/alignment.h
     include/NPC/classtype.h
@@ -51,11 +62,21 @@ set(SHARED_SOURCES
 
     include/UI/npcbattlestats.h
     include/UI/widget.h
+    include/UI/mainmenu.h
+    include/UI/encounter_creator.h
+    include/UI/custom_encounter_creator.h
 
     include/Export/pdfexporter.h
 
-    ui/widget.ui
+    include/Encounter/encounter.h
+    include/Encounter/natural_attack.h
+
+    ui/npc_creator.ui
     ui/npcbattlestats.ui
+    ui/mainmenu.ui
+    ui/encounter_creator.ui
+    ui/custom_encounter_creator.ui
+    ui/style.qss
 )
 
 # -------------------------------------------------------
@@ -65,10 +86,13 @@ set(PROJECT_SOURCES
     src/main.cpp
     src/UI/widget.cpp
     include/UI/widget.h
-    ui/widget.ui
+    ui/npc_creator.ui
     src/UI/npcbattlestats.cpp
     include/UI/npcbattlestats.h
     ui/npcbattlestats.ui
+    ui/mainmenu.ui
+    include/UI/mainmenu.h
+    src/UI/mainmenu.cpp
 )
 
 file(COPY "${CMAKE_CURRENT_SOURCE_DIR}/conf"
@@ -80,11 +104,11 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         MANUAL_FINALIZATION
         ${PROJECT_SOURCES}
         ${SHARED_SOURCES}
-        conf/conf.yaml
-        conf/NPC_conf.yaml
-        conf/Armor_conf.yaml
-        conf/Weapon_conf.yaml
-        conf/Item_conf.yaml
+        conf/npc_conf.yaml
+        conf/armor_conf.yaml
+        conf/weapon_conf.yaml
+        conf/item_conf.yaml
+        conf/encounter_conf.yaml
     )
 else()
     if(ANDROID)
@@ -153,6 +177,7 @@ if(GTest_FOUND)
         test/tst_npc.cpp
         test/tst_race.cpp
         test/tst_item.cpp
+        test/tst_encounter.cpp
 
         conf/test/conf_Armor_test.yaml
         conf/test/Test_NPC_conf.yaml
@@ -171,6 +196,12 @@ if(GTest_FOUND)
 
         src/UI/npcbattlestats.cpp
         src/UI/widget.cpp
+        src/UI/mainmenu.cpp
+        src/UI/encounter_creator.cpp
+        src/UI/custom_encounter_creator.cpp
+
+        src/Encounter/encounter.cpp
+        src/Encounter/natural_attack.cpp
 
         src/Export/pdfexporter.cpp
 
@@ -187,6 +218,20 @@ if(GTest_FOUND)
 
         include/UI/npcbattlestats.h
         include/UI/widget.h
+        include/UI/mainmenu.h
+        include/UI/encounter_creator.h
+        include/UI/custom_encounter_creator.h
+
+        include/Encounter/encounter.h
+        include/Encounter/natural_attack.h
+
+        ui/mainmenu.ui
+        ui/npcbattlestats.ui
+        ui/npc_creator.ui
+        ui/encounter_creator.ui
+        ui/custom_encounter_creator.ui
+
+        ui/style.qss
 
         include/Export/pdfexporter.h
     )
@@ -202,7 +247,6 @@ if(GTest_FOUND)
         Qt6::Gui
         Qt6::Widgets
         Qt6::PrintSupport
-        yaml-cpp
     )
 
     set_target_properties(run_tests PROPERTIES

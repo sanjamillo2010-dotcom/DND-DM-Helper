@@ -71,7 +71,7 @@ TEST(Race, Race_set_usualname_GoodConfig){
     Race.name = "Elf";
     YAML::Node config = YAML::LoadFile("conf/test/Test_NPC_conf.yaml");
     Race.set_usualname(config , Race.name);
-    EXPECT_GT(Race.usualNames.size() , 0);
+    EXPECT_GT(Race.usual_names.size() , 0);
 }
 
 //GetRandomName
@@ -175,6 +175,6 @@ TEST(race , race_Set_Race_Stats_GoodNode_and_GoodRaceName) {
     npc.race.name = "Elf";
     YAML::Node config = YAML::LoadFile("conf/test/Test_NPC_conf.yaml");
     npc.race.Set_Race_Stats(config);
-    EXPECT_EQ(170 , npc.race.MaxSize);
-    EXPECT_EQ(750 , npc.race.MaxAge);
+    EXPECT_EQ(170 , npc.race.max_size);
+    EXPECT_EQ(750 , npc.race.max_age);
 }

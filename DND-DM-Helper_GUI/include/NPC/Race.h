@@ -11,9 +11,9 @@ namespace NPC_N {
 class Race {
 public:
     std::string name;
-    std::vector<std::string> usualNames;
-    int MaxSize = 0;
-    int MaxAge = 0;
+    std::vector<std::string> usual_names;
+    int max_size = 0;
+    int max_age = 0;
 
     Race() = default;;
 

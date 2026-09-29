@@ -109,6 +109,7 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         conf/weapon_conf.yaml
         conf/item_conf.yaml
         conf/encounter_conf.yaml
+        TODO.md
     )
 else()
     if(ANDROID)
